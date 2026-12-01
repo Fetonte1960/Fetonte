@@ -37,25 +37,48 @@
         if (banner) banner.remove();
     }
 
-    function showPreferencesButton() {
-        if (document.getElementById('cookie-preferences')) return;
-        const button = document.createElement('button');
-        button.id = 'cookie-preferences';
-        button.type = 'button';
-        button.textContent = 'Preferenze cookie';
-        button.addEventListener('click', function () {
-            try { localStorage.removeItem(storageKey); } catch (error) { /* niente da rimuovere */ }
-            button.remove();
-            showBanner();
-        });
-        document.body.appendChild(button);
+    function showPreferencesControl() {
+        const settings = document.getElementById('cookie-settings');
+        if (settings) {
+            if (document.getElementById('cookie-preferences')) return;
+            const button = document.createElement('button');
+            button.id = 'cookie-preferences';
+            button.type = 'button';
+            button.textContent = 'Modifica preferenze cookie';
+            button.addEventListener('click', showBanner);
+            settings.appendChild(button);
+            return;
+        }
+
+        // A normal link at the end of the document, never a floating overlay.
+        if (document.querySelector('a[href="/privacy-cookie.html"]:not(#cookie-consent a), a[href="../privacy-cookie.html"], a[href="privacy-cookie.html"]')) return;
+        const line = document.createElement('p');
+        line.className = 'cookie-policy-link';
+        const link = document.createElement('a');
+        link.href = '/privacy-cookie.html';
+        link.textContent = 'Privacy e preferenze cookie';
+        line.appendChild(link);
+        const footer = document.querySelector('footer');
+        (footer || document.body).appendChild(line);
     }
 
     function choose(value) {
         saveChoice(value);
-        if (value === 'granted') loadAnalytics();
+        if (value === 'granted') {
+            window['ga-disable-' + measurementId] = false;
+            if (window.fetonteAnalyticsLoaded && window.gtag) {
+                window.gtag('consent', 'update', { analytics_storage: 'granted' });
+            } else {
+                loadAnalytics();
+            }
+        } else {
+            window['ga-disable-' + measurementId] = true;
+            if (window.fetonteAnalyticsLoaded && window.gtag) {
+                window.gtag('consent', 'update', { analytics_storage: 'denied' });
+            }
+        }
         closeBanner();
-        showPreferencesButton();
+        showPreferencesControl();
     }
 
     function showBanner() {
@@ -81,11 +104,11 @@
     function initialise() {
         let choice = null;
         try { choice = localStorage.getItem(storageKey); } catch (error) { /* storage non disponibile */ }
+        showPreferencesControl();
         if (choice === 'granted') {
             loadAnalytics();
-            showPreferencesButton();
         } else if (choice === 'denied') {
-            showPreferencesButton();
+            window['ga-disable-' + measurementId] = true;
         } else {
             showBanner();
         }
