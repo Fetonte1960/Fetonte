@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1320" height="860" viewBox="15 535 1320 860" data-west="-15" data-south="24" data-east="50" data-north="72" data-standard-parallel="42.0">
-<title>Sodoma — Linea di San Michele</title>
-<desc>Base europea GSHHG. Linea schematica che unisce i sette santuari, ipotizzata dal progetto come traccia del passaggio di Fetonte circa 1650 a.C. Non è una traiettoria fisica verificata.</desc>
+<title>Sodoma — Rotta ipotizzata di Fetonte</title>
+<desc>Base europea GSHHG. Rotta schematica: tratto occidentale della Linea di San Michele fino al Gargano, Peloponneso, unico riferimento orientale nel Sinai settentrionale (31 N, 33.8 E). Nessun transito obbligato sopra Nilo o Mar Morto, nessun verso di percorrenza, nessuna traiettoria fisica verificata.</desc>
 <metadata>Fonte: https://www.soest.hawaii.edu/wessel/gshhg/ — GSHHG, GNU Lesser General Public License. Conversione SVG, ritaglio e semplificazione per il progetto Fetonte. Bounds: (-15, 24, 50, 72); x=(lon-(-15))*1600/(65); y=(72-lat)*33.1232671903. </metadata>
 <g id="mare" inkscape:groupmode="layer" inkscape:label="Mare"><rect width="1600" height="1589.917" fill="#dce9ed"/></g>
 <g id="terre" inkscape:groupmode="layer" inkscape:label="Terre emerse" fill="#f2eee3" stroke="#869590" stroke-width="0.7" stroke-linejoin="round" fill-rule="evenodd">
@@ -3485,5 +3485,5 @@
 <g id="migrazioni" inkscape:groupmode="layer" inkscape:label="Migrazioni"/>
 <g id="eventi" inkscape:groupmode="layer" inkscape:label="Eventi e siti"/>
 <g id="etichette" inkscape:groupmode="layer" inkscape:label="Etichette"/>
-<g id="linea-san-michele" inkscape:groupmode="layer" inkscape:label="Linea di San Michele"><polyline points="109.82,670.02 234.39,724.85 332.03,773.89 549.98,891.08 761.96,1003.38 1054.67,1174.27 1230.03,1297.53" fill="none" stroke="#fff9ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="109.82,670.02 234.39,724.85 332.03,773.89 549.98,891.08 761.96,1003.38 1054.67,1174.27 1230.03,1297.53" fill="none" stroke="#a52622" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="rotta-fetonte" inkscape:groupmode="layer" inkscape:label="Rotta ipotizzata di Fetonte"><polyline points="109.82,670.02 234.39,724.85 332.03,773.89 549.98,891.08 761.96,1003.38 915.69,1142.75 1201.23,1358.05" fill="none" stroke="#fff9ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="109.82,670.02 234.39,724.85 332.03,773.89 549.98,891.08 761.96,1003.38 915.69,1142.75 1201.23,1358.05" fill="none" stroke="#a52622" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>
