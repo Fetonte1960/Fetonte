@@ -1,0 +1,46 @@
+name: Publish independent Fetonte archive
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Source revision of Fetonte1960/Fetonte
+        type: string
+        default: main
+      archive_url:
+        description: Full independent GitHub Pages base URL, without trailing slash
+        type: string
+        required: true
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: fetonte-archive-pages
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout single canonical source
+        uses: actions/checkout@v4
+        with:
+          repository: Fetonte1960/Fetonte
+          ref: ${{ inputs.source_ref }}
+          path: source
+          persist-credentials: false
+      - name: Configure archive repository Pages
+        uses: actions/configure-pages@v5
+      - name: Build independent archive
+        env:
+          ARCHIVE_URL: ${{ inputs.archive_url }}
+        run: python3 source/scripts/build_pages_archive.py --source source --output archive --base-url "$ARCHIVE_URL"
+      - name: Upload archive artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: archive
+      - name: Deploy independent archive
+        id: deployment
+        uses: actions/deploy-pages@v4
