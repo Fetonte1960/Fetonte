@@ -1,0 +1,21 @@
+name: Verifica archivio indipendente
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-archive.yml'
+      - '.github/workflows/publish-archive.yml'
+      - 'scripts/build_pages_archive.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          persist-credentials: false
+      - name: Build and verify links without publishing
+        run: python3 source/scripts/build_pages_archive.py --source source --output archive --base-url https://fetonte1960.github.io/Fetonte-archivio
