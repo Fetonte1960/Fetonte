@@ -26,7 +26,7 @@
 /* Riepilogo compatto, indipendente dai pannelli introduttivi e dalle mappe. */
 .ef-events-section{margin:18px 0 0;scroll-margin-top:16px}
 .ef-events-section .ef-maps-title{margin:0 0 12px}
-.ef-events-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;align-items:start}
+.ef-events-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;align-items:stretch}
 .ef-events-grid .ef-event-compact{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0;padding:14px 16px;border-radius:8px;line-height:1.35;box-shadow:none}
 .ef-event-compact .ef-date{margin:0;font-size:1.22rem;display:flex;gap:10px;align-items:center;width:100%}
 .ef-event-compact .ef-date span{margin-left:auto;font-size:.73rem;font-weight:600;color:#52616a}
@@ -41,6 +41,10 @@
 .ef-events-note{font-size:.8rem;color:#596971;margin:9px 0 0}
 @media(min-width:850px){.ef-events-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.ef-events-grid{gap:8px}.ef-events-grid .ef-event-compact{padding:11px 12px}}
+
+.ef-event-compact .ef-event-period{font-weight:600;color:#52616a}
+.ef-event-compact .ef-event-summary{flex:1}
+.ef-event-compact .ef-event-details{margin-top:0}
 </style>
 </head>
 <body class="eventi-fetonte"><main class="ef-wrap"><nav class="ef-nav" aria-label="Percorso"><a href="../index.html">Home</a> / Eventi Fetonte</nav><header id="solone" class="ef-hero ef-intro ef-jump-section" aria-label="Introduzione alle mappe di Fetonte">
@@ -56,13 +60,16 @@
 <article class="ef-card ef-event-compact">
 <p class="ef-date">2100 a.C. <span>T03</span></p>
 <h3><a href="2100.html">Fetonte e il Diluvio</a></h3>
-<p>Egitto, Mesopotamia, Indo, Himalaya e Cina.</p>
+<p class="ef-event-period">Egitto · Primo Periodo Intermedio</p>
+<p class="ef-event-summary">Mesopotamia, Indo, Himalaya e Cina.</p>
 <a class="ef-button" href="2100.html">Apri mappa</a>
+<details class="ef-event-details"><summary>Fonti e approfondimenti</summary><p><a href="2100-egitto.html">Primo Periodo Intermedio</a> · <a href="2100-bassa-mesopotamia.html">Lamentazioni sumere</a> · <a href="2100-diluvio-noe.html">Diluvio di Noè</a> · <a href="../approfondimenti/diluvio-2100-fetonte.html">Dossier 2100 a.C.</a>.</p></details>
 </article>
 <article class="ef-card ef-event-compact">
 <p class="ef-date">1650 a.C. <span>T04</span></p>
 <h3><a href="sodoma.html">Sodoma e Gomorra</a></h3>
-<p>Linea di San Michele, Peloponneso, Sinai e Mar Morto.</p>
+<p class="ef-event-period">Egitto · Secondo Periodo Intermedio</p>
+<p class="ef-event-summary">Linea di San Michele, Peloponneso, Sinai e Mar Morto.</p>
 <a class="ef-button" href="sodoma.html">Apri mappa</a>
 <details class="ef-event-details"><summary>Fonti e approfondimenti</summary><p><a href="../PassiBiblici/genesi-19.html#genesi-19">Genesi 19</a> · <a href="sodoma-mar-morto.html">Bacino meridionale del Mar Morto</a> · <a href="tall-el-hammam.html">Tall el-Hammam (confronto distinto)</a> · <a href="../approfondimenti/sodoma-tall-el-hammam-1650.html">Dossier Sodoma</a>.</p></details>
 </article>
