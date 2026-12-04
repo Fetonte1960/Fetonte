@@ -85,6 +85,11 @@
 /* Riepilogo video a tutta larghezza, senza alterare le altre pagine. */
 .ef-wrap.ef-fullwidth{width:100%;max-width:none;box-sizing:border-box;margin:0 auto;padding:clamp(10px,1.4vw,24px)}
 @media(min-width:850px){.ef-fullwidth .ef-events-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}}
+
+/* Ultima tappa: spazio sufficiente per allineare il titolo al viewport. */
+.ef-fullwidth #mappe{min-height:calc(100vh - 16px);min-height:calc(100dvh - 16px);box-sizing:border-box}
+.ef-fullwidth{min-width:0}.ef-fullwidth .ef-card,.ef-fullwidth .ef-hero,.ef-fullwidth .ef-events-grid{min-width:0;box-sizing:border-box;max-width:100%}
+.ef-fullwidth .ef-events-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
 </style>
 </head>
 <body class="eventi-fetonte"><main class="ef-wrap ef-fullwidth"><nav class="ef-nav" aria-label="Percorso"><a href="../index.html">Home</a> / Eventi Fetonte</nav><section id="celso" class="ef-card ef-celso ef-jump-section" aria-labelledby="titolo-celso">
@@ -155,7 +160,7 @@
 <p class="ef-events-note">Date indicative e rotte ipotizzate dal progetto.</p>
 </section><footer class="ef-footer"><a href="../index.html">Fetonte il Distruttore</a> · Ricerca in corso</footer></main><nav class="ef-jump-nav" aria-label="Salta alla sezione precedente o successiva"><a id="ef-jump-prev" href="#celso" title="Sezione precedente" aria-label="Sezione precedente">↑</a><a id="ef-jump-next" href="#solone" title="Sezione successiva" aria-label="Sezione successiva">↓</a></nav><script>
 (()=>{const ids=['celso','solone','kolbrin','confronto','mappe'],sections=ids.map(id=>document.getElementById(id)),prev=document.getElementById('ef-jump-prev'),next=document.getElementById('ef-jump-next');if(sections.some(s=>!s)||!prev||!next)return;
-function active(){if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4)return ids.length-1;const offset=window.innerHeight*.24;let i=0;for(let j=1;j<sections.length;j++){if(sections[j].getBoundingClientRect().top<=offset)i=j;}return i;}
+function active(){const offset=window.innerHeight*.24;let i=0;for(let j=1;j<sections.length;j++){if(sections[j].getBoundingClientRect().top<=offset)i=j;}return i;}
 function sync(){const i=active();[[prev,i-1],[next,i+1]].forEach(([el,j])=>{const enabled=j>=0&&j<ids.length;el.setAttribute('aria-disabled',String(!enabled));el.tabIndex=enabled?0:-1;el.href=enabled?'#'+ids[j]:'#'+ids[i];});}
 for(const el of [prev,next])el.addEventListener('click',e=>{if(el.getAttribute('aria-disabled')==='true'){e.preventDefault();return;}const target=document.getElementById(el.hash.slice(1));if(!target)return;e.preventDefault();target.scrollIntoView({block:'start',behavior:'instant'});history.replaceState(null,'',el.hash);sync();});
 let pending=false;window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;sync();});}},{passive:true});window.addEventListener('resize',sync);sync();})();
