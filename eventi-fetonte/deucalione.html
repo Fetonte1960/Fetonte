@@ -1,5 +1,14 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deucalione — Il diluvio e la memoria delle catastrofi | Fetonte.it</title><meta name="description" content="Deucalione e Pirra nel Timeo e nel Crizia, il confronto con Celso e la cronologia del Marmo di Paro."><link rel="canonical" href="https://fetonte.it/eventi-fetonte/deucalione.html"><link rel="stylesheet" href="eventi.css?v=2"><link rel="icon" href="../immagini/favicon.png"><script src="../analytics-consent.js" defer></script></head>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Deucalione — Il diluvio e la memoria delle catastrofi | Fetonte.it</title><meta name="description" content="Deucalione e Pirra nel Timeo e nel Crizia, il confronto con Celso e la cronologia del Marmo di Paro."><link rel="canonical" href="https://fetonte.it/eventi-fetonte/deucalione.html"><link rel="stylesheet" href="eventi.css?v=2"><link rel="icon" href="../immagini/favicon.png"><script src="../analytics-consent.js" defer></script><style>
+/* Navigazione per la registrazione, soltanto nella voce Deucalione. */
+.wiki-article#inizio,.wiki-article#inizio>section{scroll-margin-top:16px}
+.wiki-article#inizio>#fonti{min-block-size:calc(100vh - 16px);min-block-size:calc(100dvh - 16px)}
+.wiki-video-nav[hidden]{display:none}
+.wiki-video-nav{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));z-index:20;display:flex;gap:6px;padding:5px;border:1px solid #d5dce1;border-radius:9px;background:#fff;box-shadow:0 2px 8px #0002}
+.wiki-video-nav button{inline-size:44px;block-size:44px;padding:0;display:grid;place-items:center;font:24px/1 Arial,sans-serif;color:#174c77;background:#fff;border:1px solid #d5dce1;border-radius:5px;cursor:pointer}
+.wiki-video-nav button:hover,.wiki-video-nav button:focus-visible{background:#e8eff4}
+.wiki-video-nav button[aria-disabled=true]{opacity:.34;cursor:default}
+</style></head>
 <body class="wiki-page"><div class="wiki-shell">
 <header class="wiki-top"><a class="wiki-brand" href="../index.html">Fetonte.it<span class="wiki-subbrand">Quaderni di ricerca storica</span></a><nav aria-label="Percorso"><a href="../index.html">Home</a> · <a href="./#celso">Torna a Celso</a></nav></header>
 <div class="wiki-layout"><nav class="wiki-toc" aria-label="Indice della voce"><h2>Indice</h2><a href="#inizio">Inizio</a><ol><li><a href="#platone">Deucalione nel Timeo e nel Crizia</a></li><li><a href="#celso-e-origene">Celso: le catastrofi più recenti</a></li><li><a href="#cronologia">Che cosa significa «recente»?</a></li><li><a href="#atlantide">Deucalione, Fetonte e Atlantide</a></li><li><a href="#fonti">Fonti antiche</a></li></ol></nav>
@@ -12,4 +21,46 @@
 <section id="atlantide"><h2>4. Deucalione, Fetonte e Atlantide</h2><p>Nel <em>Timeo</em> i racconti appartengono alla stessa cornice narrativa, ma non hanno tutti la stessa funzione: Deucalione è il diluvio che Solone ricorda; Fetonte illustra la ricorrenza delle distruzioni per il fuoco; Atlantide è il racconto di una guerra e di una catastrofe (24e–25d). La narrazione non identifica il diluvio di Deucalione con la scomparsa di Atlantide e non fissa un ciclo di 12.000 anni.</p><p><strong>Ipotesi di ricerca:</strong> verificare se le tradizioni su questi episodi conservino ricordi distinti di eventi dell’età del Bronzo. Né la successione dei racconti né la data del Marmo di Paro bastano a stabilire la causa fisica o una periodicità numerica.</p></section>
 <section id="fonti"><h2>5. Fonti antiche</h2><ul><li><a href="https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg031.perseus-eng2:22-26/">Platone, Timeo 22a–25d</a></li><li><a href="https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg032.perseus-eng2:111-115/">Platone, Crizia 112a</a></li><li><a href="https://www.newadvent.org/fathers/04161.htm">Origene, Contro Celso I, 19</a></li><li><a href="https://ccel.org/ccel/origen/against_celsus/anf04.vi.ix.iv.xi.html">Origene, Contro Celso IV, 11</a></li><li><a href="https://www.dfhg-project.org/DFHG/urn_retriever.php?URN=urn%3Alofts%3Afhg.1.marmor_parium.i%3A4">Marmo di Paro, voce 4</a></li></ul></section>
 <p><a href="./#celso">← Torna al riquadro di Celso</a></p>
-</main></div></div></body></html>
+</main></div></div><nav class="wiki-video-nav" id="wiki-video-nav" aria-label="Navigazione video tra le sezioni" hidden><button type="button" id="wiki-video-prev" title="Sezione precedente" aria-label="Sezione precedente" aria-disabled="true">↑</button><button type="button" id="wiki-video-next" title="Sezione successiva" aria-label="Sezione successiva" aria-disabled="false">↓</button></nav>
+<script>
+(() => {
+  const article = document.getElementById('inizio');
+  const nav = document.getElementById('wiki-video-nav');
+  if (!article || !nav) return;
+  const stops = [article, ...article.querySelectorAll(':scope > section[id]')];
+  const prev = document.getElementById('wiki-video-prev');
+  const next = document.getElementById('wiki-video-next');
+  const active = () => {
+    let current = 0;
+    for (let i = 1; i < stops.length; i++) {
+      if (stops[i].getBoundingClientRect().top <= 20) current = i;
+    }
+    return current;
+  };
+  function sync() {
+    const current = active();
+    prev.setAttribute('aria-disabled', String(current === 0));
+    next.setAttribute('aria-disabled', String(current === stops.length - 1));
+  }
+  function jump(direction) {
+    const stop = stops[active() + direction];
+    if (!stop) return;
+    stop.scrollIntoView({block:'start', behavior:'instant'});
+    history.replaceState(history.state, '', '#' + stop.id);
+    sync();
+  }
+  prev.addEventListener('click', () => jump(-1));
+  next.addEventListener('click', () => jump(1));
+  let pending = false;
+  window.addEventListener('scroll', () => {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => { pending = false; sync(); });
+  }, {passive:true});
+  window.addEventListener('resize', sync);
+  window.addEventListener('hashchange', sync);
+  window.addEventListener('pageshow', sync);
+  nav.hidden = false;
+  sync();
+})();
+</script></body></html>
