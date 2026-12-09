@@ -12,6 +12,7 @@ on:
         required: true
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -41,6 +42,21 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: archive
+          name: github-pages-${{ github.run_attempt }}
+      - name: Wait for Pages artifact metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for attempt in {1..15}; do
+            count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=${ARTIFACT_NAME}" --jq '.artifacts | map(select(.expired == false)) | length') || count=0
+            if [ "$count" = 1 ]; then exit 0; fi
+            sleep 4
+          done
+          echo "::error::Pages artifact did not become visible within 60 seconds"
+          exit 1
       - name: Deploy independent archive
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
