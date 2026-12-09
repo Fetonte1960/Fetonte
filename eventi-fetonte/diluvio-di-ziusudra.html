@@ -47,16 +47,20 @@
 @media(max-width:380px){.z-alluvioni{grid-template-columns:1fr}}
 .z-opening .wiki-toc li:has(>a[href^="#kolbrin"]){display:none}
 .z-chronology .z-occupazione{padding-top:.42em;margin-top:.5em;border-top:1px solid #0002;font-size:.92em}
+.wiki-top.z-top{display:flex;align-items:center;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap;padding-block:clamp(.3rem,.9vh,.65rem)}
+.z-masthead{display:flex;align-items:baseline;gap:clamp(.4rem,1.3vw,1.1rem);min-width:0}
+.z-masthead .wiki-brand{flex:none;font-size:clamp(.87rem,2vw,1.25rem)}
+#z-page-title{margin:0;padding:0;border:0;font:700 clamp(1.05rem,3vw,2rem)/1.15 Georgia,serif}
+@media(max-height:760px){.z-opening .wiki-article{padding-top:.4rem}}
+@media(max-width:440px){.z-top nav{font-size:.82rem}}
 </style>
 </head>
 <body class="wiki-page"><div class="wiki-shell">
-<header class="wiki-top"><a class="wiki-brand" href="../index.html">Fetonte.it<span class="wiki-subbrand">Quaderni di ricerca storica</span></a><nav aria-label="Percorso"><a href="../index.html">Home</a> · <a href="./#solfati">Torna al grafico</a></nav></header>
+<header class="wiki-top z-top"><div class="z-masthead"><a class="wiki-brand" href="../index.html">WikiFetonte</a><h1 id="z-page-title">Diluvio di Ziusudra</h1></div><nav aria-label="Percorso"><a href="../index.html">Home</a> · <a href="./#solfati">Torna al grafico</a></nav></header>
 <div class="wiki-layout">
 <nav class="wiki-toc" aria-label="Indice della voce"><h2>Indice</h2><ol><li><a href="#inizio">La data: circa 2900 a.C.</a></li><li><a href="#kolbrin">Il Distruttore all’alba</a></li><li><a href="#kolbrin-stelle">Le stelle, poi le acque</a></li><li><a href="#kolbrin-acque">L’irruzione delle acque</a></li><li><a href="#racconto">Il racconto sumero</a></li><li><a href="#picco">Il picco nei ghiacci</a></li><li><a href="#confronto">Perché confrontarli</a></li></ol></nav>
 <main class="wiki-article"><section id="inizio" class="z-slide" data-z-screen>
-<h1>Diluvio di Ziusudra</h1>
 <div class="wiki-tabs"><span>Voce</span><a href="#fonti">Fonti</a><a href="./#solfati">Torna al grafico</a></div>
-<p class="wiki-context">WikiFetonte · Tradizioni mesopotamiche · Evento 0</p>
 <p class="z-epoca"><strong>Circa 2900 a.C.</strong><span>Data guida per il Diluvio di Ziusudra</span></p>
 <div class="z-chronology">
 <div class="z-lista">
@@ -135,7 +139,7 @@
     next.disabled = i === slides.length - 1;
     count.textContent = (i + 1) + ' / ' + slides.length;
     if (focusHeading) {
-      const heading = slide.querySelector('h1,h2');
+      const heading = i === 0 ? document.getElementById('z-page-title') : slide.querySelector('h2');
       if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
     }
     window.scrollTo({top: 0, behavior: 'instant'});
