@@ -36,6 +36,7 @@
 .z-datazioni p{margin:0;font-size:clamp(.95rem,1.7vw,1.14rem);line-height:1.35}
 .z-sintesi{margin:.65em 0;line-height:1.35}
 @media(max-width:650px){.z-datazioni{grid-template-columns:1fr}}
+.z-opening .wiki-toc li:has(>a[href^="#kolbrin"]){display:none}
 </style>
 </head>
 <body class="wiki-page"><div class="wiki-shell">
@@ -107,6 +108,7 @@
     if (i < 0 || i >= slides.length) return;
     index = i;
     const slide = slides[i];
+    document.body.classList.toggle('z-opening', i === 0);
     slides.forEach((s, j) => { s.hidden = i !== j; });
     const hash = '#' + slide.id;
     if (writeHash && location.hash !== hash) history.replaceState(history.state, '', hash);
