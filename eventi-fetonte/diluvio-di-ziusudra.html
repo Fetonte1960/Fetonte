@@ -30,12 +30,21 @@
 @media print{.z-nav{display:none!important}[data-z-screen][hidden]{display:block!important}}
 .z-epoca{display:flex;align-items:baseline;gap:.22em .55em;flex-wrap:wrap;margin:.35rem 0 .75rem;color:#5d4838}
 .z-epoca strong{font:700 clamp(2.1rem,5.6vw,4.2rem)/1.1 Georgia,serif;color:#753919}
-.z-datazioni{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.z-datazioni>div{background:#f8f2e9;border:1px solid #e5d7c6;border-radius:8px;padding:clamp(10px,2vw,22px)}
-.z-datazioni h2{margin:0 0 .35em;font-size:clamp(1.05rem,2.1vw,1.35rem)}
-.z-datazioni p{margin:0;font-size:clamp(.95rem,1.7vw,1.14rem);line-height:1.35}
-.z-sintesi{margin:.65em 0;line-height:1.35}
-@media(max-width:650px){.z-datazioni{grid-template-columns:1fr}}
+.z-chronology{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(10px,1.6vw,20px)}
+.z-lista,.z-shur,.z-kish{border:1px solid #d5dadf;border-radius:8px;padding:clamp(12px,1.7vw,21px)}
+.z-lista{background:#f5f8fb;border-inline-start:5px solid #174c77}
+.z-alluvioni{display:grid;align-content:stretch;gap:10px;min-width:0}
+.z-shur{background:#f0f1f2;border-inline-start:5px solid #747b82}
+.z-kish{background:#fff0dd;border-color:#e8c39b;border-inline-start:5px solid #b65b1f}
+.z-chronology h2{margin:0 0 .4em;font-size:clamp(1.05rem,2.1vw,1.42rem)}
+.z-chronology p{margin:.35em 0;line-height:1.32}
+.z-chronology .z-sequenza{font-size:clamp(1.02rem,2vw,1.35rem);color:#144770}
+.z-chronology .z-anni{font-size:clamp(1.2rem,2.25vw,1.65rem);font-weight:750;margin:.05em 0}
+.z-kish .z-anni{color:#8b4318}
+.z-citazioni{font-size:.92em}
+#inizio>details{margin-top:.65em}
+@media(max-width:650px){.z-chronology{grid-template-columns:1fr}.z-alluvioni{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.z-alluvioni{grid-template-columns:1fr}}
 .z-opening .wiki-toc li:has(>a[href^="#kolbrin"]){display:none}
 </style>
 </head>
@@ -48,11 +57,19 @@
 <div class="wiki-tabs"><span>Voce</span><a href="#fonti">Fonti</a><a href="./#solfati">Torna al grafico</a></div>
 <p class="wiki-context">WikiFetonte · Tradizioni mesopotamiche · Evento 0</p>
 <p class="z-epoca"><strong>Circa 2900 a.C.</strong><span>Data guida per il Diluvio di Ziusudra</span></p>
-<div class="z-datazioni">
-<div id="shuruppak"><h2>Strato alluvionale di Shuruppak</h2><p>A Fara, l’antica Shuruppak, lo strato della piena si trova fra livelli datati a circa <strong>3000 e 2850 a.C.</strong> Il 2900 ricade in questa finestra. <a href="https://doi.org/10.2307/4199795">Studio di Raikes</a>.</p></div>
-<div><h2>Lista reale sumerica</h2><p><strong>Shuruppak → Diluvio → prima dinastia di Kish.</strong> Se la sequenza conserva il passaggio all’inizio dell’età protodinastica, porta verso <strong>il 2900 a.C.</strong>, data convenzionale d’inizio del periodo. A Kish si segnalano due depositi di piena datati circa al 2900. <a href="https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1">Lista reale</a> · <a href="https://archeologie.culture.gouv.fr/en/kish">Cronologia di Kish</a> · <a href="https://doi.org/10.2307/4199795">Depositi</a>.</p></div>
+<div class="z-chronology">
+<div class="z-lista">
+<h2>La datazione secondo la Lista reale sumerica</h2>
+<p class="z-sequenza"><strong>Shuruppak → Diluvio → prima dinastia di Kish</strong></p>
+<p>La Lista pone il diluvio alla fine dei regni di Shuruppak e fa ripartire la regalità a Kish. Se questa sequenza conserva il passaggio all’inizio dell’età protodinastica, la data guida è <strong>circa 2900 a.C.</strong>, l’inizio convenzionale del periodo.</p>
+<p>Non si ricava sommando gli anni di regno, spesso di centinaia di anni. È una collocazione approssimativa, compatibile con i depositi a destra, non la data esatta di un’unica piena.</p>
+<p class="z-citazioni"><a href="https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1">Lista reale</a> · <a href="https://archeologie.culture.gouv.fr/en/kish">Cronologia di Kish</a></p>
 </div>
-<p class="z-sintesi"><strong>Perché circa 2900?</strong> La sequenza della Lista porta verso l’inizio del periodo protodinastico. Le piene di Kish e la finestra dello strato di Shuruppak rendono plausibile quella collocazione, senza dimostrare che si tratti della stessa piena.</p>
+<aside class="z-alluvioni" aria-label="Riscontri alluvionali">
+<div id="shuruppak" class="z-shur"><h2>Shuruppak · Fara</h2><p class="z-anni">3000–2850 a.C.</p><p>Uno strato di piena fra due livelli archeologici.</p></div>
+<div class="z-kish"><h2>Kish</h2><p class="z-anni">Circa 2900 a.C.</p><p>Due depositi di piena segnalati da <a href="https://doi.org/10.2307/4199795">Raikes</a>.</p></div>
+</aside>
+</div>
 <details><summary>Come si ricava la data</summary><p>La Lista non dà un anno: attribuisce ai primi re di Kish regni di centinaia di anni, che non si possono sommare alla lettera. Enmebaragesi, verso la fine della dinastia nella Lista, è attestato da iscrizioni datate intorno al 2600 a.C.: è un riferimento più tardo, non la data del diluvio. Raikes ritiene più probabile il 2850 a.C. per lo strato di Shuruppak, entro la finestra stratigrafica 3000–2850 a.C. <a href="https://brill.com/previewpdf/book/9789004222533/B9789004222533_002.xml#page=2">Iscrizioni di Enmebaragesi</a>.</p></details>
 </section>
 <section id="kolbrin" class="z-slide" data-z-screen><h2>Il Distruttore appare all’alba</h2>
