@@ -69,6 +69,14 @@
 .z-nomi-compatti p:not(.z-nome){font-size:.92em;margin:.2em 0;line-height:1.23}
 .z-asse-link{margin:.5em 0;line-height:1.2;font:700 clamp(1.05rem,min(2.65vw,3.8vh),2.3rem)/1.2 Georgia,serif}
 .z-asse-link a{color:#174c77;text-underline-offset:.14em}
+.z-passage.z-text-source{margin:clamp(.65rem,2vh,1.3rem) 0;padding:clamp(.85rem,2.4vw,2rem)}
+.z-text-source .z-verbatim{font-size:clamp(1.65rem,min(4.5vw,6.6vh),3.7rem)}
+.z-translation{margin:.5em 0 0;color:#462916;font-size:clamp(1.02rem,min(2vw,3vh),1.55rem);line-height:1.28}
+.z-translation strong{font:650 .83em/1.2 system-ui;color:#5d4838}
+.z-text-source figcaption{margin-top:.55rem}
+.z-chronology .z-sequenza.z-sumerian{margin:.3em 0;font-size:clamp(1.25rem,min(2.85vw,4.4vh),2.65rem)}
+.z-nomi .z-witness{margin:.18em 0;color:#462916;font:700 clamp(1.05rem,2.3vw,1.55rem)/1.2 Georgia,serif}
+@media(max-height:700px){.z-text-source .z-verbatim{font-size:clamp(1.35rem,5.6vh,2.6rem)}}
 </style>
 </head>
 <body class="wiki-page"><div class="wiki-shell">
@@ -81,10 +89,11 @@
 <div class="z-chronology">
 <div class="z-lista">
 <h2>La datazione secondo la Lista reale sumerica</h2>
-<p class="z-sequenza"><strong>Prima del Diluvio, la regalità era a Shuruppak.<br>Dopo il Diluvio, la regalità passò a Kish.</strong></p>
+<blockquote class="z-sequenza z-sumerian" lang="sux">nam-lugal-bi curuppag<sup>ki</sup>-&lt;ce<sub>3</sub>&gt; ba-de<sub>6</sub><br>[…] ejer a-ma-ru ba-ur<sub>3</sub>-ra-ta […]<br>kic<sup>ki</sup> nam-lugal-la</blockquote>
+<p class="z-translation"><strong>Traduzione:</strong> La regalità fu portata a Shuruppak. […] Dopo che il diluvio passò […] la regalità era a Kish.</p>
 <p>La Lista indica l’ordine, non l’anno. L’inizio convenzionale del Protodinastico offre un riferimento; i depositi a destra rendono <strong>circa 2900 a.C.</strong> una data candidata.</p>
 <p>I due siti risultano abitati entrambi tra circa il <strong>3000 e il 2000 a.C.</strong> Intorno al 2900 erano già abitate, ma le fasi di massimo sviluppo documentato sono successive. A Kish le iscrizioni attestano un re, Enmebaragesi, intorno al 2600 a.C.; questo non data l’inizio della regalità.</p>
-<p class="z-citazioni"><a href="https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1">Lista reale</a> · <a href="https://archeologie.culture.gouv.fr/en/kish">Cronologia di Kish</a></p>
+<p class="z-citazioni"><a href="https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=c.2.1.1">Lista reale, rr. 31, 40–42 · traslitterazione ETCSL</a> · <a href="https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1">Traduzione inglese</a> · <a href="https://archeologie.culture.gouv.fr/en/kish">Cronologia di Kish</a></p>
 </div>
 <aside class="z-alluvioni" aria-label="Riscontri alluvionali">
 <div id="shuruppak" class="z-shur"><h2>Shuruppak · Fara</h2><p class="z-anni">3000–2850 a.C.</p><p>Uno strato di piena fra due livelli archeologici.</p><p class="z-occupazione"><strong>Abitato:</strong> circa 3000–2000 a.C. <a href="https://www.cambridge.org/core/journals/iraq/article/abs/settlement-patterns-at-shuruppak/29394C66387AE7239B3A8A0A776A5430">Scavi di Fara</a>.</p><p class="z-occupazione z-sviluppo"><strong>Massima estensione:</strong> Protodinastico II–III (circa 2750–2350 a.C.). <a href="https://www.vorderas-archaeologie.uni-muenchen.de/forschung/fara/ii_85-fara-11_icaane.pdf#page=15">Ricognizioni di Fara</a>.</p></div>
@@ -94,32 +103,32 @@
 <details><summary>Come si ricava la data</summary><p>La Lista non dà un anno: attribuisce ai primi re di Kish regni di centinaia di anni, che non si possono sommare alla lettera. La massima estensione di una città non dimostra che vi regnasse già un sovrano. Enmebaragesi, verso la fine della dinastia nella Lista, è attestato da iscrizioni datate intorno al 2600 a.C.: è un riferimento più tardo, non la data del diluvio. Raikes ritiene più probabile il 2850 a.C. per lo strato di Shuruppak, entro la finestra stratigrafica 3000–2850 a.C. <a href="https://brill.com/previewpdf/book/9789004222533/B9789004222533_002.xml#page=2">Iscrizioni di Enmebaragesi</a>.</p></details>
 </section>
 <section id="racconto" class="z-slide" data-z-screen><h2 class="z-epoca z-kolbrin-title"><strong>Bibbia di Kolbrin</strong></h2><p class="z-kolbrin-sub">Il re del Diluvio: confronto con il racconto sumero</p>
-<figure class="z-passage z-sisuda-lead"><blockquote>Allora i saggi andarono a Sharapik, oggi chiamata Sarapesh, e dissero al <strong>re Sisuda</strong>: «Ecco, gli anni si sono accorciati e l’ora della prova si avvicina».</blockquote><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:16 · traduzione dall’inglese</a></figcaption></figure>
+<figure class="z-passage z-text-source"><blockquote class="z-verbatim" lang="en">«said to <strong>Sisuda</strong>, the King»</blockquote><p class="z-translation"><strong>Traduzione:</strong> I saggi andarono a Sharepik, ora chiamata Sarapesh, e dissero al re Sisuda: «Ecco, gli anni si sono accorciati e l’ora della prova si avvicina».</p><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:16 · estratto inglese e capitolo integrale</a></figcaption></figure>
 <div class="z-nomi z-nomi-compatti">
-<div><p class="z-nome-fonte">Bibbia di Kolbrin</p><p class="z-nome">Sisuda</p><p>Il re di Sharapik nel Kolbrin.</p></div>
-<div><p class="z-nome-fonte">Racconto sumero</p><p class="z-nome">Ziusudra</p><p>Il re sumero, chiamato <em>Zi-ud-sura</em>.</p><a href="https://etcsl.orinst.ox.ac.uk/section1/tr174.htm">Segmenti C–D, edizione di Oxford</a></div>
+<div><p class="z-nome-fonte">Bibbia di Kolbrin</p><p class="z-nome">Sisuda</p><p>Il re di Sharepik nel testo inglese consultato.</p></div>
+<div><p class="z-nome-fonte">Racconto sumero</p><p class="z-nome">Ziusudra</p><blockquote class="z-witness" lang="sux">zi-ud-su<sub>3</sub>-ra<sub>2</sub> lugal-am<sub>3</sub></blockquote><p><strong>Traduzione:</strong> Ziusudra era re.</p><a href="https://etcsl.orinst.ox.ac.uk/section1/c174.htm">Segmento C, r. 11 · traslitterazione ETCSL</a> · <a href="https://etcsl.orinst.ox.ac.uk/section1/tr174.htm">traduzione inglese</a></div>
 </div>
 <p><strong>Il parallelo non sta solo nel nome:</strong> un re viene avvertito, si salva su un’imbarcazione e la piena è scandita da sette giorni. Il Distruttore e lo spostamento delle stelle sono propri della versione del Kolbrin, non dei passi sumeri conservati.</p>
-<details><summary>Nota sui nomi delle città</summary><p>Nel Kolbrin la città del re è Sharapik, chiamata anche Sarapesh. Il racconto sumero nomina Shuruppak tra le città prediluviane; la Lista reale la colloca subito prima del diluvio, senza dare un anno assoluto.</p></details>
+<details><summary>Nota sui nomi delle città</summary><p>Nell’edizione inglese del Kolbrin qui citata la città del re è Sharepik, chiamata anche Sarapesh. Il racconto sumero nomina Shuruppak tra le città prediluviane; la Lista reale la colloca subito prima del diluvio, senza dare un anno assoluto.</p></details>
 </section>
 <section id="kolbrin" class="z-slide" data-z-screen><h2 class="z-epoca z-kolbrin-title"><strong>Bibbia di Kolbrin</strong></h2><p class="z-kolbrin-sub"><em>Libro delle Raccolte</em> · Il Distruttore appare all’alba</p>
-<figure class="z-passage"><blockquote>All’alba apparve il Distruttore, su una grande nube nera in tumulto.</blockquote><figcaption>Kolbrin, <em>Libro delle Raccolte</em> 4:24 · sintesi del passo</figcaption></figure>
+<figure class="z-passage z-text-source"><blockquote class="z-verbatim" lang="en">«a great black rolling cloud»</blockquote><p class="z-translation"><strong>Traduzione:</strong> All’alba gli uomini videro uno spettacolo impressionante. Il Distruttore arrivò su una grande nube nera vorticosa.</p><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:24 · estratto inglese e capitolo integrale</a></figcaption></figure>
 <p>La creatura che lo accompagna emette fuoco, pietre roventi e fumo. L’orizzonte scompare alla vista.</p>
 <p><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Leggi il capitolo 4</a> · <a href="https://eatingtoascend.com/wp-content/uploads/2020/04/kolbrin-bible-the-bronze-book-complete.pdf#page=84">Edizione con numerazione GLN</a></p>
 </section>
 <section id="kolbrin-stelle" class="z-slide" data-z-screen><h2 class="z-epoca z-kolbrin-title"><strong>Bibbia di Kolbrin</strong></h2><p class="z-kolbrin-sub">La sera: le stelle, poi le acque</p>
-<figure class="z-passage"><blockquote>La sera le stelle cambiarono posto nel cielo; poi sopraggiunsero le acque del diluvio.</blockquote><figcaption>Kolbrin, <em>Libro delle Raccolte</em> 4:24 · resa italiana</figcaption></figure>
+<figure class="z-passage z-text-source"><blockquote class="z-verbatim" lang="en">«the places of the stars were changed»</blockquote><p class="z-translation"><strong>Traduzione:</strong> La sera le stelle cambiarono posto, attraversarono il cielo fino a nuove posizioni, poi giunsero le acque del diluvio.</p><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:24 · estratto inglese e capitolo integrale</a></figcaption></figure>
 <p class="z-asse-link"><a href="distruttore-asse-terrestre.html">Il Distruttore è in grado di modificare l’asse terrestre?</a></p>
-<details class="z-original"><summary>Testo inglese</summary><p lang="en">In the evening, the places of the stars were changed, they rolled across the sky to new stations; then, the floodwaters came.</p></details>
+
 </section>
 
 <section id="kolbrin-acque" class="z-slide" data-z-screen><h2 class="z-epoca z-kolbrin-title"><strong>Bibbia di Kolbrin</strong></h2><p class="z-kolbrin-sub">Il Diluvio: le ondate sollevano la nave</p>
-<figure class="z-passage"><blockquote>Le acque non salirono lentamente come in una scodella: arrivarono in grandi ondate.</blockquote><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:25–28</a> · parafrasi</figcaption></figure>
+<figure class="z-passage z-text-source"><blockquote class="z-verbatim" lang="en">«great surging torrents»</blockquote><p class="z-translation"><strong>Traduzione:</strong> Le acque non salirono come acqua versata in una scodella, ma arrivarono in grandi torrenti impetuosi.</p><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:28 · estratto inglese e capitolo integrale</a></figcaption></figure>
 <p><strong>L’imbarcazione.</strong> Hanok fa costruire la nave per il re presso i monti, aspettandosi che il mare la raggiunga. Quando le acque invadono le valli, la sollevano e la trascinano tra i detriti.</p>
 <p><strong>Il ritiro delle acque.</strong> Il Distruttore si allontana e la piena diminuisce di giorno in giorno per sette giorni.</p>
 </section>
 <section id="kolbrin-arca" class="z-slide" data-z-screen><h2 class="z-epoca z-kolbrin-title"><strong>Bibbia di Kolbrin</strong></h2><p class="z-kolbrin-sub">L’arca di Sisuda</p>
-<figure class="z-passage"><blockquote>La grande nave misurava trecento cubiti in lunghezza e cinquanta in larghezza. Aveva tre piani.</blockquote><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:18</a> · resa italiana del passo</figcaption></figure>
+<figure class="z-passage z-text-source"><blockquote class="z-verbatim" lang="en">«three hundred cubits» […] «fifty cubits»</blockquote><p class="z-translation"><strong>Traduzione:</strong> La grande nave era lunga trecento cubiti e larga cinquanta; fu rifinita in alto per un cubito. Aveva tre piani costruiti senza interruzione.</p><figcaption><a href="https://seerscriptures.com/read/kolbrin/the-book-of-gleanings/4/">Libro delle Raccolte 4:18 · estratto inglese e capitolo integrale</a></figcaption></figure>
 <p><strong>Come era organizzata:</strong> in basso bestiame e provviste per gli animali; al piano intermedio uccelli e piante; in alto le persone (GLN 4:19). Hanok la costruisce per <strong>Sisuda</strong>, il re che accostiamo allo <strong>Ziusudra</strong> sumero.</p>
 </section>
 <section id="picco" class="z-slide" data-z-screen><h2>4. Il picco nei ghiacci</h2>
