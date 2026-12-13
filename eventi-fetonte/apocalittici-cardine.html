@@ -82,6 +82,21 @@
 .amos-passaggi{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:750px){.amos-passaggi{grid-template-columns:1fr}}@media screen{[data-z-screen][hidden]{display:none!important}}
 .apoc-titolo-amos{display:none}body:has(#amos:not([hidden])) .apoc-titolo-voce{display:none}body:has(#amos:not([hidden])) .apoc-titolo-amos{display:inline}.amos-cronologia{margin:.5rem 0 .65rem;color:#624a37;font-size:.95rem}
 .apoc-titolo-amos-terra{display:none}body:has(#amos-terra:not([hidden])) .apoc-titolo-voce{display:none}body:has(#amos-terra:not([hidden])) .apoc-titolo-amos-terra{display:inline}.amos-terra-principale{margin-top:.7rem}.amos-terra-principale blockquote span{display:block}.amos-passaggi p.amos-terra-riepilogo{font:700 clamp(1.19rem,min(2.15vw,4.2vh),2rem)/1.18 Georgia,serif;color:#3b3028}
+@media screen{
+.z-js .wiki-shell{box-sizing:border-box;display:flex;flex-direction:column;height:100dvh;padding-bottom:max(70px,calc(env(safe-area-inset-bottom) + 60px));overflow:hidden}
+.z-js .wiki-top{flex:0 0 auto}
+.z-js .wiki-layout{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;margin-top:clamp(8px,2vh,20px)}
+.z-js .wiki-article{padding-bottom:.5rem}
+#amos-terra .amos-passaggi{grid-template-columns:1fr}
+#amos-terra .amos-passaggi .z-shur{padding-block:.65rem}
+}
+@media screen and (max-height:820px) and (min-width:751px){
+.z-js .wiki-shell{padding-top:.6rem}
+.z-slide .giosia-principale blockquote{font-size:clamp(1.65rem,min(4.5vw,6.1vh),3.7rem)}
+.z-slide .giosia-passaggi blockquote,.z-slide .amos-passaggi p.amos-terra-riepilogo{font-size:clamp(1.1rem,min(2.15vw,3.55vh),1.85rem)}
+.z-js .wiki-layout .z-lista,.z-js .wiki-layout .z-shur,.z-js .wiki-layout .z-kish{padding-block:.6rem}
+.z-js .apoc-zoom-grafico{max-height:calc(100dvh - 156px)}
+}
 </style>
 </head>
 <body class="wiki-page"><div class="wiki-shell">
@@ -108,7 +123,7 @@
 <div class="giosia-principale z-lista amos-terra-principale"><blockquote><span>«Non trema forse per questo la terra […]?</span><span>Farò tramontare il sole a mezzogiorno […]</span><span>Cambierò le vostre feste in lutto».</span></blockquote><p><a href="https://www.bibbiaedu.it/CEI2008/at/Am/8/">Amos 8,8–10 · CEI 2008, estratti</a></p></div>
 <div class="giosia-passaggi amos-passaggi">
 <article class="z-shur"><h3>Il santuario scosso</h3><p class="amos-terra-riepilogo">Nella visione di Amos, il Signore è presso l’altare e il santuario è colpito.</p><a href="https://www.bibbiaedu.it/CEI2008/at/Am/9/">Amos 9,1</a></article>
-<article class="z-kish"><h3>Il diritto e la giustizia</h3><blockquote>«Il diritto scorra come acqua di sorgente, e la giustizia come un torrente sempre in piena».</blockquote><a href="https://www.bibbiaedu.it/CEI2008/at/Am/5/">Amos 5,24</a></article>
+
 </div></section>
 <section id="giosia" class="z-slide giosia-apertura" data-z-screen aria-labelledby="titolo-giosia" hidden>
 <div class="wiki-tabs"><span>Voce</span><a href="./#solfati">Torna al grafico</a></div>
@@ -153,6 +168,8 @@
       const heading = (i === 0 || slide.id === 'amos' || slide.id === 'amos-terra') ? document.getElementById('z-page-title') : slide.querySelector('h2');
       if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
     }
+    const stage = document.querySelector('.wiki-layout');
+    if (stage) stage.scrollTop = 0;
     window.scrollTo({top: 0, behavior: 'instant'});
   }
   function fromHash() {
