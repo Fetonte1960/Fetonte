@@ -31,6 +31,8 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 ## Video di riferimento
 
+- [Le colonne d’Ercole ai tempi di Erodoto](video-colonne-ercole-erodoto/README.md): Erodoto e la geografia del Mediterraneo antico. Link e materiali da acquisire.
+
 - [Riscontri storici  del mito di Fetonte nel 2100 a.C.](video-riscontri-storici-mito-fetonte-2100-ac/README.md): titolo e [trascrizione originale](video-riscontri-storici-mito-fetonte-2100-ac/trascrizione.txt) acquisiti; [descrizione ufficiale approvata](video-riscontri-storici-mito-fetonte-2100-ac/descrizione.md); link e locandina da acquisire.
 
 - [Fetonte: Amos e il giorno del Signore · Picchi di solfato e anomalie magnetiche](video-amos-e-il-giorno-del-signore/README.md): [YouTube](https://youtu.be/wwWbEbhqKcQ) · [descrizione pubblicata](video-amos-e-il-giorno-del-signore/descrizione.md) · [trascrizione](video-amos-e-il-giorno-del-signore/trascrizione.txt) · [locandina](video-amos-e-il-giorno-del-signore/locandina-amos.jpg).
