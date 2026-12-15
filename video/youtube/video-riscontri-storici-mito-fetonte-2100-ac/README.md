@@ -6,6 +6,6 @@ Video di riferimento per il video-progetto [Effetti del diluvio di Noè nel Medi
 - **Link YouTube:** da acquisire.
 - **Descrizione pubblicata:** da acquisire.
 - **Locandina:** da acquisire.
-- **Trascrizione:** da acquisire.
+- **Trascrizione:** [testo originale fornito dall’autore](trascrizione.txt), non corretto.
 
 Il collegamento con altri video già censiti non è ancora verificato.

@@ -31,7 +31,7 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 ## Video di riferimento in acquisizione
 
-- [Riscontri storici  del mito di Fetonte nel 2100 a.C.](video-riscontri-storici-mito-fetonte-2100-ac/README.md): titolo acquisito; link, descrizione, locandina e trascrizione da acquisire.
+- [Riscontri storici  del mito di Fetonte nel 2100 a.C.](video-riscontri-storici-mito-fetonte-2100-ac/README.md): titolo e [trascrizione originale](video-riscontri-storici-mito-fetonte-2100-ac/trascrizione.txt) acquisiti; link, descrizione e locandina da acquisire.
 
 ## Inventario operativo per il video sul diluvio di Noè
 
