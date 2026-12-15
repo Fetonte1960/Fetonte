@@ -6,6 +6,10 @@
 
 Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni precedenti e indichi allo spettatore dove approfondire. Il copione si sviluppa sotto la guida di Diego, un capitolo alla volta.
 
+## Progetto di testo
+
+- [Bozza del nuovo video](progetto-di-testo.md): apertura con il brano da recitare e prima bozza del capitolo sull’Himalaya.
+
 ## Regia
 
 - [Prima schermata di regia](regia/index.html): mostra la locandina. Le frecce in basso a destra si abilitano quando sono disponibili altre schermate.
