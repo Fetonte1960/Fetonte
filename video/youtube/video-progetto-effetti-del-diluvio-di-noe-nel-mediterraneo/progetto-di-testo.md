@@ -192,6 +192,10 @@ In conclusione, il legame tra il Levante e l’Himalaya ci darebbe una base per 
 
 [Testo approvato di sola voce](capitolo-9-conclusioni-approvato.txt).
 
+### Regia — Non recitare
+
+Mostrare solo la [mappa generale delle conclusioni](regia/mappa-conclusioni-rotta-fetonte.svg): rotta ipotetica Levante–Himalaya, deflusso attraverso i Dardanelli e possibile tsunami verso la costa di Canaan.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
