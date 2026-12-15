@@ -36,7 +36,9 @@ La promessa è approvata.
 
 La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi. Se la piana di Giza si trovava allora alla quota delle acque del Nilo, le imbarcazioni cariche di materiali avrebbero potuto raggiungere un approdo vicino alla base della costruzione. I blocchi sarebbero stati scaricati lì, senza doverli prima trascinare in salita dalla riva del fiume fino all’altopiano. Restava naturalmente da sollevarli man mano che la piramide cresceva. È il primo tratto del trasporto, dal Nilo al cantiere, che in questa ricostruzione cambia.
 
+La nostra ricostruzione del trasporto dei materiali e della vicinanza del Nilo al complesso di Giza è coerente, su questo punto, con una scoperta recente. Nel duemilaventiquattro, Eman Ghoneim e i suoi colleghi hanno combinato immagini radar satellitari, rilievi geofisici e carotaggi per ricostruire il percorso di un antico ramo del Nilo, chiamato Ahramat. In questa figura si vede il tratto vicino a Giza e l’insenatura collegata al ramo. Gli autori notano che le vie che scendono dalle piramidi arrivano ai templi a valle, che interpretano come possibili approdi. È un riscontro per l’arrivo dei materiali via acqua ai piedi dell’altopiano. Resta da capire quanta salita ci fosse dall’approdo al cantiere.
+
 ### Regia (non leggere)
 
 - Dopo le barche, mostrare la [ricostruzione del cantiere](regia/immagini/giza-costruzione-piramide-via-acqua.jpg) su «La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi».
-- Mostrare poi la [figura 7 del rilievo TanDEM-X](regia/immagini/ahramat-giza-radar-fig7.jpg) quando si passa dalla ricostruzione al tracciato dell’antico ramo Ahramat. La figura mostra il paleoramo presso Giza, non misura un sollevamento successivo del terreno.
+- Mostrare poi la [figura 7 del rilievo TanDEM-X](regia/immagini/ahramat-giza-radar-fig7.jpg) su «La nostra ricostruzione del trasporto dei materiali». La figura mostra il paleoramo presso Giza, non misura un sollevamento successivo del terreno.
