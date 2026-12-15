@@ -90,3 +90,11 @@ Dove collocavano le colonne d’Ercole i Greci al tempo di Erodoto? Per risponde
 
 - Mostrare la locandina all’inizio di «Ma a quali elementi ci appoggiamo». Il raccordo precede la descrizione narrativa, ripresa per intero senza titolo o note di servizio.
 - Il link del singolo video YouTube resta da acquisire per la schermata finale.
+
+## Conclusione — approvata
+
+[Versione da recitare](conclusione-approvata.txt).
+
+### Da recitare
+
+Speriamo che questi approfondimenti vi aiutino a giudicare se la nostra proposta è sostenibile e se i suoi passaggi sono coerenti fra loro. Scriveteci nei commenti quale passaggio vi convince di più, oppure dove secondo voi il ragionamento non regge. Se volete seguire i prossimi sviluppi della ricerca, iscrivetevi al canale. Grazie per averci seguito e al prossimo video!
