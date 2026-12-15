@@ -12,7 +12,7 @@ Nella nostra lettura, questi due passi ci portano a concludere che, all’epoca 
 
 Per giustificare queste anomalie abbiamo formulato una teoria apparentemente estrema: che la piana di Giza si sia sollevata dopo la costruzione delle piramidi.
 
-#Partiamo da un primo indizio: le barche di Cheope. Accanto alla Grande Piramide ne sono state trovate due, deposte in fosse. Servirono al trasporto durante il funerale del re, oppure erano destinate al suo viaggio nell’aldilà? Il loro uso è ancora discusso. Noi ci chiediamo che cosa possano dirci del rapporto fra il complesso funerario e le acque del Nilo, da cui parte la nostra ipotesi.
+Partiamo da un primo indizio: le barche di Cheope. Accanto alla Grande Piramide ne sono state trovate due, deposte in fosse. Servirono al trasporto durante il funerale del re, oppure erano destinate al suo viaggio nell’aldilà? Il loro uso è ancora discusso. Noi ci chiediamo che cosa possano dirci del rapporto fra il complesso funerario e le acque del Nilo, da cui parte la nostra ipotesi.
 
 ## Regia (non leggere)
 
