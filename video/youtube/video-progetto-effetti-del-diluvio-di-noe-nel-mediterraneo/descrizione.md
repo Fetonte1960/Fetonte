@@ -1,0 +1,3 @@
+# Effetti del diluvio di Noè nel Mediterraneo
+
+Quali effetti avrebbe potuto avere nel Mediterraneo il diluvio raccontato nella Genesi? In questo video leggiamo il racconto di Noè come la memoria di un allagamento che avrebbe sommerso tutta la terra abitata da chi lo visse. Partendo dal *Timeo* e dal *Crizia* di Platone, esploriamo l’ipotesi che un grande deflusso attraverso i Dardanelli abbia generato tsunami nello Ionio. Ci chiediamo poi se lo stesso modello possa aiutarci a interpretare un episodio di molti secoli dopo: il terremoto ai tempi di Ozia, ricordato da Amos, e la fuga verso i monti evocata da Zaccaria.

@@ -1,6 +1,6 @@
 # Effetti del diluvio di Noè nel Mediterraneo
 
-**Stato: video-progetto.** Non è ancora un video registrato o pubblicato. Nessun ID video definitivo.
+**Stato: video-progetto.** Materiali di produzione archiviati; nessun link YouTube definitivo registrato.
 
 ## Obiettivo
 
@@ -28,4 +28,11 @@ Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni 
 
 1. **Perché ipotizziamo il passaggio del Distruttore sull’Himalaya intorno al 2100 a.C.?** Prima bozza discussa. I rimandi puntuali ai dossier servono a verificare la coerenza; quelli ai video servono allo spettatore.
 
-Descrizione YouTube, locandina e trascrizione della registrazione saranno aggiunte quando disponibili.
+## Materiali pronti
+
+- [Descrizione YouTube e riassunto riutilizzabile](descrizione.md)
+- [Locandina 16:9](locandina.jpg)
+- [Spezzoni MP3](audio/) e [playlist per foobar2000](audio/ascolto-in-sequenza.m3u8)
+
+La playlist usa la versione corretta dello spezzone 06. Lo spezzone 08 è conservato come prova. La trascrizione del video registrato non è ancora archiviata.
+
