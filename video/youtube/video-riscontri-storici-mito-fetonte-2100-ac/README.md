@@ -8,4 +8,6 @@ Video di riferimento per il video-progetto [Effetti del diluvio di Noè nel Medi
 - **Locandina:** da acquisire.
 - **Trascrizione:** [testo originale fornito dall’autore](trascrizione.txt), non corretto.
 
+**Nota per la regia:** la riga «Mappa e dossier di approfondimento» con il link al mirror resta nella descrizione scritta; non va recitata.
+
 Il collegamento con altri video già censiti non è ancora verificato.

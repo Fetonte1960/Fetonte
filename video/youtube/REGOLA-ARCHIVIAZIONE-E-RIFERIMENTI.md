@@ -16,6 +16,8 @@ L’archivio pubblico Git `video/youtube/` è il riferimento per trovare e citar
 - **Introduzioni con rimandi: non generare un testo nuovo.** Per ogni video richiamato in presentazione, abbina la locandina e il link a un estratto pertinente della sua descrizione YouTube e riportalo testualmente nel parlato. La trascrizione del video serve a verificare che la descrizione sia fedele al contenuto, non a sostituirla come testo dell’introduzione. Se la descrizione manca o non è adeguata, segnalalo e rivedi prima la descrizione, distinguendo la bozza dal testo pubblicato. Una volta pubblicata l’introduzione, prevedi il rimando di ritorno nelle descrizioni pertinenti.
 - Richiama questa regola nella **Nota per l’AI** dei nuovi copioni, senza copiarla per intero. Lo svolgimento del testo resta sotto la guida di Diego, un capitolo alla volta.
 
+- **Nel parlato:** leggi solo l’estratto narrativo della descrizione. Link e righe di servizio come «Mappa e dossier di approfondimento» restano nella descrizione scritta e non vanno recitati.
+
 ## Flusso operativo per le locandine
 
 Quando si riprende un video, rivedere descrizione e locandina insieme, senza una revisione generale di tutto l’archivio.
