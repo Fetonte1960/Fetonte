@@ -38,6 +38,12 @@ Quando il parlato non sta citando un testo specifico o presentando un video da r
 
 Video e video-progetti convivono in `video/youtube/`. La cartella identifica l’argomento; la sua sottocartella `regia/` ospita solo le schermate necessarie al montaggio in diretta, con rimandi alle locandine e alle mappe già disponibili. Per registrare, apri il link diretto nel browser e cattura la pagina con OBS. La copia locale è un ripiego per lavorare offline. Note riservate e dossier privati non entrano nell’archivio pubblico.
 
+## Voce standard per i video
+
+- **Motore:** Microsoft Edge TTS. **Voce:** Diego Neural, italiano `it-IT-DiegoNeural`. **Velocità:** `-6%`, come nella prova approvata sul modello locale del diluvio. **Formato di consegna:** MP3.
+- Al comando **«genera la voce»**, passa al sintetizzatore soltanto il testo approvato sotto **«Da recitare»**, nell’ordine previsto e parola per parola. Escludi titoli di servizio, istruzioni di regia, link, citazioni bibliografiche non destinate alla lettura e bozze.
+- **«Recita tu»** è una prova di lettura dello stesso parlato: non è un ordine di generare il file. Se la voce standard non è disponibile, segnalalo prima di sostituirla.
+
 ## Appendice — Nota per l’AI del video sul diluvio di Noè
 
 **Obiettivo.** Preparare un video introduttivo sugli *Effetti del diluvio di Noè nel Mediterraneo, intorno al 2100 a.C.* Lo spettatore deve capire il filo del nuovo video anche se non ha visto i precedenti. Per richiamare le lezioni già pubblicate, leggi integralmente la parte narrativa delle loro descrizioni, abbinati alle locandine.
