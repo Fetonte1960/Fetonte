@@ -31,6 +31,8 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 ## Video di riferimento
 
+- [Atlantide nel Sahara, il collasso del lago Tritonide](video-atlantide-nel-sahara-collasso-lago-tritonide/README.md): [trascrizione originale](video-atlantide-nel-sahara-collasso-lago-tritonide/trascrizione.txt) · [locandina](video-atlantide-nel-sahara-collasso-lago-tritonide/locandina.jpg). Link YouTube e descrizione da acquisire.
+
 - [Le colonne d’Ercole ai tempi di Erodoto](video-colonne-ercole-erodoto/README.md): Erodoto e la geografia del Mediterraneo antico. [Trascrizione originale](video-colonne-ercole-erodoto/trascrizione.txt); [descrizione riutilizzabile](video-colonne-ercole-erodoto/descrizione.md) · [locandina rivista](video-colonne-ercole-erodoto/locandina.jpg). Link YouTube da acquisire.
 
 - [Riscontri storici  del mito di Fetonte nel 2100 a.C.](video-riscontri-storici-mito-fetonte-2100-ac/README.md): titolo e [trascrizione originale](video-riscontri-storici-mito-fetonte-2100-ac/trascrizione.txt) acquisiti; [descrizione ufficiale approvata](video-riscontri-storici-mito-fetonte-2100-ac/descrizione.md); link e locandina da acquisire.
