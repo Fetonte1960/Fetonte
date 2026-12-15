@@ -97,6 +97,17 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 >
 > La nostra ipotesi è che a provocare questi sconvolgimenti siano stati i flussi d’acqua entrati nell’Egeo attraverso i Dardanelli. Una volta raggiunte le coste greche, l’acqua, ritirandosi verso il mare, avrebbe trascinato con sé parte del terreno. Platone descrive il terreno portato via dalle acque, ma non dice da dove venisse l’acqua: il collegamento con i Dardanelli è la nostra ipotesi.
 
+## Capitolo 5 — Gli tsunami dello Ionio risparmiano l’Egitto
+
+### Bozza di parlato — Da approvare
+
+Nel Timeo, il sacerdote egizio dice che da loro l’acqua non si riversa sui campi dall’alto: risale dal basso. Da dove risalga, Platone non lo dice. Nel nostro scenario, il deflusso attraverso i Dardanelli avrebbe generato onde nello Ionio, e una di queste avrebbe potuto raggiungere le coste egizie e spingere acqua sulle terre basse del Delta. Dire che l’Egitto fu risparmiato, dunque, non significa che l’onda non arrivò. Significa che un’inondazione della costa non avrebbe necessariamente sommerso l’interno. Questo lascerebbe spazio alla continuità delle memorie scritte di cui parla il sacerdote.
+
+### Note di servizio per l’AI — Non recitare
+
+- **Regia:** a sinistra *Timeo* 22d–e; a destra [dallo Ionio alla costa egizia](regia/mappa-ionio-costa-egizia.svg). Il tratteggio indica una propagazione ipotizzata, non un percorso calcolato.
+- **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, §3 «Ipotesi geografica: Ionio, costa egizia, Sais e Menfi». Per la continuità della memoria scritta, §1 «Timeo: fuoco, acqua e memoria» (23a–c). Nessuna localizzazione degli archivi presunta.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
