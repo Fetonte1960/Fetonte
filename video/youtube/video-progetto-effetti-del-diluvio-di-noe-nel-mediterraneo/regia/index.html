@@ -16,6 +16,14 @@ img{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain}
 .wiki-video-nav button:hover,.wiki-video-nav button:focus-visible{background:#e8eff4}
 .wiki-video-nav button[aria-disabled=true]{opacity:.34;cursor:default}
 .scene-error{max-width:28rem;padding:1rem}
+.split-scene{grid-template-columns:minmax(0,5fr) minmax(0,6fr);place-items:stretch;background:#121d29;color:#f7f4eb}
+.split-scene figcaption{display:flex;flex-direction:column;justify-content:center;gap:clamp(.65rem,2.1vw,1.8rem);min-width:0;padding:clamp(1rem,4vw,4.2rem)}
+.split-scene .chapter{font-size:clamp(.72rem,1.25vw,1.05rem);letter-spacing:.13em;color:#bbd7e7;text-transform:uppercase;margin:0}
+.split-scene h1{font-size:clamp(1.45rem,3.55vw,4rem);line-height:1.04;margin:0}
+.split-scene .passages{font-size:clamp(.9rem,1.65vw,1.45rem);line-height:1.5;color:#d9e3eb;margin:0}
+.split-scene .map-panel{min-width:0;min-height:0;display:grid;place-items:center;overflow:hidden;background:#ccdde5}
+.split-scene img{width:100%;height:100%;max-height:100dvh;object-fit:contain}
+@media (max-aspect-ratio:3/4){.split-scene{grid-template-columns:1fr;grid-template-rows:minmax(0,35%) minmax(0,65%)}.split-scene figcaption{padding:1rem 1.4rem;gap:.45rem}}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -25,6 +33,14 @@ img{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain}
   <figure data-scena hidden><img alt="Mappa del Mediterraneo orientale: il mar Ionio a ovest della Grecia, i Dardanelli a nord-est e l’Egitto a sud." src="mappa-ionio-mediterraneo-orientale.svg"></figure>
   <figure data-scena hidden><img alt="Scenario ipotetico: dal Caucaso tre direzioni, verso i Dardanelli, verso nord e verso la Cina. In blu il ramo dei Dardanelli." src="scenario-tre-direzioni.svg"></figure>
   <figure data-scena hidden><img alt="Il diluvio di Noè: zoom sull’Anatolia, con i luoghi tradizionali dell’approdo del Grande Ararat e del Monte Cudi." src="mappa-anatolia-diluvio-noe.svg"></figure>
+  <figure data-scena class="split-scene" hidden aria-labelledby="titolo-grecia">
+    <figcaption>
+      <p class="chapter">Capitolo 4</p>
+      <h1 id="titolo-grecia">Il dialogo di Timeo e Crizia e le alluvioni della Grecia</h1>
+      <div class="passages" aria-label="Area delle citazioni"></div>
+    </figcaption>
+    <div class="map-panel"><img alt="Carta del mar Egeo e dintorni, con Grecia, Ionio, Creta, Anatolia e Dardanelli." src="mappa-egeo-alluvioni-grecia.svg"></div>
+  </figure>
   <p id="errore" class="scene-error" hidden>La schermata non si è caricata. Ricarica la pagina e riprova.</p>
 </main>
 <nav class="wiki-video-nav" aria-label="Navigazione della regia">
