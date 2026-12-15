@@ -4,7 +4,7 @@
 
 ### Da recitare
 
-Erodoto racconta che Cheope fece arrivare l’acqua del Nilo attraverso un canale fino alle sue camere funerarie. Poco dopo torna sulla stessa immagine: l’acqua circondava un’isola, e su quell’isola, dicevano, era sepolto il re.
+Erodoto racconta che Cheope fece arrivare l’acqua del Nilo attraverso un canale fino alle sue camere funerarie. Nella nostra lettura, queste indicazioni ci portano a concludere che, all’epoca della costruzione delle piramidi, la piana di Giza si trovasse alla quota delle acque del Nilo. Poco dopo torna sulla stessa immagine: l’acqua circondava un’isola, e su quell’isola, dicevano, era sepolto il re.
 
 C’è un altro particolare da spiegare. Accanto alla Grande Piramide sono state trovate due imbarcazioni di Cheope, deposte in fosse. Servirono al trasporto durante il funerale del re, oppure erano destinate al suo viaggio nell’aldilà? Sono due delle interpretazioni proposte dagli egittologi. Anche queste barche fanno parte del quadro che cercheremo di ricostruire.
 
