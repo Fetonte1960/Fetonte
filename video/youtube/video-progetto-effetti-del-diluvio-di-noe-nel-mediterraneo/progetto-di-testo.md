@@ -63,6 +63,8 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 
 ### Note di servizio per l’AI — Non recitare
 
+- **Regia:** mostrare lo [zoom sull’Anatolia](regia/mappa-anatolia-diluvio-noe.svg). Il Grande Ararat è il riferimento cartografico della tradizione biblica; il Monte Cudi è l’identificazione tradizionale di al-Jūdī. Sono luoghi tradizionali dell’approdo, non l’ubicazione del bacino allagato.
+- Riferimenti: [scheda Fetonte sul Diluvio, §1](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#ararat) e [raccolta della Mardin Artuklu University, sezione sulla tradizione del Cudi](https://www.artuklu.edu.tr/dosyalar/inanc_kultur/2.%20ULUSLARARASI%20MEZOPOTAMYA%20KONGRESI%CC%87.pdf#page=640).
 - Per ora è fissato solo il titolo. Il testo da leggere sarà aggiunto sotto la guida di Diego.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare

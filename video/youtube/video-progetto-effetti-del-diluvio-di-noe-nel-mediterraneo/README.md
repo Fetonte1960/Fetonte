@@ -15,7 +15,7 @@ Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni 
 
 ## Regia
 
-- [Pagina di regia](regia/index.html): locandina del video citato, poi mappa dello Ionio e del Mediterraneo orientale, infine scenario delle tre direzioni di deflusso. Passa da una schermata all’altra con le frecce in basso a destra.
+- [Pagina di regia](regia/index.html): locandina del video citato, poi mappa dello Ionio e del Mediterraneo orientale, poi lo scenario delle tre direzioni di deflusso e lo zoom sull’Anatolia per il capitolo su Noè. Passa da una schermata all’altra con le frecce in basso a destra.
 - [Brano da leggere](regia/testo-da-leggere.txt), separato dalla pagina di regia.
 
 ## Materiali di lavoro
