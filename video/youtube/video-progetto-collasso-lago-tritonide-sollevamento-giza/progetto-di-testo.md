@@ -44,3 +44,13 @@ La nostra ricostruzione delle dinamiche di costruzione e della vicinanza delle p
 
 - Dopo le barche, mostrare la [ricostruzione del cantiere](regia/immagini/giza-costruzione-piramide-via-acqua.jpg) su «La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi».
 - Mostrare poi la [figura 7 del rilievo TanDEM-X](regia/immagini/ahramat-giza-radar-fig7.jpg) su «La nostra ricostruzione delle dinamiche di costruzione». La figura mostra il paleoramo presso Giza, non misura un sollevamento successivo del terreno.
+
+## Raccordo ai video di approfondimento — bozza da approvare
+
+### Da recitare
+
+Ma un’ipotesi così audace richiede argomenti solidi. Per questo vi segnaliamo i video di approfondimento in cui spieghiamo su quali elementi si basa la nostra ipotesi. Vi ricordiamo che trovate i link nella schermata finale.
+
+### Regia (non leggere)
+
+- Il rimando alla schermata finale resta solo nel parlato. Inserire e verificare in montaggio i collegamenti ai video effettivamente citati.
