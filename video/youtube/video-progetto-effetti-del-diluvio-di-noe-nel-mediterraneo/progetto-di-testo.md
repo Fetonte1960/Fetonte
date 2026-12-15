@@ -78,6 +78,14 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 >
 > Interpretiamo quindi il diluvio di Noè come l’allagamento di un bacino in queste zone. Così la domanda cambia: dobbiamo spiegare quanta acqua servirebbe a inondare quel bacino, non da dove verrebbe l’enorme quantità d’acqua necessaria a sommergere l’intero pianeta fino alla quota dell’Ararat moderno. La Genesi parla dei monti dell’Ararat come luogo di approdo, ma non ne indica la quota.
 
+## Capitolo 4 — Il dialogo di Timeo e Crizia e le alluvioni della Grecia
+
+### Note di servizio per l’AI — Non recitare
+
+- Consultare il dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*: **«1. Timeo: fuoco, acqua e memoria»** e **«2. Crizia: le alluvioni dell’Attica»**.
+- Tenere distinti il quadro dei diluvi ricorrenti nel *Timeo*, il dilavamento dell’Attica in *Crizia* 111a–d e l’episodio specifico dell’Acropoli in *Crizia* 112a. Non confonderli con il diluvio di Deucalione.
+- Per ora è fissato solo il titolo. Il parlato sarà sviluppato sotto la guida di Diego.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
