@@ -6,6 +6,10 @@
 
 Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni precedenti e indichi allo spettatore dove approfondire. Il copione si sviluppa sotto la guida di Diego, un capitolo alla volta.
 
+## Regia
+
+- [Prima schermata: locandina e brano da leggere](regia/index.html). La locandina si apre subito; premere **T** per il brano e **F** per lo schermo intero.
+
 ## Materiali di lavoro
 
 - [Nota per l’AI: come censire e citare i video precedenti](../REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md#appendice--nota-per-lai-del-video-sul-diluvio-di-noè).
