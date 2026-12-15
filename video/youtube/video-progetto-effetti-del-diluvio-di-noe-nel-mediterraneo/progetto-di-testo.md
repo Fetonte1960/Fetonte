@@ -122,11 +122,17 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 
 ### Apertura — Rimando al video di Amos
 
-**Stato:** rimando impostato, niente da recitare finché la descrizione e la locandina non sono verificate.
+#### Da recitare (pronto per prova di lettura)
+
+> Catastrofi che si ripetono nella storia o un’unica fine del mondo? Partiamo dal Contro Celso di Origene e dal racconto di Fetonte in Platone per arrivare a una domanda concreta: quando Amos parla del «giorno del Signore», dell’oscurità a mezzogiorno e della terra che trema, possiamo trovare qualche riscontro nei dati?
+>
+> Nel grafico dell’Evento 5 mettiamo a confronto i picchi di solfato nei ghiacci, le anomalie del campo magnetico nel Levante e le tracce di condizioni più secche conservate nelle stalagmiti di Kuna Ba. Il terremoto ai tempi di Uzzia, precedente alla fascia che indaghiamo, ci aiuta a collocare Amos nel tempo. Infine, una mappa mostra quali luoghi il profeta nomina davvero.
+>
+> La vicinanza delle date merita un’indagine, ma non basta a dimostrare che i segnali abbiano una causa comune.
 
 ### Note di servizio per l’AI — Non recitare
 
-- **Regia:** aprire con la locandina di «Fetonte: Amos e il giorno del Signore | Picchi di solfato e anomalie magnetiche». [Scheda del video](../video-amos-e-il-giorno-del-signore/README.md). Usare integralmente la parte narrativa della descrizione verificata, senza leggere link e righe di servizio.
+- **Regia:** aprire con la locandina di «Fetonte: Amos e il giorno del Signore | Picchi di solfato e anomalie magnetiche». [Scheda del video](../video-amos-e-il-giorno-del-signore/README.md). [Video YouTube](https://youtu.be/wwWbEbhqKcQ) · [locandina archiviata](../video-amos-e-il-giorno-del-signore/locandina-amos.jpg) · [descrizione pubblicata](../video-amos-e-il-giorno-del-signore/descrizione.md). Il parlato riprende la parte narrativa senza riscriverla; fuori il link iniziale e l’invito finale a commentare/iscriversi. [Raccordo su Ozia a 8:43](https://youtu.be/wwWbEbhqKcQ?t=523).
 - **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Dopo Deucalione: il terremoto ai tempi di Uzzia». Amos 1,1 è il riferimento al terremoto; Zaccaria 14,5 ricorda la fuga. Il possibile tsunami sulla costa è un’ipotesi distinta, non attestata da questi versetti. Tenere separato il terremoto di Ozia dalla data guida del picco di solfato dell’Evento 5.
 - **Approfondimento cartografico:** [Il terremoto ai tempi di Uzzia](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/terremoto-uzzia.html).
 

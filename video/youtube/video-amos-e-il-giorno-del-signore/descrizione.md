@@ -1,5 +1,3 @@
-<!-- Descrizione preparata: pubblicazione non verificata. -->
-
 Pagina di WikiFetonte da cui parte il video: https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/#celso
 
 Catastrofi che si ripetono nella storia o un’unica fine del mondo? Partiamo dal Contro Celso di Origene e dal racconto di Fetonte in Platone per arrivare a una domanda concreta: quando Amos parla del «giorno del Signore», dell’oscurità a mezzogiorno e della terra che trema, possiamo trovare qualche riscontro nei dati?

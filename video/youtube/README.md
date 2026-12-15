@@ -29,11 +29,11 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 - [Diluvio Ziusudra – Kolbrin](Diluvio-Ziusudra-Kolbrin.md): dossier denominato «Video 001» nel diario. Non va rinumerato come V01: V01 nella timeline riguarda Troia V, Creta, Sodoma e gli Hyksos.
 - [**Fetonte, Sodoma e la Linea di San Michele**](Fetonte-Sodoma-Linea-San-Michele.md): episodio in preparazione, con dossier di continuità. [Pagina di avvio](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/#celso) e [mappa per il corpo del video](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/sodoma.html#mappa). Trascrizione della registrazione e URL YouTube non ancora acquisiti. Nessun nuovo ID assegnato qui.
 
-## Video di riferimento in acquisizione
+## Video di riferimento
 
 - [Riscontri storici  del mito di Fetonte nel 2100 a.C.](video-riscontri-storici-mito-fetonte-2100-ac/README.md): titolo e [trascrizione originale](video-riscontri-storici-mito-fetonte-2100-ac/trascrizione.txt) acquisiti; [descrizione ufficiale approvata](video-riscontri-storici-mito-fetonte-2100-ac/descrizione.md); link e locandina da acquisire.
 
-- [Fetonte: Amos e il giorno del Signore · Picchi di solfato e anomalie magnetiche](video-amos-e-il-giorno-del-signore/README.md): descrizione preparata recuperata; URL del singolo video, descrizione pubblicata e trascrizione originale da verificare. Locandina di lavoro recuperata, non ancora su Git.
+- [Fetonte: Amos e il giorno del Signore · Picchi di solfato e anomalie magnetiche](video-amos-e-il-giorno-del-signore/README.md): [YouTube](https://youtu.be/wwWbEbhqKcQ) · [descrizione pubblicata](video-amos-e-il-giorno-del-signore/descrizione.md) · [trascrizione](video-amos-e-il-giorno-del-signore/trascrizione.txt) · [locandina](video-amos-e-il-giorno-del-signore/locandina-amos.jpg).
 
 ## Inventario operativo per il video sul diluvio di Noè
 
