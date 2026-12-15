@@ -75,3 +75,18 @@ Questi ragionamenti mi hanno portato a ipotizzare che la piana di Giza si sia so
 
 - Mostrare la locandina all’inizio di «In questo video presento la tettonica transglaciale». La descrizione narrativa si legge integralmente, senza titolo, note o riferimenti di servizio.
 - Il link del singolo video YouTube resta da acquisire per la schermata finale.
+
+## Approfondimento 2 — Le colonne d’Ercole ai tempi di Erodoto
+
+Video: [scheda](../video-colonne-ercole-erodoto/README.md) e [descrizione](../video-colonne-ercole-erodoto/descrizione.md).
+
+### Da recitare
+
+Ma a quali elementi ci appoggiamo per sostenere l’esistenza storica del lago Tritonide? In questo secondo video, «Le colonne d’Ercole ai tempi di Erodoto», partiamo da una domanda di geografia antica.
+
+Dove collocavano le colonne d’Ercole i Greci al tempo di Erodoto? Per rispondere, partiamo da una domanda: come fecero gli Argonauti, in viaggio per mare, a finire nelle secche del lago Tritonide? Mettiamo a confronto il racconto di Erodoto con quello di Diodoro Siculo e osserviamo la conformazione della costa nordafricana. Da qui nasce l’ipotesi del video: le colonne potrebbero indicare un varco tra il lago Tritonide e il Mediterraneo, anziché lo stretto di Gibilterra.
+
+### Regia (non leggere)
+
+- Mostrare la locandina all’inizio di «Ma a quali elementi ci appoggiamo». Il raccordo precede la descrizione narrativa, ripresa per intero senza titolo o note di servizio.
+- Il link del singolo video YouTube resta da acquisire per la schermata finale.
