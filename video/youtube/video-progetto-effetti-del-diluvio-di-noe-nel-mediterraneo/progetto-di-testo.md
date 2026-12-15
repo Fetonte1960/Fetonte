@@ -49,7 +49,7 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 
 - Passa alla [terza schermata di regia](regia/scenario-tre-direzioni.svg). La mappa introduce tre direzioni ipotizzate a partire dall’area caucasica; evidenzia in blu il ramo dei Dardanelli. I rami nord e Cina non sono percorsi idraulici ricostruiti.
 - Riferimento: dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, **«Quadro d’insieme: l’ipotesi sui diluvi»**, paragrafo **«Tre rami del deflusso»**.
-- Questo è il nuovo parlato da provare; non modifica l’introduzione già consolidata.
+- Parlato approvato dopo la prova di lettura. [Copione consolidato di sola voce](capitolo-2-approvato.txt). L’introduzione resta invariata.
 
 ### Da recitare
 
@@ -58,6 +58,12 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 > Da lì ipotizziamo tre direzioni di deflusso: una verso nord, una verso est, in direzione della Cina, e una verso il Mar Nero. Quest’ultima sarebbe proseguita attraverso il Bosforo e il Mar di Marmara, fino allo stretto dei Dardanelli.
 >
 > In questo video approfondiremo gli effetti che quel flusso, passando attraverso lo stretto dei Dardanelli, avrebbe potuto avere nel Mediterraneo.
+
+## Capitolo 3 — Il diluvio di Noè
+
+### Note di servizio per l’AI — Non recitare
+
+- Per ora è fissato solo il titolo. Il testo da leggere sarà aggiunto sotto la guida di Diego.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 

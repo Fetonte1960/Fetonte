@@ -11,6 +11,8 @@ Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni 
 - [Progetto di testo](progetto-di-testo.md): introduzione approvata, note per l’AI e parte centrale in preparazione.
 - [Introduzione approvata, solo voce](introduzione-approvata.txt): testo consolidato senza note di servizio.
 
+- [Capitolo 2 approvato, solo voce](capitolo-2-approvato.txt): lo scenario dei tre deflussi.
+
 ## Regia
 
 - [Pagina di regia](regia/index.html): locandina del video citato, poi mappa dello Ionio e del Mediterraneo orientale, infine scenario delle tre direzioni di deflusso. Passa da una schermata all’altra con le frecce in basso a destra.
