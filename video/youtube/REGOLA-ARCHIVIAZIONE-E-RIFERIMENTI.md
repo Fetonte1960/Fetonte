@@ -18,6 +18,8 @@ L’archivio pubblico Git `video/youtube/` è il riferimento per trovare e citar
 
 - **Nel parlato:** leggi integralmente la parte narrativa della descrizione. Link e righe di servizio come «Mappa e dossier di approfondimento» restano nella descrizione scritta e non vanno recitati.
 
+- **Dopo l’ultimo video della rassegna:** aggiungi una sola frase da recitare che inviti a ritrovare il video citato nella schermata finale. Se i rimandi sono più di uno, usa il plurale solo per quelli effettivamente collegati. Tieni nelle note per l’AI e il montaggio l’indicazione di inserire e controllare il collegamento prima della pubblicazione; non leggere quella nota.
+
 ## Flusso operativo per le locandine
 
 Quando si riprende un video, rivedere descrizione e locandina insieme, senza una revisione generale di tutto l’archivio.

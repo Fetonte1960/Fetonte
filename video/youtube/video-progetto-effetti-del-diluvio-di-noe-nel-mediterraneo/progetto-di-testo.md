@@ -18,6 +18,16 @@ Bozza di lavoro guidata da Diego.
 >
 > Il confronto si allarga alle tradizioni di grandi alluvioni in Cina, ai tempi di Yao, e al racconto biblico di Noè. Nel nostro quadro, il 2100 a.C. è una data di riferimento: i testi e le trasformazioni dei fiumi non datano tutti lo stesso episodio. Teniamo distinto anche il diluvio sumero di Ziusudra, che collochiamo in una fase precedente.
 
+## Chiusura della rassegna — Dopo l’ultimo rimando
+
+### Note di servizio per l’AI — Non recitare
+
+- Inserire nella schermata finale di YouTube il collegamento al video «Riscontri storici del mito di Fetonte nel 2100 a.C.». Verificare che punti all’episodio giusto. Se si aggiungono altri rimandi, lasciare questa frase in chiusura e adattarla solo ai link effettivamente presenti nella schermata finale.
+
+### Da recitare
+
+> Se vuoi approfondire, trovi il video che abbiamo appena citato nella schermata finale.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
