@@ -87,7 +87,15 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 - **Regia:** nella schermata del capitolo, citazione e riferimento del passo a sinistra; [mappa dell’Egeo e dintorni](regia/mappa-egeo-alluvioni-grecia.svg) a destra. Ogni volta che si introduce un passo, mostrare solo il luogo pertinente sulla mappa. Distinguere le localizzazioni esplicite nel testo da quelle proposte nel modello.
 - **Primo passo in schermata:** [*Crizia* 111a–b, testo greco](https://adfonteslibrary.org/work-plato-critias#section-111). A sinistra si mostra l’immagine dello scheletro, in traduzione di lavoro dal greco; a destra si evidenzia l’Attica come regione descritta, non come epicentro di un singolo diluvio.
 - **Citazione a schermo, non da recitare automaticamente:** «Rispetto a com’era allora, quel che resta oggi è come lo scheletro di un corpo malato: la terra fertile e soffice è stata portata via, e della regione non resta che il corpo smagrito.»
-- Il parlato del capitolo resta da definire con Diego.
+- **Riferimento per l’AI:** nel dossier madre, sezione «L’anomalia dei sedimenti: Crizia 111a–b». Il raccordo con i Dardanelli è l’ipotesi del modello. [Testo consolidato di sola voce](capitolo-4-sezione-1-approvata.txt).
+
+### 4.1 — L’Attica ridotta a uno scheletro
+
+#### Da recitare
+
+> Nel Crizia, Platone paragona l’Attica allo scheletro di un corpo malato. L’immagine è precisa: dopo ripetute inondazioni, la terra fertile è stata portata via e della regione resta la parte più spoglia. Il testo aggiunge un dettaglio: il terreno sceso dalle alture non forma un accumulo vistoso vicino alla costa, ma scompare nelle profondità del mare.
+>
+> La nostra ipotesi è che a provocare questi sconvolgimenti siano stati i flussi d’acqua entrati nell’Egeo attraverso i Dardanelli. Una volta raggiunte le coste greche, l’acqua, ritirandosi verso il mare, avrebbe trascinato con sé parte del terreno. Platone descrive il terreno portato via dalle acque, ma non dice da dove venisse l’acqua: il collegamento con i Dardanelli è la nostra ipotesi.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
