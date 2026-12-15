@@ -150,6 +150,18 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 - **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Dopo Deucalione: il terremoto ai tempi di Uzzia». Amos 1,1 è il riferimento al terremoto; Zaccaria 14,5 ricorda la fuga. Il possibile tsunami sulla costa è un’ipotesi distinta, non attestata da questi versetti. Tenere separato il terremoto di Ozia dalla data guida del picco di solfato dell’Evento 5.
 - **Approfondimento cartografico:** [Il terremoto ai tempi di Uzzia](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/terremoto-uzzia.html).
 
+## Capitolo 7 — Il terremoto ai tempi di Uzia
+
+### Bozza di parlato — Da approvare
+
+Poniamoci adesso un’altra domanda. Amos ricorda un terremoto ai tempi del re Ozia. A Gerusalemme gli archeologi hanno trovato crolli che attribuiscono a un sisma di metà dell’ottavo secolo avanti Cristo. Questa datazione va tenuta distinta dal settecentoventiquattro, che nel grafico è la data guida dell’evento appena discusso. Potrebbe quel terremoto essere stato uno degli effetti di un passaggio di Fetonte? E c’è qualche traccia che ci permetta di capire se, oltre ai danni nell’entroterra, ci fu anche uno tsunami sulla costa del Levante?
+
+### Note di servizio per l’AI — Non recitare
+
+- **Dossier guida:** *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Dopo Deucalione: il terremoto ai tempi di Uzzia». [WikiFetonte: Il terremoto ai tempi di Uzzia](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/terremoto-uzzia.html).
+- **Datazione:** per l’orizzonte di Gerusalemme [Regev et al., PNAS 2024](https://www.pnas.org/doi/10.1073/pnas.2321024121) preferiscono 766–750 a.C. Il 724 a.C. è la data guida dell’Evento 5, non quella del sisma.
+- **Verifica distinta:** Amos 1,1 ricorda il sisma; Zaccaria 14,5 ricorda la fuga, non identifica un’onda marina. Per l’ipotesi tsunami cercare tracce costiere datate indipendentemente e distinguibili da depositi di mareggiata. Nessun nesso causale stabilito con Fetonte.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
