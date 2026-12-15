@@ -99,7 +99,7 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 
 ## Capitolo 5 — Gli tsunami dello Ionio risparmiano l’Egitto
 
-### Bozza di parlato — Da approvare
+### Da recitare
 
 La nostra ipotesi di partenza è che questi flussi d’acqua, dopo aver attraversato i Dardanelli, si sarebbero riversati nello Ionio, provocando degli tsunami.
 
@@ -115,6 +115,7 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 
 - **Regia:** a sinistra *Timeo* 22d–e; a destra [dallo Ionio alla costa egizia](regia/mappa-ionio-costa-egizia.svg). Il tratteggio indica una propagazione ipotizzata, non un percorso calcolato.
 - **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, §3 «Ipotesi geografica: Ionio, costa egizia, Sais e Menfi». Per la continuità della memoria scritta, §1 «Timeo: fuoco, acqua e memoria» (23a–c). Nessuna localizzazione degli archivi presunta.
+- [Testo approvato di sola voce](capitolo-5-approvato.txt).
 - **Passi da recitare, in traduzione di lavoro dal greco:** *Timeo* 22c (fuoco e acqua), 22d–e (diluvi in Grecia e acqua dal basso), 23a (archivi nei templi), 23b (un solo diluvio ricordato); 23c è riassunto, non citato. [Testo greco di riscontro](https://adfonteslibrary.org/work-plato-timaeus).
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
