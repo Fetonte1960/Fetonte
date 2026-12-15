@@ -43,6 +43,20 @@ Introduzione approvata dopo la prova di lettura. Il suo [testo consolidato per l
 
 Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tempi di Gesù** (reperibile dall’indice privato «La mia attività», area Fetonte). Per il passaggio al Mediterraneo, partire da **«1. Timeo: fuoco, acqua e memoria»**, **«2. Crizia: le alluvioni dell’Attica»**, **«3. Ipotesi geografica: Ionio, costa egizia, Sais e Menfi»** e **«Noè: rilettura locale in un bacino chiuso»**. Usare questi rimandi per verificare la coerenza con il modello, non come testo da leggere. Non anticipare il parlato della parte centrale finché Diego non ne guida lo svolgimento.
 
+## Capitolo 2 — Lo scenario
+
+### Note di servizio per l’AI — Non recitare
+
+- Passa alla [terza schermata di regia](regia/scenario-tre-direzioni.svg). La mappa introduce tre direzioni ipotizzate a partire dall’area caucasica; evidenzia in blu il ramo dei Dardanelli. I rami nord e Cina non sono percorsi idraulici ricostruiti.
+- Riferimento: dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, **«Quadro d’insieme: l’ipotesi sui diluvi»**, paragrafo **«Tre rami del deflusso»**.
+- Questo è il nuovo parlato da provare; non modifica l’introduzione già consolidata.
+
+### Da recitare
+
+> Nel nostro scenario, un enorme afflusso d’acqua investe l’area del Caucaso. Da lì il modello ipotizza tre direzioni: una verso i Dardanelli, attraverso il Mar Nero; una verso nord; e una verso est, in direzione della Cina.
+>
+> Oggi ci concentriamo sul primo ramo: quali effetti avrebbe avuto nel Mediterraneo un deflusso di questa portata attraverso i Dardanelli?
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
