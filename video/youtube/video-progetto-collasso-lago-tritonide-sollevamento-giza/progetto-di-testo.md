@@ -39,3 +39,4 @@ La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi.
 ### Regia (non leggere)
 
 - Dopo le barche, mostrare la [ricostruzione del cantiere](regia/immagini/giza-costruzione-piramide-via-acqua.jpg) su «La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi».
+- Mostrare poi la [figura 7 del rilievo TanDEM-X](regia/immagini/ahramat-giza-radar-fig7.jpg) quando si passa dalla ricostruzione al tracciato dell’antico ramo Ahramat. La figura mostra il paleoramo presso Giza, non misura un sollevamento successivo del terreno.
