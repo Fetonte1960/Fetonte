@@ -169,9 +169,11 @@ Che cosa ritroviamo negli scavi? A Gerusalemme, nella Città di Davide, gli arch
 
 ## Capitolo 8 — Uno tsunami ai tempi di Ozia?
 
-### Bozza di parlato — Da approvare
+### Da recitare
 
 A suggerirci l’ipotesi di uno tsunami è la fuga ricordata da Zaccaria. Il profeta parla di una fuga attraverso la valle fra i monti e la paragona a quella avvenuta durante il terremoto ai tempi di Ozia. Se al terremoto si fosse accompagnata un’onda sulla costa, chi abitava nella pianura costiera avrebbe potuto cercare riparo verso le alture. È questa la direzione che vediamo sulla mappa. Zaccaria ricorda la fuga, ma non dice che sia partita dalla costa.
+
+[Testo approvato di sola voce](capitolo-8-tsunami-ozia-approvato.txt).
 
 ### Note di servizio per l’AI — Non recitare
 
