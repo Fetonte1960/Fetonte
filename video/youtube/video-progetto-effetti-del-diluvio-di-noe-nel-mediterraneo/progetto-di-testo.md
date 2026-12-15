@@ -101,7 +101,7 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 
 ### Bozza di parlato — Da approvare
 
-Nel Timeo, il sacerdote egizio dice che da loro l’acqua non si riversa sui campi dall’alto: risale dal basso. Da dove risalga, Platone non lo dice. Nel nostro scenario, il deflusso attraverso i Dardanelli avrebbe generato onde nello Ionio, e una di queste avrebbe potuto raggiungere le coste egizie e spingere acqua sulle terre basse del Delta. Dire che l’Egitto fu risparmiato, dunque, non significa che l’onda non arrivò. Significa che un’inondazione della costa non avrebbe necessariamente sommerso l’interno. Questo lascerebbe spazio alla continuità delle memorie scritte di cui parla il sacerdote.
+La nostra ipotesi di partenza è che questi flussi d’acqua, dopo aver attraversato i Dardanelli, si sarebbero riversati nello Ionio, provocando degli tsunami. Una di quelle onde avrebbe potuto raggiungere le coste egizie e spingere acqua sulle terre basse del Delta. Nel Timeo, il sacerdote egizio dice che da loro l’acqua non si riversa sui campi dall’alto: risale dal basso. Da dove risalga, Platone non lo dice. Dire che l’Egitto fu risparmiato, dunque, non significa che l’onda non arrivò. Significa che un’inondazione della costa non avrebbe necessariamente sommerso l’interno. Questo lascerebbe spazio alla continuità delle memorie scritte di cui parla il sacerdote.
 
 ### Note di servizio per l’AI — Non recitare
 
