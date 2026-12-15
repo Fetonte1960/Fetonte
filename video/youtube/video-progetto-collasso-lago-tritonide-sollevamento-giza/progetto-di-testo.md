@@ -30,7 +30,9 @@ Partiamo da un primo indizio: le barche di Cheope. Accanto alla Grande Piramide 
 
 La promessa è approvata.
 
-## Il trasporto dei materiali — bozza da approvare
+## Il trasporto dei materiali — approvato
+
+[Versione da recitare](trasporto-materiali-approvato.txt).
 
 ### Da recitare
 
