@@ -28,4 +28,14 @@ Partiamo da un primo indizio: le barche di Cheope. Accanto alla Grande Piramide 
 - [Descrizione approvata del video precedente](../video-atlantide-nel-sahara-collasso-lago-tritonide/descrizione.md)
 - [Locandina del video precedente](../video-atlantide-nel-sahara-collasso-lago-tritonide/locandina.jpg)
 
-La promessa è approvata; il seguito del parlato resta da definire con Diego.
+La promessa è approvata.
+
+## Il trasporto dei materiali — bozza da approvare
+
+### Da recitare
+
+La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi. Se la piana di Giza si trovava allora alla quota delle acque del Nilo, le imbarcazioni cariche di materiali avrebbero potuto raggiungere un approdo vicino alla base della costruzione. I blocchi sarebbero stati scaricati lì, senza doverli prima trascinare in salita dalla riva del fiume fino all’altopiano. Restava naturalmente da sollevarli man mano che la piramide cresceva. È il primo tratto del trasporto, dal Nilo al cantiere, che in questa ricostruzione cambia.
+
+### Regia (non leggere)
+
+- Dopo le barche, mostrare la [ricostruzione del cantiere](regia/immagini/giza-costruzione-piramide-via-acqua.jpg) su «La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi».
