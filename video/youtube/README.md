@@ -29,6 +29,10 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 - [Diluvio Ziusudra – Kolbrin](Diluvio-Ziusudra-Kolbrin.md): dossier denominato «Video 001» nel diario. Non va rinumerato come V01: V01 nella timeline riguarda Troia V, Creta, Sodoma e gli Hyksos.
 - [**Fetonte, Sodoma e la Linea di San Michele**](Fetonte-Sodoma-Linea-San-Michele.md): episodio in preparazione, con dossier di continuità. [Pagina di avvio](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/#celso) e [mappa per il corpo del video](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/sodoma.html#mappa). Trascrizione della registrazione e URL YouTube non ancora acquisiti. Nessun nuovo ID assegnato qui.
 
+## Video di riferimento in acquisizione
+
+- [Riscontri storici  del mito di Fetonte nel 2100 a.C.](video-riscontri-storici-mito-fetonte-2100-ac/README.md): titolo acquisito; link, descrizione, locandina e trascrizione da acquisire.
+
 ## Inventario operativo per il video sul diluvio di Noè
 
 - **V09 — Primo Periodo Intermedio:** [cartella dedicata](V09-primo-periodo-intermedio/README.md), scheda, trascrizione integrale e bozza della descrizione su Git. Locandina e URL del singolo video non verificati nell’archivio; la playlist non sostituisce l’URL dell’episodio. La descrizione pubblicata non è stata confrontata con la bozza.
