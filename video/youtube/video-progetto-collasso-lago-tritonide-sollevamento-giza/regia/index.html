@@ -19,6 +19,7 @@ nav{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,en
 button{inline-size:44px;block-size:44px;border:1px solid #8798a6;border-radius:5px;background:#213445;color:#fff;cursor:pointer;font:24px/1 system-ui}
 button:disabled{opacity:.42;cursor:default}
 button:not(:disabled):hover,button:focus-visible{background:#36536b}
+.evidence{position:relative;min-width:0;background:#000}.overlay{position:absolute;top:clamp(.65rem,3vw,2.4rem);left:clamp(.65rem,3vw,2.4rem);width:min(90vw,34rem);color:#fff8ea;background:#101b25ed;border-left:3px solid #e8ba79;border-radius:4px;padding:clamp(.65rem,1.5vw,1.35rem)}.overlay p{font:600 clamp(1.05rem,2.25vw,1.85rem)/1.2 Georgia,serif;margin:.45em 0}.overlay cite,.source{display:block;font:normal clamp(.72rem,1.15vw,.91rem)/1.32 system-ui}.source{color:#f2c88a}.overlay cite{color:#e0e8ef}@media(max-aspect-ratio:3/4){.overlay{top:auto;bottom:4.7rem;width:calc(100% - 1.3rem)}}
 </style>
 </head>
 <body>
@@ -26,6 +27,18 @@ button:not(:disabled):hover,button:focus-visible{background:#36536b}
 <section class="scene abertura" data-scena>
 <div class="text"><p class="kicker">La promessa</p><h1>Il collasso del lago Tritonide potrebbe aver contribuito al sollevamento di Giza?</h1></div>
 </section>
+<figure class="scene evidence" data-scena hidden>
+<img src="immagini/giza-scavi-funerari.jpg" alt="Ricostruzione illustrativa di scavi funerari presso le acque di Giza">
+<figcaption class="overlay"><span class="source">Ricostruzione ipotetica</span><p>Cheope fece preparare le sue camere funerarie su un’isola, portandovi l’acqua del Nilo con un canale.</p><cite>Erodoto, <i>Storie</i> II, 124, 4 · Parafrasi</cite></figcaption>
+</figure>
+<figure class="scene evidence" data-scena hidden>
+<img src="immagini/giza-laguna-funeraria.jpg" alt="Ricostruzione illustrativa di un paesaggio fluviale presso le piramidi">
+<figcaption class="overlay"><span class="source">Ricostruzione ipotetica</span><p>L’acqua circondava un’isola dove, a quanto si raccontava, era sepolto Cheope.</p><cite>Erodoto, <i>Storie</i> II, 127, 2 · Parafrasi</cite></figcaption>
+</figure>
+<figure class="scene evidence" data-scena hidden>
+<img src="immagini/giza-profilo-quota-cheope.jpg" alt="Schermata Google Earth con profilo altimetrico attuale presso la piramide di Cheope">
+<figcaption class="overlay"><span class="source">Profilo altimetrico attuale</span><p>Le due piramidi sorgono sullo stesso rialzo, alto circa cento piedi.</p><cite>Erodoto, <i>Storie</i> II, 127, 3 · Parafrasi</cite></figcaption>
+</figure>
 </main>
 <nav aria-label="Navigazione della regia">
 <button id="precedente" type="button" aria-label="Schermata precedente" disabled>↑</button>
