@@ -154,13 +154,7 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 
 ### Bozza di parlato — Da approvare
 
-Poniamoci adesso un’altra domanda. Amos ricorda un terremoto ai tempi del re Ozia. A Gerusalemme gli archeologi hanno trovato crolli che attribuiscono a un sisma di metà dell’ottavo secolo avanti Cristo. Questa datazione va tenuta distinta dal settecentoventiquattro, che nel grafico è la data guida dell’evento appena discusso. Potrebbe quel terremoto essere stato uno degli effetti di un passaggio di Fetonte? E c’è qualche traccia che ci permetta di capire se, oltre ai danni nell’entroterra, ci fu anche uno tsunami sulla costa del Levante?
-
-### Note di servizio per l’AI — Non recitare
-
-- **Dossier guida:** *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Dopo Deucalione: il terremoto ai tempi di Uzzia». [WikiFetonte: Il terremoto ai tempi di Uzzia](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/terremoto-uzzia.html).
-- **Datazione:** per l’orizzonte di Gerusalemme [Regev et al., PNAS 2024](https://www.pnas.org/doi/10.1073/pnas.2321024121) preferiscono 766–750 a.C. Il 724 a.C. è la data guida dell’Evento 5, non quella del sisma.
-- **Verifica distinta:** Amos 1,1 ricorda il sisma; Zaccaria 14,5 ricorda la fuga, non identifica un’onda marina. Per l’ipotesi tsunami cercare tracce costiere datate indipendentemente e distinguibili da depositi di mareggiata. Nessun nesso causale stabilito con Fetonte.
+Poniamoci adesso un quesito aggiuntivo. Un terremoto che le fonti archeologiche collocano approssimativamente in questo periodo può essere considerato uno degli effetti di un passaggio di Fetonte? E a questo terremoto fu associato uno tsunami?
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
