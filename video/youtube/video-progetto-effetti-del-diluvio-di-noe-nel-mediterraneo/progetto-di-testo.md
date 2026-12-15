@@ -101,7 +101,11 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 
 ### Bozza di parlato — Da approvare
 
-La nostra ipotesi di partenza è che questi flussi d’acqua, dopo aver attraversato i Dardanelli, si sarebbero riversati nello Ionio, provocando degli tsunami. Una di quelle onde avrebbe potuto raggiungere le coste egizie e spingere acqua sulle terre basse del Delta. Nel Timeo, il sacerdote egizio dice che da loro l’acqua non si riversa sui campi dall’alto: risale dal basso. Da dove risalga, Platone non lo dice. Dire che l’Egitto fu risparmiato, dunque, non significa che l’onda non arrivò. Significa che un’inondazione della costa non avrebbe necessariamente sommerso l’interno. Questo lascerebbe spazio alla continuità delle memorie scritte di cui parla il sacerdote.
+La nostra ipotesi di partenza è che questi flussi d’acqua, dopo aver attraversato i Dardanelli, si sarebbero riversati nello Ionio, provocando degli tsunami.
+
+Per capire che cosa intendiamo quando diciamo che l’Egitto fu risparmiato, torniamo al colloquio che Platone ambienta a Sais. Nel Timeo un sacerdote egizio spiega a Solone che i Greci ricordano un solo diluvio, anche se ce ne sono stati molti. Le catastrofi interrompono la trasmissione della scrittura e con essa si perdono le memorie più antiche. In Egitto, invece, i templi custodiscono quelle memorie per iscritto.
+
+Il sacerdote aggiunge un dettaglio: in Egitto l’acqua non si riversa sui campi dall’alto, ma risale dal basso. Da dove risalga, Platone non lo dice. Nel nostro scenario, una delle onde sorte nello Ionio avrebbe potuto raggiungere le coste egizie e spingere acqua sulle terre basse del Delta. Dire che l’Egitto fu risparmiato, dunque, non significa che l’onda non arrivò. Significa che un’inondazione della costa non avrebbe necessariamente sommerso l’interno. Questo lascerebbe spazio alla continuità delle memorie scritte di cui parla il sacerdote.
 
 ### Note di servizio per l’AI — Non recitare
 
