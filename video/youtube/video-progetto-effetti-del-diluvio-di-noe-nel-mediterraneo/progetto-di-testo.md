@@ -28,6 +28,12 @@ Bozza di lavoro guidata da Diego.
 
 > Se vuoi approfondire, trovi il video che abbiamo appena citato nella schermata finale.
 
+## Promessa del video — Dalla rassegna al Mediterraneo
+
+### Da recitare
+
+> Ma che effetti ha avuto questo evento nel Mediterraneo? Cercheremo di ricostruirli partendo soprattutto dal Timeo e dal Crizia di Platone, e mettendoli a confronto con alcuni passi della Bibbia.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
