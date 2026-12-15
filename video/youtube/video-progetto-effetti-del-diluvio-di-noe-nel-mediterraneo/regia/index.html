@@ -27,6 +27,9 @@ img{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain}
 .split-scene .map-panel{min-width:0;min-height:0;display:grid;place-items:center;overflow:hidden;background:#ccdde5}
 .split-scene img{width:100%;height:100%;max-height:100dvh;object-fit:contain}
 @media (max-aspect-ratio:3/4){.split-scene{grid-template-columns:1fr;grid-template-rows:minmax(0,1.05fr) minmax(0,1fr)}.split-scene figcaption{padding:.8rem 1rem;gap:.45rem;justify-content:safe center}.split-scene .passages blockquote{font-size:clamp(1.05rem,4.6vw,1.6rem)}}
+.ozia-scene .passages blockquote{font-size:clamp(1rem,min(2.15vw,4.7dvh),2.6rem);margin:.65em 0 .25em}
+.ozia-scene .passages p{line-height:1.55;margin:.8em 0 0}
+@media (max-aspect-ratio:3/4){.ozia-scene{grid-template-rows:minmax(0,1.3fr) minmax(0,1fr)}.ozia-scene .passages p{font-size:.87rem}}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -61,6 +64,18 @@ img{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain}
   <figure data-scena hidden><img alt="Locandina del video di riferimento: Fetonte, Amos e il giorno del Signore. Picchi di solfato e anomalie magnetiche." src="../../video-amos-e-il-giorno-del-signore/locandina-amos.jpg"></figure>
   <figure data-scena hidden><img alt="Mappe degli eventi di Fetonte: cronologia e grafico dei picchi di solfato, con il riferimento al terremoto ai tempi di Uzzia." src="schermata-eventi-fetonte-amos.png"></figure>
   <figure data-scena hidden><img alt="Evento 5, zoom dal 1000 al 550 avanti Cristo, con fasce e segnali di confronto, incluso il terremoto ai tempi di Uzzia." src="schermata-evento-5-amos.png"></figure>
+  <figure data-scena class="split-scene ozia-scene" hidden aria-labelledby="titolo-uzia">
+    <figcaption>
+      <p class="chapter">Capitolo 7</p>
+      <h1 id="titolo-uzia">Il terremoto ai tempi di Uzia</h1>
+      <div class="passages">
+        <blockquote>«Due anni prima del terremoto.»</blockquote><cite>Amos 1,1 · CEI 2008</cite>
+        <blockquote>«Voi fuggirete come quando fuggiste durante il terremoto, al tempo di Ozia, re di Giuda.»</blockquote><cite>Zaccaria 14,5 · CEI 2008</cite>
+        <p><strong>Gerusalemme:</strong> pietre crollate e vasi schiacciati nella Città di Davide.<br><strong>Gat:</strong> una parete in mattoni crollata, interpretata dagli scavatori come possibile danno sismico.</p>
+      </div>
+    </figcaption>
+    <div class="map-panel"><img alt="Mappa di Israele e dintorni, con i siti di Gerusalemme e Gat tra il Mediterraneo e il Mar Morto." src="mappa-israele-terremoto-uzia.svg"></div>
+  </figure>
   <p id="errore" class="scene-error" hidden>La schermata non si è caricata. Ricarica la pagina e riprova.</p>
 </main>
 <nav class="wiki-video-nav" aria-label="Navigazione della regia">

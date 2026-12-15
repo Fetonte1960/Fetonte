@@ -156,6 +156,17 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 
 Poniamoci adesso un quesito aggiuntivo. Un terremoto che le fonti archeologiche collocano approssimativamente in questo periodo può essere considerato uno degli effetti di un passaggio di Fetonte? E a questo terremoto fu associato uno tsunami?
 
+### Passi biblici e riscontri archeologici — Bozza da approvare
+
+Amos apre il suo libro dicendo che ebbe le sue visioni «due anni prima del terremoto». Zaccaria ricorda soprattutto la fuga: «Voi fuggirete come quando fuggiste durante il terremoto, al tempo di Ozia, re di Giuda».
+
+Che cosa ritroviamo negli scavi? A Gerusalemme, nella Città di Davide, gli archeologi hanno trovato pietre crollate e vasi schiacciati sotto le macerie. A Gat, più a ovest, gli scavatori hanno interpretato il crollo di una parete in mattoni come un possibile effetto di un terremoto.
+
+### Note di servizio per l’AI — Non recitare
+
+- **Regia:** dopo lo zoom dell’Evento 5, testi a sinistra e [mappa di Israele e dintorni](regia/mappa-israele-terremoto-uzia.svg) a destra, con Gerusalemme e Gat.
+- **Riferimenti:** [Amos 1,1](https://www.bibbiaedu.it/CEI2008/at/Am/1/) · [Zaccaria 14,5](https://www.bibbiaedu.it/CEI2008/at/Zc/14/) · [scavi di Gerusalemme, Regev et al.](https://www.pnas.org/doi/10.1073/pnas.2321024121) · [rapporto di Gat, Maeir, fig. 1.29](https://gath.wordpress.com/wp-content/uploads/2026/02/maeir_chapter-1-introduction_in-tell-es-safi-i_wiesbaden_2012.pdf#page=61).
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
