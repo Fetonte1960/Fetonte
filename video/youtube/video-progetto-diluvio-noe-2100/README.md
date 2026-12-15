@@ -10,7 +10,7 @@ Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni 
 
 - [Nota per l’AI: come censire e citare i video precedenti](../REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md#appendice--nota-per-lai-del-video-sul-diluvio-di-noè).
 - [Quadro pubblico: Fetonte e il Diluvio intorno al 2100 a.C.](https://fetonte1960.github.io/Fetonte-archivio/approfondimenti/diluvio-2100-fetonte.html).
-- [V09: Primo Periodo Intermedio, incendi e abbandoni nel Levante](../V09-Primo-Periodo-Intermedio-incendi-abbandoni-Levante.md), con rimando alla trascrizione originale.
+- [V09: Primo Periodo Intermedio, incendi e abbandoni nel Levante](../V09-primo-periodo-intermedio/README.md), con rimando alla trascrizione originale.
 
 ## Svolgimento concordato
 

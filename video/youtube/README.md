@@ -20,7 +20,7 @@ Gli ID `Vxx` sono redazionali, non indicano l’ordine di pubblicazione su YouTu
 | V06 | Fetonte e i tre periodi intermedi egizi | Timeline §18 | File separato non verificato | Non verificata |
 | V07 | sintesi conclusiva della serie sul collasso del Bronzo | Timeline §19 | File separato non verificato | Non verificata |
 | V08 | i tre giorni di buio, Sekhmet, Akhenaton e il 1380 a.C. | Timeline §21 | File separato non verificato | Non verificata |
-| V09 | Fetonte, il Primo Periodo Intermedio, incendi e abbandoni nel Levante | [Dossier](V09-Primo-Periodo-Intermedio-incendi-abbandoni-Levante.md) e timeline §23 | [Testo integrale](V09-Primo-Periodo-Intermedio-incendi-abbandoni-Levante-trascrizione.txt) | [Bozza](V09-Primo-Periodo-Intermedio-incendi-abbandoni-Levante-descrizione.md); URL del video da acquisire |
+| V09 | Fetonte, il Primo Periodo Intermedio, incendi e abbandoni nel Levante | [Dossier](V09-primo-periodo-intermedio/README.md) e timeline §23 | [Testo integrale](V09-primo-periodo-intermedio/trascrizione.txt) | [Bozza](V09-primo-periodo-intermedio/descrizione.md); URL del video da acquisire |
 
 Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commit con cui sono state registrate modificano la timeline, non aggiungono i file originali: non confondere quelle analisi con una trascrizione integrale. «Non verificato» non significa che il materiale sia perduto.
 
@@ -31,7 +31,7 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 ## Inventario operativo per il video sul diluvio di Noè
 
-- **V09 — Primo Periodo Intermedio:** scheda, trascrizione integrale e bozza della descrizione su Git. Locandina e URL del singolo video non verificati nell’archivio; la playlist non sostituisce l’URL dell’episodio. La descrizione pubblicata non è stata confrontata con la bozza.
+- **V09 — Primo Periodo Intermedio:** [cartella dedicata](V09-primo-periodo-intermedio/README.md), scheda, trascrizione integrale e bozza della descrizione su Git. Locandina e URL del singolo video non verificati nell’archivio; la playlist non sostituisce l’URL dell’episodio. La descrizione pubblicata non è stata confrontata con la bozza.
 - **Video sul 2100 a.C.:** il [dossier pubblico sul diluvio](https://fetonte.it/approfondimenti/diluvio-2100-fetonte.html) rimanda a [questo video](https://youtu.be/9K5A5j6kCXc). Da verificare titolo, descrizione, locandina, trascrizione e corrispondenza con gli ID dell’indice, senza identificarlo automaticamente con V09.
 - **V02 — Cronologia dei patriarchi** e **V06 — Tre periodi intermedi egizi:** analisi in timeline e candidati pertinenti al capitolo iniziale. I materiali da usare in regia non risultano riuniti in schede complete.
 - **Video 001 — Ziusudra:** dossier dedicato e materiale di presentazione. Tenerlo distinto da Noè e da V01. **Sodoma e la Linea di San Michele** e il **diluvio di Noè nel Mediterraneo** sono schede di progetto, non episodi pronti da citare come già pubblicati.
