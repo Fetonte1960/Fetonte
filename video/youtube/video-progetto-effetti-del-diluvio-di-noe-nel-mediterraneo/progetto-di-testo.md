@@ -66,7 +66,7 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 - **Regia:** mostrare lo [zoom sull’Anatolia](regia/mappa-anatolia-diluvio-noe.svg). Il Grande Ararat è il riferimento cartografico della tradizione biblica; il Monte Cudi è l’identificazione tradizionale di al-Jūdī. Sono luoghi tradizionali dell’approdo, non l’ubicazione del bacino allagato.
 - Riferimenti: [scheda Fetonte sul Diluvio, §1](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#ararat) e [raccolta della Mardin Artuklu University, sezione sulla tradizione del Cudi](https://www.artuklu.edu.tr/dosyalar/inanc_kultur/2.%20ULUSLARARASI%20MEZOPOTAMYA%20KONGRESI%CC%87.pdf#page=640).
 - **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Noè: rilettura locale in un bacino chiuso». Tenere distinti Pseudo-Apollodoro (*Biblioteca* I, 7, 2: Deucalione e la Ftiotide) ed Erodoto (*Storie* VII, 129–130: conca tessala e sbocco del Peneo). Erodoto non identifica la conca allagata con il diluvio di Deucalione.
-- Testo approvato dopo la prova di lettura, con la conclusione sul bacino in Anatolia. «La nostra terra, la terra in cui abitiamo» è la chiave di lettura proposta, non una traduzione alternativa imposta al testo.
+- Sezione 3.1 approvata dopo la prova di lettura, compresa la chiusa sulla quantità d’acqua. [Testo consolidato di sola voce](capitolo-3-sezione-1-approvata.txt). «La nostra terra, la terra in cui abitiamo» è la chiave di lettura proposta, non una traduzione alternativa imposta al testo.
 
 ### 3.1 — Il modello greco: tutta la nostra terra
 
