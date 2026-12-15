@@ -122,9 +122,9 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 
 ### Apertura — Rimando al video di Amos
 
-#### Dettato di Diego (data da completare)
+#### Dettato di Diego (data guida: 724 a.C.)
 
-> In questo video raccontiamo come, nella nostra ricerca, ci siamo cimentati nella ricerca di riscontri archeologici delle tante catastrofi di cui parla Platone. In particolare, ci siamo interrogati se un evento collocato intorno al …, profetizzato da Amos, rientri nello schema di Fetonte di cui parlano i dialoghi.
+> In questo video raccontiamo come, nella nostra ricerca, ci siamo cimentati nella ricerca di riscontri archeologici delle tante catastrofi di cui parla Platone. In particolare, ci siamo chiesti se un evento che nella nostra ricostruzione collochiamo intorno al settecentoventiquattro avanti Cristo, e che Amos avrebbe profetizzato, rientri nello schema di Fetonte di cui parlano i dialoghi.
 
 #### Descrizione attualmente pubblicata (testo di confronto)
 

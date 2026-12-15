@@ -2,7 +2,7 @@
 
 - **Video YouTube:** [puntata pubblicata il 13 dicembre 2026](https://youtu.be/wwWbEbhqKcQ), durata 12:14.
 - **Descrizione:** [testo pubblicato in italiano, verificato su YouTube](descrizione.md).
-- **Revisione in corso:** [dettato di Diego per il nuovo rimando](descrizione-dettato.md). La data è da completare; la descrizione pubblicata resta invariata.
+- **Revisione in corso:** [dettato di Diego per il nuovo rimando](descrizione-dettato.md). Data guida del dettato: 724 a.C. La descrizione pubblicata resta invariata.
 - **Locandina:** [miniatura pubblicata su YouTube](locandina-amos.jpg), archiviata a 1280 × 720.
 - **Trascrizione di riferimento:** [file consegnato dall’autore](trascrizione.txt), archiviato senza modifiche.
 - **Copia separata:** [trascrizione automatica di YouTube](trascrizione-automatica-youtube.txt), con i minutaggi.
