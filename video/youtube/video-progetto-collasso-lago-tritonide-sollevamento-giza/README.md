@@ -7,6 +7,7 @@
 ## Materiali
 
 - [Progetto di testo](progetto-di-testo.md)
+- [Apertura completa approvata, solo voce](apertura-completa-approvata.txt)
 - [Promessa approvata, solo voce](promessa-approvata.txt)
 - [Trasporto dei materiali e ramo Ahramat, solo voce](trasporto-materiali-approvato.txt)
 - [Atlantide nel Sahara, il collasso del lago Tritonide](../video-atlantide-nel-sahara-collasso-lago-tritonide/README.md): video di riferimento, con [descrizione approvata per i rimandi](../video-atlantide-nel-sahara-collasso-lago-tritonide/descrizione.md).

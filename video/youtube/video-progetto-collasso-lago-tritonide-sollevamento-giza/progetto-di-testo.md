@@ -1,5 +1,7 @@
 # Progetto di testo — Il collasso del Lago tritonide ed il sollevamento della piana di Giza
 
+[Apertura completa approvata, solo voce](apertura-completa-approvata.txt).
+
 ## Promessa — approvata
 
 [Versione pronta per la voce, senza i riferimenti tra parentesi](promessa-approvata.txt).
@@ -45,7 +47,7 @@ La nostra ricostruzione delle dinamiche di costruzione e della vicinanza delle p
 - Dopo le barche, mostrare la [ricostruzione del cantiere](regia/immagini/giza-costruzione-piramide-via-acqua.jpg) su «La nostra ipotesi cambia anche il modo di immaginare il cantiere delle piramidi».
 - Mostrare poi la [figura 7 del rilievo TanDEM-X](regia/immagini/ahramat-giza-radar-fig7.jpg) su «La nostra ricostruzione delle dinamiche di costruzione». La figura mostra il paleoramo presso Giza, non misura un sollevamento successivo del terreno.
 
-## Raccordo ai video di approfondimento — bozza da approvare
+## Raccordo ai video di approfondimento — approvato
 
 ### Da recitare
 
