@@ -4,7 +4,7 @@ Archivio pubblico di lavoro dei video di Fetonte: progetti, schede, descrizioni 
 
 ## Video-progetti
 
-- [Effetti del diluvio di Noè nel Mediterraneo, circa 2100 a.C.](video-progetto-diluvio-noe-2100/README.md): video-progetto in preparazione, non ancora registrato.
+- [Effetti del diluvio di Noè nel Mediterraneo](video-progetto-effetti-del-diluvio-di-noe-nel-mediterraneo/README.md): video-progetto in preparazione, non ancora registrato.
 
 ## Video registrati nella timeline
 
