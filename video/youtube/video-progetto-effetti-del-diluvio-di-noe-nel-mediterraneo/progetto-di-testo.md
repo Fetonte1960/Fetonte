@@ -103,14 +103,19 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 
 La nostra ipotesi di partenza è che questi flussi d’acqua, dopo aver attraversato i Dardanelli, si sarebbero riversati nello Ionio, provocando degli tsunami.
 
-Per capire che cosa intendiamo quando diciamo che l’Egitto fu risparmiato, torniamo al colloquio che Platone ambienta a Sais. Nel Timeo un sacerdote egizio spiega a Solone che i Greci ricordano un solo diluvio, anche se ce ne sono stati molti. Le catastrofi interrompono la trasmissione della scrittura e con essa si perdono le memorie più antiche. In Egitto, invece, i templi custodiscono quelle memorie per iscritto.
+Per capire perché, in questo quadro, l’Egitto sarebbe stato risparmiato, torniamo a Sais. Nel Timeo un sacerdote egizio dice a Solone: «Molte e varie distruzioni hanno colpito gli uomini e ancora li colpiranno. Le più grandi avvengono per mezzo del fuoco e dell’acqua.»
 
-Il sacerdote aggiunge un dettaglio: in Egitto l’acqua non si riversa sui campi dall’alto, ma risale dal basso. Da dove risalga, Platone non lo dice. Nel nostro scenario, una delle onde sorte nello Ionio avrebbe potuto raggiungere le coste egizie e spingere acqua sulle terre basse del Delta. Dire che l’Egitto fu risparmiato, dunque, non significa che l’onda non arrivò. Significa che un’inondazione della costa non avrebbe necessariamente sommerso l’interno. Questo lascerebbe spazio alla continuità delle memorie scritte di cui parla il sacerdote.
+Quando parla delle inondazioni, il sacerdote distingue la Grecia dall’Egitto: «Si salvano i bovari e i pastori che stanno sui monti, mentre quelli che abitano nelle vostre città sono trascinati in mare dai fiumi. In questa nostra terra, invece, né allora né in altro tempo l’acqua si riversa sui campi dall’alto: per sua natura, risale tutta dal basso.»
+
+Da qui si capisce la differenza nella memoria. A proposito degli avvenimenti importanti, il sacerdote dice: «Tutto è stato messo per iscritto fin dall’antichità ed è conservato qui nei templi.» E a Solone fa notare: «Voi ricordate un solo diluvio, benché molti ne siano avvenuti prima.» Per molte generazioni, spiega, i superstiti morirono senza saper scrivere.
+
+Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È qui che entra la nostra ipotesi: un’onda partita dallo Ionio avrebbe potuto raggiungere la costa egizia e allagare le terre basse del Delta senza sommergere tutto il paese. Un danno lungo la costa sarebbe quindi compatibile con la conservazione delle memorie scritte di cui parla il sacerdote.
 
 ### Note di servizio per l’AI — Non recitare
 
 - **Regia:** a sinistra *Timeo* 22d–e; a destra [dallo Ionio alla costa egizia](regia/mappa-ionio-costa-egizia.svg). Il tratteggio indica una propagazione ipotizzata, non un percorso calcolato.
 - **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, §3 «Ipotesi geografica: Ionio, costa egizia, Sais e Menfi». Per la continuità della memoria scritta, §1 «Timeo: fuoco, acqua e memoria» (23a–c). Nessuna localizzazione degli archivi presunta.
+- **Passi da recitare, in traduzione di lavoro dal greco:** *Timeo* 22c (fuoco e acqua), 22d–e (diluvi in Grecia e acqua dal basso), 23a (archivi nei templi), 23b (un solo diluvio ricordato); 23c è riassunto, non citato. [Testo greco di riscontro](https://adfonteslibrary.org/work-plato-timaeus).
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
