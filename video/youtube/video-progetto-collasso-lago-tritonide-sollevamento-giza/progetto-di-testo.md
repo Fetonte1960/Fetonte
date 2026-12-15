@@ -1,6 +1,8 @@
 # Progetto di testo — Il collasso del Lago tritonide ed il sollevamento della piana di Giza
 
-## Promessa — bozza da approvare
+## Promessa — approvata
+
+[Versione pronta per la voce, senza i riferimenti tra parentesi](promessa-approvata.txt).
 
 ### Da recitare
 
@@ -26,4 +28,4 @@ Partiamo da un primo indizio: le barche di Cheope. Accanto alla Grande Piramide 
 - [Descrizione approvata del video precedente](../video-atlantide-nel-sahara-collasso-lago-tritonide/descrizione.md)
 - [Locandina del video precedente](../video-atlantide-nel-sahara-collasso-lago-tritonide/locandina.jpg)
 
-Il parlato del nuovo video è ancora da definire con Diego.
+La promessa è approvata; il seguito del parlato resta da definire con Diego.

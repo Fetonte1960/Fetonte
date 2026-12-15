@@ -7,6 +7,7 @@
 ## Materiali
 
 - [Progetto di testo](progetto-di-testo.md)
+- [Promessa approvata, solo voce](promessa-approvata.txt)
 - [Atlantide nel Sahara, il collasso del lago Tritonide](../video-atlantide-nel-sahara-collasso-lago-tritonide/README.md): video di riferimento, con [descrizione approvata per i rimandi](../video-atlantide-nel-sahara-collasso-lago-tritonide/descrizione.md).
 - [Regola di archiviazione e riferimento](../REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md)
 
