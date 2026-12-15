@@ -16,9 +16,11 @@ L’archivio pubblico Git `video/youtube/` è il riferimento per trovare e citar
 - Quando rivedi una descrizione, aprila con una o due frasi su che cosa offre quel video. Usa lo stesso messaggio sintetico nel copione introduttivo; una volta pubblicata l’introduzione, prevedi il rimando di ritorno nelle descrizioni pertinenti. La revisione su Git resta una bozza finché non viene pubblicata.
 - Richiama questa regola nella **Nota per l’AI** dei nuovi copioni, senza copiarla per intero. Lo svolgimento del testo resta sotto la guida di Diego, un capitolo alla volta.
 
-## Regia: pagina web pubblica
+## Sito per realizzazione video
 
-Video e video-progetti convivono in `video/youtube/`. La pagina di ciascun progetto sta in `regia/` e può richiamare le locandine delle altre cartelle con percorsi relativi. Per registrare, apri in OBS la pagina pubblicata. La copia locale completa è un ripiego quando serve lavorare offline. Note riservate e dossier privati non entrano nell’archivio pubblico.
+È un **sito di servizio per la regia**: serve a produrre il video velocemente, non a offrire allo spettatore una pagina di approfondimento. Può essere pubblico su Fetonte.it senza essere inserito nella navigazione del sito.
+
+Video e video-progetti convivono in `video/youtube/`. La cartella identifica l’argomento; la sua sottocartella `regia/` ospita solo le schermate necessarie al montaggio in diretta, con rimandi alle locandine e alle mappe già disponibili. Per registrare, apri il link diretto nel browser e cattura la pagina con OBS. La copia locale è un ripiego per lavorare offline. Note riservate e dossier privati non entrano nell’archivio pubblico.
 
 ## Appendice — Nota per l’AI del video sul diluvio di Noè
 
