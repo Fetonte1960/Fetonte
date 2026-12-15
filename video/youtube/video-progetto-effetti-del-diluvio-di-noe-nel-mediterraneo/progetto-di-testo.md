@@ -118,6 +118,18 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 - [Testo approvato di sola voce](capitolo-5-approvato.txt).
 - **Passi da recitare, in traduzione di lavoro dal greco:** *Timeo* 22c (fuoco e acqua), 22d–e (diluvi in Grecia e acqua dal basso), 23a (archivi nei templi), 23b (un solo diluvio ricordato); 23c è riassunto, non citato. [Testo greco di riscontro](https://adfonteslibrary.org/work-plato-timaeus).
 
+## Capitolo 6 — Terremoto e tsunami ai tempi di Ozia
+
+### Apertura — Rimando al video di Amos
+
+**Stato:** rimando impostato, niente da recitare finché la descrizione e la locandina non sono verificate.
+
+### Note di servizio per l’AI — Non recitare
+
+- **Regia:** aprire con la locandina di «Fetonte: Amos e il giorno del Signore | Picchi di solfato e anomalie magnetiche». [Scheda del video](../video-amos-e-il-giorno-del-signore/README.md). Usare integralmente la parte narrativa della descrizione verificata, senza leggere link e righe di servizio.
+- **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Dopo Deucalione: il terremoto ai tempi di Uzzia». Amos 1,1 è il riferimento al terremoto; Zaccaria 14,5 ricorda la fuga. Il possibile tsunami sulla costa è un’ipotesi distinta, non attestata da questi versetti. Tenere separato il terremoto di Ozia dalla data guida del picco di solfato dell’Evento 5.
+- **Approfondimento cartografico:** [Il terremoto ai tempi di Uzzia](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/terremoto-uzzia.html).
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).

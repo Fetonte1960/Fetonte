@@ -33,6 +33,8 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 - [Riscontri storici  del mito di Fetonte nel 2100 a.C.](video-riscontri-storici-mito-fetonte-2100-ac/README.md): titolo e [trascrizione originale](video-riscontri-storici-mito-fetonte-2100-ac/trascrizione.txt) acquisiti; [descrizione ufficiale approvata](video-riscontri-storici-mito-fetonte-2100-ac/descrizione.md); link e locandina da acquisire.
 
+- [Fetonte: Amos e il giorno del Signore · Picchi di solfato e anomalie magnetiche](video-amos-e-il-giorno-del-signore/README.md): descrizione preparata recuperata; URL del singolo video, descrizione pubblicata e trascrizione originale da verificare. Locandina di lavoro recuperata, non ancora su Git.
+
 ## Inventario operativo per il video sul diluvio di Noè
 
 - **V09 — Primo Periodo Intermedio:** [cartella dedicata](V09-primo-periodo-intermedio/README.md), scheda, trascrizione integrale e bozza della descrizione su Git. Locandina e URL del singolo video non verificati nell’archivio; la playlist non sostituisce l’URL dell’episodio. La descrizione pubblicata non è stata confrontata con la bozza.
