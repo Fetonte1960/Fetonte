@@ -4,6 +4,8 @@ Archivio pubblico di lavoro dei video di Fetonte: progetti, schede, descrizioni 
 
 ## Video-progetti
 
+- [Il collasso del Lago tritonide ed il sollevamento della piana di Giza](video-progetto-collasso-lago-tritonide-sollevamento-giza/README.md): ipotesi sul deflusso del Tritonide e sul sollevamento di Giza dopo la costruzione delle piramidi.
+
 - [Effetti del diluvio di Noè nel Mediterraneo](video-progetto-effetti-del-diluvio-di-noe-nel-mediterraneo/README.md): video-progetto in preparazione, non ancora registrato.
 
 ## Video registrati nella timeline
