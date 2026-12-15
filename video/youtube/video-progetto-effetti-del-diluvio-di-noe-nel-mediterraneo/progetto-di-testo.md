@@ -180,6 +180,16 @@ A suggerirci l’ipotesi di uno tsunami è la fuga ricordata da Zaccaria. Il pro
 - **Regia:** [mappa della direzione ipotizzata](regia/mappa-fuga-tsunami-ozia.svg), con partenza schematica nella pianura costiera e movimento verso le alture. Gerusalemme e il Monte degli Ulivi orientano il richiamo di Zaccaria; non sono indicati come approdo dell’onda o meta della fuga.
 - **Riferimento:** [Zaccaria 14,4–5](https://www.bibbiaedu.it/CEI2008/at/Zc/14/); dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Dopo Deucalione: il terremoto ai tempi di Uzzia». La valle appartiene alla scena profetica e la fuga al tempo di Ozia è il paragone. La partenza dalla costa e la salita sono la lettura del modello.
 
+## Capitolo 9 — Conclusioni
+
+### Bozza di parlato — Da approvare
+
+Se accettiamo questo quadro, il terremoto ai tempi di Ozia potrebbe essere uno dei sintomi dell’evento che associamo al Giorno del Signore di Amos.
+
+Se a quel terremoto fosse stato associato uno tsunami, e se quello tsunami rientrasse nel nostro modello dei diluvi nel Mediterraneo, potremmo ipotizzare che lo stesso evento abbia coinvolto anche l’Himalaya, provocando lo scioglimento di parte dei suoi ghiacci.
+
+In conclusione, il legame tra il Levante e l’Himalaya ci darebbe una base per proporre una possibile rotta di Fetonte per questo evento.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
