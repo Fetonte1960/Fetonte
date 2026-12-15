@@ -6,3 +6,8 @@ File originali, archiviati senza ritagli né modifiche.
 - [giza-costruzione-piramide-via-acqua.jpg](giza-costruzione-piramide-via-acqua.jpg): Illustrazione generata: costruzione della piramide e trasporto di blocchi via acqua. Ricostruzione ipotetica.
 - [giza-scavi-funerari.jpg](giza-scavi-funerari.jpg): Illustrazione generata: scavi per strutture funerarie accanto ai canali. Ricostruzione ipotetica.
 - [giza-laguna-funeraria.jpg](giza-laguna-funeraria.jpg): Illustrazione generata: laguna funeraria e navigazione presso il complesso delle piramidi. Ricostruzione ipotetica.
+
+## Fotografie documentarie da Wikimedia Commons
+
+- [barca-cheope-gem.jpg](barca-cheope-gem.jpg): [GEM Khufus Boat front 2025.jpg](https://commons.wikimedia.org/wiki/File:GEM_Khufus_Boat_front_2025.jpg), Matthäus Wander, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Versione Wikimedia ridotta a 1280 px, senza ritagli.
+- [fossa-navale-giza.jpg](fossa-navale-giza.jpg): [GizaBoatPit.jpg](https://commons.wikimedia.org/wiki/File:GizaBoatPit.jpg), Roland Unger, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Immagine originale, senza modifiche.

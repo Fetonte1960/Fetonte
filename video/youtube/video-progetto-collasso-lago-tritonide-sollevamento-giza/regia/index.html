@@ -20,6 +20,7 @@ button{inline-size:44px;block-size:44px;border:1px solid #8798a6;border-radius:5
 button:disabled{opacity:.42;cursor:default}
 button:not(:disabled):hover,button:focus-visible{background:#36536b}
 .evidence{position:relative;min-width:0;background:#000}.overlay{position:absolute;top:clamp(.65rem,3vw,2.4rem);left:clamp(.65rem,3vw,2.4rem);width:min(90vw,34rem);color:#fff8ea;background:#101b25ed;border-left:3px solid #e8ba79;border-radius:4px;padding:clamp(.65rem,1.5vw,1.35rem)}.overlay p{font:600 clamp(1.05rem,2.25vw,1.85rem)/1.2 Georgia,serif;margin:.45em 0}.overlay cite,.source{display:block;font:normal clamp(.72rem,1.15vw,.91rem)/1.32 system-ui}.source{color:#f2c88a}.overlay cite{color:#e0e8ef}@media(max-aspect-ratio:3/4){.overlay{top:auto;bottom:4.7rem;width:calc(100% - 1.3rem)}}
+.boats{grid-template-rows:auto minmax(0,1fr);height:100dvh;padding:clamp(.65rem,2vw,2rem);padding-bottom:4rem;gap:.8rem;background:#111f2d}.boats header{text-align:center}.boats h2{margin:0;font:600 clamp(1.3rem,3vw,2.7rem)/1.07 Georgia,serif}.boats header p{margin:.35rem 0 0;color:#e8ba79;font-size:clamp(.8rem,1.3vw,1.2rem)}.boat-grid{min-height:0;display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(.4rem,1.3vw,1rem);width:100%;max-width:92rem}.boat-grid figure{margin:0;min-height:0;min-width:0;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:.35rem;text-align:center}.boat-grid img{width:100%;height:100%;min-height:0;object-fit:contain}.boat-grid figcaption{font-size:clamp(.65rem,1.1vw,1rem);line-height:1.3}.boat-grid a{color:#d7e7f2}@media(max-aspect-ratio:3/4){.boat-grid{grid-template-columns:1fr;grid-template-rows:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -39,6 +40,12 @@ button:not(:disabled):hover,button:focus-visible{background:#36536b}
 <img src="immagini/giza-profilo-quota-cheope.jpg" alt="Schermata Google Earth con profilo altimetrico attuale presso la piramide di Cheope">
 <figcaption class="overlay"><span class="source">Profilo altimetrico attuale</span><p>Le due piramidi sorgono sullo stesso rialzo, alto circa cento piedi.</p><cite>Erodoto, <i>Storie</i> II, 127, 3 · Parafrasi</cite></figcaption>
 </figure>
+<section class="scene boats" data-scena hidden aria-labelledby="titolo-barche">
+<header><h2 id="titolo-barche">Le barche di Cheope: a che cosa servivano?</h2><p>Trasporto funebre o viaggio nell’aldilà?</p></header>
+<div class="boat-grid">
+<figure><img src="immagini/barca-cheope-gem.jpg" alt="La barca di Cheope rimontata ed esposta al Grand Egyptian Museum"><figcaption>La barca rimontata al Grand Egyptian Museum<br><a href="https://commons.wikimedia.org/wiki/File:GEM_Khufus_Boat_front_2025.jpg">Matthäus Wander</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption></figure>
+<figure><img src="immagini/fossa-navale-giza.jpg" alt="Una delle fosse scavate nella roccia sull’altopiano di Giza"><figcaption>Una fossa navale sull’altopiano<br><a href="https://commons.wikimedia.org/wiki/File:GizaBoatPit.jpg">Roland Unger</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure>
+</div></section>
 </main>
 <nav aria-label="Navigazione della regia">
 <button id="precedente" type="button" aria-label="Schermata precedente" disabled>↑</button>
