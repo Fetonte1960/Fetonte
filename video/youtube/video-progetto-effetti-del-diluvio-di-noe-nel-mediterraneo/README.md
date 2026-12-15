@@ -8,7 +8,8 @@ Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni 
 
 ## Regia
 
-- [Prima schermata: locandina e brano da leggere](regia/index.html). La locandina si apre subito; premere **T** per il brano e **F** per lo schermo intero.
+- [Prima schermata di regia](regia/index.html): mostra la locandina. Le frecce in basso a destra si abilitano quando sono disponibili altre schermate.
+- [Brano da leggere](regia/testo-da-leggere.txt), separato dalla pagina di regia.
 
 ## Materiali di lavoro
 

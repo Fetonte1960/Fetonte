@@ -11,40 +11,45 @@ body{margin:0;background:#000;color:#fff}
 main{width:100%;height:100vh;height:100dvh;display:grid;place-items:center}
 figure{margin:0;display:grid;place-items:center;width:100%;height:100%}
 img{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain}
-.tools{position:fixed;right:.8rem;top:.8rem;z-index:2;display:flex;gap:.45rem;opacity:0}
-.tools:hover,.tools:focus-within,body.show-tools .tools{opacity:1}
-button{color:#fff;background:#191e26;border:1px solid #77808c;border-radius:.35rem;padding:.45rem .7rem;font:inherit;cursor:pointer}
+.wiki-video-nav{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));z-index:20;display:flex;gap:6px;padding:5px;border:1px solid #d5dce1;border-radius:9px;background:#fff;box-shadow:0 2px 8px #0002}
+.wiki-video-nav button{inline-size:44px;block-size:44px;padding:0;display:grid;place-items:center;font:24px/1 Arial,sans-serif;color:#174c77;background:#fff;border:1px solid #d5dce1;border-radius:5px;cursor:pointer}
+.wiki-video-nav button:hover,.wiki-video-nav button:focus-visible{background:#e8eff4}
+.wiki-video-nav button[aria-disabled=true]{opacity:.34;cursor:default}
 .scene-error{max-width:28rem;padding:1rem}
-dialog{max-width:min(42rem,92vw);background:#191e26;color:#fff;border:1px solid #77808c;border-radius:.5rem;padding:1.4rem;line-height:1.55}
-dialog::backdrop{background:#000a}
-h1{font-size:1.2rem;margin:0 0 .75rem}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main id="scene" aria-label="Schermata di regia: rimando al video Riscontri storici del mito di Fetonte nel 2100 a.C.">
-  <figure><img id="locandina" alt="Locandina: Riscontri storici del mito di Fetonte nel 2100 a.C., con la traiettoria rettilinea dall’Egitto all’Himalaya." src="../../video-riscontri-storici-mito-fetonte-2100-ac/locandina-riscontri-storici-fetonte-2100.png"></figure>
+  <figure data-scena><img id="locandina" alt="Locandina: Riscontri storici del mito di Fetonte nel 2100 a.C., con la traiettoria rettilinea dall’Egitto all’Himalaya." src="../../video-riscontri-storici-mito-fetonte-2100-ac/locandina-riscontri-storici-fetonte-2100.png"></figure>
   <p id="errore" class="scene-error" hidden>La locandina non si è caricata. Ricarica la pagina e riprova.</p>
 </main>
-<nav class="tools" aria-label="Controlli di regia">
-  <button type="button" id="testo" title="T">Testo da leggere</button>
-  <button type="button" id="schermo" title="F">Schermo intero</button>
+<nav class="wiki-video-nav" aria-label="Navigazione della regia">
+  <button type="button" id="precedente" title="Schermata precedente" aria-label="Schermata precedente" disabled aria-disabled="true">↑</button>
+  <button type="button" id="successiva" title="Schermata successiva" aria-label="Schermata successiva" disabled aria-disabled="true">↓</button>
 </nav>
-<dialog id="copione" aria-labelledby="titolo-copione">
-  <h1 id="titolo-copione">Testo da leggere · rimando al video</h1>
-  <p>Mettiamo a confronto il Nilo inaridito nella profezia di Neferti, il vento del sud nelle lamentazioni mesopotamiche e le trasformazioni dei fiumi dell’Indo. È da questo percorso che nasce la nostra ipotesi: un passaggio del Distruttore sull’Himalaya avrebbe potuto liberare acqua dai ghiacci e alimentare piogge eccezionali.</p>
-  <form method="dialog"><button>Chiudi</button></form>
-</dialog>
 <script>
-const copione=document.querySelector('#copione');
 const locandina=document.querySelector('#locandina');
-function testo(){if(copione.open){copione.close()}else{copione.showModal()}}
-async function schermo(){try{if(document.fullscreenElement){await document.exitFullscreen()}else if(document.documentElement.requestFullscreen){await document.documentElement.requestFullscreen()}}catch{}}
-document.querySelector('#testo').addEventListener('click',testo);
-document.querySelector('#schermo').addEventListener('click',schermo);
-document.addEventListener('keydown',e=>{if(e.ctrlKey||e.altKey||e.metaKey||e.repeat)return;const k=e.key.toLowerCase();if(k==='t'){e.preventDefault();testo()}else if(k==='f'){e.preventDefault();schermo()}});
-let timer;document.addEventListener('pointermove',()=>{document.body.classList.add('show-tools');clearTimeout(timer);timer=setTimeout(()=>document.body.classList.remove('show-tools'),1200)});
-function error(){locandina.closest('figure').hidden=true;locandina.closest('figure').style.display='none';document.querySelector('#errore').hidden=false}
+const scenes=[...document.querySelectorAll('[data-scena]')];
+const prev=document.querySelector('#precedente'), next=document.querySelector('#successiva');
+let current=0;
+function show(i){
+  if(i<0||i>=scenes.length)return;
+  current=i;
+  scenes.forEach((s,j)=>{s.hidden=j!==current||s.dataset.failed==='true'});
+  prev.disabled=current===0;next.disabled=current===scenes.length-1;
+  for(const button of [prev,next])button.setAttribute('aria-disabled',String(button.disabled));
+}
+prev.addEventListener('click',()=>show(current-1));
+next.addEventListener('click',()=>show(current+1));
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||e.repeat)return;
+  if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();show(current-1)}
+  if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();show(current+1)}
+});
+function error(){const scene=locandina.closest('figure');scene.dataset.failed='true';scene.hidden=true;document.querySelector('#errore').hidden=false}
 locandina.addEventListener('error',error);if(locandina.complete&&!locandina.naturalWidth)error();
+show(0);
 </script>
 </body>
 </html>
