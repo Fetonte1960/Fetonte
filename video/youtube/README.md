@@ -29,6 +29,15 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 - [Diluvio Ziusudra – Kolbrin](Diluvio-Ziusudra-Kolbrin.md): dossier denominato «Video 001» nel diario. Non va rinumerato come V01: V01 nella timeline riguarda Troia V, Creta, Sodoma e gli Hyksos.
 - [**Fetonte, Sodoma e la Linea di San Michele**](Fetonte-Sodoma-Linea-San-Michele.md): episodio in preparazione, con dossier di continuità. [Pagina di avvio](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/#celso) e [mappa per il corpo del video](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/sodoma.html#mappa). Trascrizione della registrazione e URL YouTube non ancora acquisiti. Nessun nuovo ID assegnato qui.
 
+## Inventario operativo per il video sul diluvio di Noè
+
+- **V09 — Primo Periodo Intermedio:** scheda, trascrizione integrale e bozza della descrizione su Git. Locandina e URL del singolo video non verificati nell’archivio; la playlist non sostituisce l’URL dell’episodio. La descrizione pubblicata non è stata confrontata con la bozza.
+- **Video sul 2100 a.C.:** il [dossier pubblico sul diluvio](https://fetonte.it/approfondimenti/diluvio-2100-fetonte.html) rimanda a [questo video](https://youtu.be/9K5A5j6kCXc). Da verificare titolo, descrizione, locandina, trascrizione e corrispondenza con gli ID dell’indice, senza identificarlo automaticamente con V09.
+- **V02 — Cronologia dei patriarchi** e **V06 — Tre periodi intermedi egizi:** analisi in timeline e candidati pertinenti al capitolo iniziale. I materiali da usare in regia non risultano riuniti in schede complete.
+- **Video 001 — Ziusudra:** dossier dedicato e materiale di presentazione. Tenerlo distinto da Noè e da V01. **Sodoma e la Linea di San Michele** e il **diluvio di Noè nel Mediterraneo** sono schede di progetto, non episodi pronti da citare come già pubblicati.
+
+Per il capitolo iniziale, completare per primi il video sul 2100 a.C. e V09. Un rimando è pronto per la regia quando abbiamo identificato l’episodio, verificato la descrizione da leggere e accertato quale locandina mostrare.
+
 ## Archiviazione e riferimenti
 
 Per i nuovi video e quelli ripresi o citati, applica la [Regola per l’archiviazione e il riferimento ai video](REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md). Le indicazioni sui file affiancati qui sotto descrivono il formato precedente, da riordinare progressivamente.
