@@ -8,7 +8,8 @@ Preparare un video introduttivo che esponga il quadro senza ripetere le lezioni 
 
 ## Progetto di testo
 
-- [Bozza del nuovo video](progetto-di-testo.md): apertura con il brano da recitare e prima bozza del capitolo sull’Himalaya.
+- [Progetto di testo](progetto-di-testo.md): introduzione approvata, note per l’AI e parte centrale in preparazione.
+- [Introduzione approvata, solo voce](introduzione-approvata.txt): testo consolidato senza note di servizio.
 
 ## Regia
 

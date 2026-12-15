@@ -1,6 +1,6 @@
 # Effetti del diluvio di Noè nel Mediterraneo — Progetto di testo
 
-Bozza di lavoro guidata da Diego.
+Introduzione approvata dopo la prova di lettura. Il suo [testo consolidato per la voce](introduzione-approvata.txt) non contiene note. La parte centrale resta in preparazione.
 
 **Istruzione per l’AI — non recitare:** quando Diego dice «genera la voce», estrai soltanto il contenuto dei blocchi «Da recitare», nell’ordine in cui compaiono. Non includere titoli, intestazioni, note di servizio, link o bozze. Non aggiungere raccordi né riscrivere il parlato già approvato.
 
@@ -38,6 +38,10 @@ Bozza di lavoro guidata da Diego.
 ### Da recitare
 
 > Ma che effetti ha avuto questo evento nel Mediterraneo? Cercheremo di ricostruirli partendo soprattutto dal Timeo e dal Crizia di Platone, e mettendoli a confronto con alcuni passi della Bibbia.
+
+## Parte centrale — Dossier di riferimento per l’AI, non recitare
+
+Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tempi di Gesù** (reperibile dall’indice privato «La mia attività», area Fetonte). Per il passaggio al Mediterraneo, partire da **«1. Timeo: fuoco, acqua e memoria»**, **«2. Crizia: le alluvioni dell’Attica»**, **«3. Ipotesi geografica: Ionio, costa egizia, Sais e Menfi»** e **«Noè: rilettura locale in un bacino chiuso»**. Usare questi rimandi per verificare la coerenza con il modello, non come testo da leggere. Non anticipare il parlato della parte centrale finché Diego non ne guida lo svolgimento.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
