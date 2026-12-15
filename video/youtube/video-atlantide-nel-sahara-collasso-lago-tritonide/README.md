@@ -7,6 +7,7 @@
 | Materiale | Stato |
 | --- | --- |
 | Link al singolo video | Da acquisire |
+| Descrizione approvata per i rimandi | [Testo integrale](descrizione.md) |
 | Descrizione pubblicata | Da acquisire e verificare |
 | Locandina | [Originale fornito da Diego](locandina.jpg) |
 | Trascrizione originale | [File integrale fornito da Diego](trascrizione.txt) |
