@@ -182,13 +182,15 @@ A suggerirci l’ipotesi di uno tsunami è la fuga ricordata da Zaccaria. Il pro
 
 ## Capitolo 9 — Conclusioni
 
-### Bozza di parlato — Da approvare
+### Da recitare
 
 Se accettiamo questo quadro, il terremoto ai tempi di Ozia potrebbe essere uno dei sintomi dell’evento che associamo al Giorno del Signore di Amos.
 
 Se a quel terremoto fosse stato associato uno tsunami, e se quello tsunami rientrasse nel nostro modello dei diluvi nel Mediterraneo, potremmo ipotizzare che lo stesso evento abbia coinvolto anche l’Himalaya, provocando lo scioglimento di parte dei suoi ghiacci.
 
 In conclusione, il legame tra il Levante e l’Himalaya ci darebbe una base per proporre una possibile rotta di Fetonte per questo evento.
+
+[Testo approvato di sola voce](capitolo-9-conclusioni-approvato.txt).
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
