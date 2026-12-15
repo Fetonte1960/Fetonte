@@ -13,7 +13,7 @@ L’archivio pubblico Git `video/youtube/` è il riferimento per trovare e citar
 ## Come citare e rivedere
 
 - Per ogni affermazione sostanziale, usa il **dossier e la sezione precisa** per controllarne la coerenza con il modello. Per il rimando allo spettatore, usa la **trascrizione** per verificare che il video sviluppi davvero quel punto; indica titolo, link e, se utile, locandina e minuto.
-- Quando rivedi una descrizione, aprila con una o due frasi su che cosa offre quel video. Usa lo stesso messaggio sintetico nel copione introduttivo; una volta pubblicata l’introduzione, prevedi il rimando di ritorno nelle descrizioni pertinenti. La revisione su Git resta una bozza finché non viene pubblicata.
+- **Introduzioni con rimandi: non generare un testo nuovo.** Per ogni video richiamato in presentazione, abbina la locandina e il link a un estratto pertinente della sua descrizione YouTube e riportalo testualmente nel parlato. La trascrizione del video serve a verificare che la descrizione sia fedele al contenuto, non a sostituirla come testo dell’introduzione. Se la descrizione manca o non è adeguata, segnalalo e rivedi prima la descrizione, distinguendo la bozza dal testo pubblicato. Una volta pubblicata l’introduzione, prevedi il rimando di ritorno nelle descrizioni pertinenti.
 - Richiama questa regola nella **Nota per l’AI** dei nuovi copioni, senza copiarla per intero. Lo svolgimento del testo resta sotto la guida di Diego, un capitolo alla volta.
 
 ## Sito per realizzazione video
@@ -24,8 +24,8 @@ Video e video-progetti convivono in `video/youtube/`. La cartella identifica l�
 
 ## Appendice — Nota per l’AI del video sul diluvio di Noè
 
-**Obiettivo.** Preparare un video introduttivo sugli *Effetti del diluvio di Noè nel Mediterraneo, intorno al 2100 a.C.* Lo spettatore deve capire il filo del nuovo video anche se non ha visto i precedenti. Riprendi in poche frasi solo ciò che serve e rimanda alle lezioni già pubblicate per gli approfondimenti.
+**Obiettivo.** Preparare un video introduttivo sugli *Effetti del diluvio di Noè nel Mediterraneo, intorno al 2100 a.C.* Lo spettatore deve capire il filo del nuovo video anche se non ha visto i precedenti. Per richiamare le lezioni già pubblicate, leggi solo gli estratti pertinenti delle loro descrizioni, abbinati alle locandine.
 
 1. **Censisci i video pertinenti.** Per ciascuno raccogli titolo, link, locandina e trascrizione. Distingui i materiali disponibili da quelli mancanti.
 2. **Classifica le trascrizioni per argomento.** Per ogni passaggio utile annota che cosa sviluppa, dove si trova nel video (minuto, se disponibile) e a quale sezione del dossier rimanda. La locandina aiuta lo spettatore a riconoscere la lezione; la trascrizione serve a verificare che tratti davvero quel punto.
-3. **Scrivi sotto la guida di Diego, un capitolo alla volta.** Per ogni affermazione sostanziale, verifica la coerenza con il modello nella sezione citata del dossier. Nel copione rimanda alla lezione pertinente con titolo, link e, quando utile, locandina e minuto. Se manca un riscontro, segnalalo senza colmarlo a memoria.
+3. **Scrivi sotto la guida di Diego, un capitolo alla volta.** Per ogni affermazione sostanziale, verifica la coerenza con il modello nella sezione citata del dossier. Per i rimandi introduttivi, riportane testualmente la descrizione pertinente e abbinala a titolo, link e locandina. Se manca un riscontro, segnalalo senza colmarlo a memoria.
