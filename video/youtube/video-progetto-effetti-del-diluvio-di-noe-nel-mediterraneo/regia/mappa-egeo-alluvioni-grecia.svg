@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="800" height="860" viewBox="768 234 400 430" data-west="-12" data-south="25" data-east="48" data-north="50" data-standard-parallel="42.0">
-<title>Mar Egeo e dintorni</title>
+<title>Mar Egeo e dintorni — l’Attica nel Crizia</title>
 <desc>Base geografica moderna senza confini politici. Coste e laghi GSHHG (Wessel e Smith), risoluzione intermedia tramite Basemap, ritagliati e semplificati. Proiezione equirettangolare, parallelo standard 42° N. WGS84. Non ricostruisce le coste dell'età del Bronzo.</desc>
 <metadata>Fonte: https://www.soest.hawaii.edu/wessel/gshhg/ — GSHHG, GNU Lesser General Public License. Conversione SVG, ritaglio e semplificazione per il progetto Fetonte. Bounds: (-12, 25, 48, 50); x=(lon-(-12))*1600/(60); y=(50-lat)*35.8835394562. </metadata>
 <g id="mare" inkscape:groupmode="layer" inkscape:label="Mare"><rect width="1600" height="897.088" fill="#dce9ed"/></g>
@@ -923,5 +923,10 @@
 <path d="M1025 322L1081 299" stroke="#516271" stroke-width="1.2"/><text class="land" x="1071" y="293">Dardanelli</text>
 <rect x="780" y="636" width="207" height="16" rx="3" fill="#faf7ed" opacity=".92"/><text class="key" x="787" y="647">Coste moderne · base Fetonte / GSHHG</text>
 </g>
-<g id="eventi-localizzati"/>
+<g id="eventi-localizzati" aria-label="Attica: regione descritta in Crizia 111a–b, non epicentro di un evento">
+<ellipse cx="954.7" cy="430.6" rx="13" ry="9" fill="#db7b32" fill-opacity=".29" stroke="#98472a" stroke-width="2"/>
+<path d="M965 435 L987 452 H1003" fill="none" stroke="#98472a" stroke-width="1.8"/>
+<rect x="1001" y="441" width="72" height="23" rx="4" fill="#fff5df" stroke="#98472a" stroke-width="1"/>
+<text x="1008" y="457" style="font:700 13px system-ui,sans-serif;fill:#75351f">Attica</text>
+</g>
 </svg>

@@ -85,7 +85,9 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 - Consultare il dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*: **«1. Timeo: fuoco, acqua e memoria»** e **«2. Crizia: le alluvioni dell’Attica»**.
 - Tenere distinti il quadro dei diluvi ricorrenti nel *Timeo*, il dilavamento dell’Attica in *Crizia* 111a–d e l’episodio specifico dell’Acropoli in *Crizia* 112a. Non confonderli con il diluvio di Deucalione.
 - **Regia:** nella schermata del capitolo, citazione e riferimento del passo a sinistra; [mappa dell’Egeo e dintorni](regia/mappa-egeo-alluvioni-grecia.svg) a destra. Ogni volta che si introduce un passo, mostrare solo il luogo pertinente sulla mappa. Distinguere le localizzazioni esplicite nel testo da quelle proposte nel modello.
-- Schermata impostata; le citazioni, i marcatori degli eventi e il parlato saranno aggiunti sotto la guida di Diego.
+- **Primo passo in schermata:** [*Crizia* 111a–b, testo greco](https://adfonteslibrary.org/work-plato-critias#section-111). A sinistra si mostra l’immagine dello scheletro, in traduzione di lavoro dal greco; a destra si evidenzia l’Attica come regione descritta, non come epicentro di un singolo diluvio.
+- **Citazione a schermo, non da recitare automaticamente:** «Rispetto a com’era allora, quel che resta oggi è come lo scheletro di un corpo malato: la terra fertile e soffice è stata portata via, e della regione non resta che il corpo smagrito.»
+- Il parlato del capitolo resta da definire con Diego.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 

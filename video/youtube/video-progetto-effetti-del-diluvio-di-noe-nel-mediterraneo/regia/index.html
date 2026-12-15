@@ -21,6 +21,9 @@ img{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain}
 .split-scene .chapter{font-size:clamp(.72rem,1.25vw,1.05rem);letter-spacing:.13em;color:#bbd7e7;text-transform:uppercase;margin:0}
 .split-scene h1{font-size:clamp(1.45rem,3.55vw,4rem);line-height:1.04;margin:0}
 .split-scene .passages{font-size:clamp(.9rem,1.65vw,1.45rem);line-height:1.5;color:#d9e3eb;margin:0}
+.split-scene .passages blockquote{margin:.75rem 0;padding-left:.8rem;border-left:3px solid #e6a76c;font-size:clamp(1rem,2.1vw,2rem);line-height:1.35;color:#fff4dc}
+.split-scene .passages cite{font-size:.76em;font-style:normal;color:#bbd7e7}
+.split-scene .passages .context{font-size:.76em;margin:.55rem 0 0}
 .split-scene .map-panel{min-width:0;min-height:0;display:grid;place-items:center;overflow:hidden;background:#ccdde5}
 .split-scene img{width:100%;height:100%;max-height:100dvh;object-fit:contain}
 @media (max-aspect-ratio:3/4){.split-scene{grid-template-columns:1fr;grid-template-rows:minmax(0,35%) minmax(0,65%)}.split-scene figcaption{padding:1rem 1.4rem;gap:.45rem}}
@@ -37,9 +40,13 @@ img{display:block;width:100%;height:100vh;height:100dvh;object-fit:contain}
     <figcaption>
       <p class="chapter">Capitolo 4</p>
       <h1 id="titolo-grecia">Il dialogo di Timeo e Crizia e le alluvioni della Grecia</h1>
-      <div class="passages" aria-label="Area delle citazioni"></div>
+      <div class="passages" aria-label="Prima citazione">
+        <blockquote>«Rispetto a com’era allora, quel che resta oggi è come lo scheletro di un corpo malato: la terra fertile e soffice è stata portata via, e della regione non resta che il corpo smagrito.»</blockquote>
+        <cite>Platone, <i>Crizia</i> 111b · traduzione di lavoro dal greco</cite>
+        <p class="context">Dopo ripetuti diluvi: il suolo scende dalle alture e scompare in mare.</p>
+      </div>
     </figcaption>
-    <div class="map-panel"><img alt="Carta del mar Egeo e dintorni, con Grecia, Ionio, Creta, Anatolia e Dardanelli." src="mappa-egeo-alluvioni-grecia.svg"></div>
+    <div class="map-panel"><img alt="Carta del mar Egeo e dintorni, con l’Attica evidenziata come regione descritta nel Crizia." src="mappa-egeo-alluvioni-grecia.svg"></div>
   </figure>
   <p id="errore" class="scene-error" hidden>La schermata non si è caricata. Ricarica la pagina e riprova.</p>
 </main>
