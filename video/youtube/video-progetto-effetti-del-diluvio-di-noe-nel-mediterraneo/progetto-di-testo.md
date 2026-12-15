@@ -53,9 +53,11 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 
 ### Da recitare
 
-> Nel nostro scenario, un enorme afflusso d’acqua investe l’area del Caucaso. Da lì il modello ipotizza tre direzioni: una verso i Dardanelli, attraverso il Mar Nero; una verso nord; e una verso est, in direzione della Cina.
+> Nel nostro scenario, il calore del Distruttore avrebbe fatto evaporare parte dell’acqua dei ghiacci dell’Himalaya. Quel vapore avrebbe alimentato piogge eccezionali, fino a provocare un grande allagamento nell’area del Caucaso.
 >
-> Oggi ci concentriamo sul primo ramo: quali effetti avrebbe avuto nel Mediterraneo un deflusso di questa portata attraverso i Dardanelli?
+> Da lì ipotizziamo tre direzioni di deflusso: una verso nord, una verso est, in direzione della Cina, e una verso il Mar Nero. Quest’ultima sarebbe proseguita attraverso il Bosforo e il Mar di Marmara, fino allo stretto dei Dardanelli.
+>
+> In questo video approfondiremo gli effetti che quel flusso, passando attraverso lo stretto dei Dardanelli, avrebbe potuto avere nel Mediterraneo.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
