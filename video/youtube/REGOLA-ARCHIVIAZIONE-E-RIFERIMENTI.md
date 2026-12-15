@@ -28,6 +28,10 @@ Quando si riprende un video, rivedere descrizione e locandina insieme, senza una
 2. Se ne serve una nuova, l’AI la realizza con il generatore di immagini e consegna il file a Diego. Non sostituirla con un SVG per comodità di caricamento.
 3. Se va conservata su Git, Diego carica il file una volta nella cartella del video. L’AI collega quel file alla pagina di regia e lo riusa nei video successivi senza duplicarlo.
 
+## Cartografia durante il parlato
+
+Quando il parlato non sta citando un testo specifico o presentando un video da richiamare, usa una mappa pertinente al territorio di cui si parla. Parti dalle basi cartografiche già create per Fetonte; ritaglia l’area e mostra solo i riferimenti utili. Indica quando le coste sono moderne. Aggiungi frecce o traiettorie solo se servono, distinguendo le ipotesi dalla geografia. Nelle note per l’AI indica la frase che fa partire la schermata; non recitare questa istruzione.
+
 ## Sito per realizzazione video
 
 È un **sito di servizio per la regia**: serve a produrre il video velocemente, non a offrire allo spettatore una pagina di approfondimento. Può essere pubblico su Fetonte.it senza essere inserito nella navigazione del sito.

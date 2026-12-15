@@ -30,6 +30,11 @@ Bozza di lavoro guidata da Diego.
 
 ## Promessa del video — Dalla rassegna al Mediterraneo
 
+### Note di servizio per l’AI — Non recitare
+
+- Al termine della rassegna, quando inizia la domanda «Ma che effetti ha avuto questo evento nel Mediterraneo?», passa alla [schermata geografica](regia/mappa-ionio-mediterraneo-orientale.svg): Ionio, Grecia, Dardanelli ed Egitto.
+- La mappa usa le coste moderne della base cartografica Fetonte. È un’inquadratura geografica, non una carta dell’evento né una ricostruzione delle coste antiche.
+
 ### Da recitare
 
 > Ma che effetti ha avuto questo evento nel Mediterraneo? Cercheremo di ricostruirli partendo soprattutto dal Timeo e dal Crizia di Platone, e mettendoli a confronto con alcuni passi della Bibbia.
