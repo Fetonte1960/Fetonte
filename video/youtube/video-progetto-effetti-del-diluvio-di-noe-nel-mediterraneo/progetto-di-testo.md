@@ -66,15 +66,17 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 - **Regia:** mostrare lo [zoom sull’Anatolia](regia/mappa-anatolia-diluvio-noe.svg). Il Grande Ararat è il riferimento cartografico della tradizione biblica; il Monte Cudi è l’identificazione tradizionale di al-Jūdī. Sono luoghi tradizionali dell’approdo, non l’ubicazione del bacino allagato.
 - Riferimenti: [scheda Fetonte sul Diluvio, §1](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#ararat) e [raccolta della Mardin Artuklu University, sezione sulla tradizione del Cudi](https://www.artuklu.edu.tr/dosyalar/inanc_kultur/2.%20ULUSLARARASI%20MEZOPOTAMYA%20KONGRESI%CC%87.pdf#page=640).
 - **Riferimento per l’AI:** dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Noè: rilettura locale in un bacino chiuso». Tenere distinti Pseudo-Apollodoro (*Biblioteca* I, 7, 2: Deucalione e la Ftiotide) ed Erodoto (*Storie* VII, 129–130: conca tessala e sbocco del Peneo). Erodoto non identifica la conca allagata con il diluvio di Deucalione.
-- Prima bozza da provare a voce. «La nostra terra, la terra in cui abitiamo» è la chiave di lettura proposta, non una traduzione alternativa imposta al testo.
+- Testo approvato dopo la prova di lettura, con la conclusione sul bacino in Anatolia. «La nostra terra, la terra in cui abitiamo» è la chiave di lettura proposta, non una traduzione alternativa imposta al testo.
 
 ### 3.1 — Il modello greco: tutta la nostra terra
 
 #### Da recitare
 
-> Per leggere il diluvio di Noè partiamo da un esempio greco. La tradizione di Deucalione ci porta in Tessaglia. Erodoto, in un racconto distinto, descrive la pianura tessala come una conca cinta da montagne. L’acqua dei fiumi vi si raccoglieva prima di trovare uno sbocco verso il mare attraverso la valle del Peneo. Se una conca così si riempie, può finire sott’acqua tutta la terra in cui vive chi la abita.
+> Per interpretare il diluvio di Noè, partiamo da un esempio greco: il diluvio di Deucalione. La sua tradizione ci porta in Tessaglia, dove Erodoto, in un racconto distinto, descrive una pianura chiusa tra le montagne. Le acque dei fiumi si raccoglievano in quella conca prima di trovare uno sbocco verso il mare attraverso la valle del Peneo.
 >
-> È qui che, secondo noi, nasce l’equivoco. Quando leggiamo «tutta la terra», pensiamo subito a tutto il pianeta. Ma chi racconta un diluvio può intendere «la nostra terra, la terra in cui abitiamo». In questo senso non togliamo la parola «universale»: può essere universale per chi lo vive, perché sommerge tutta la sua terra. È con questa chiave che torniamo al racconto di Noè.
+> Questo esempio ci aiuta a capire che cosa può voler dire «tutta la terra». Noi oggi pensiamo subito al pianeta. Ma chi vede sommergere l’intera pianura in cui vive può dire: «È stata sommersa tutta la nostra terra, la terra in cui abitiamo». È in questo senso che leggiamo il diluvio di Noè: universale per chi lo vive, perché investe tutta la sua terra.
+>
+> Interpretiamo quindi il diluvio di Noè come l’allagamento di un bacino in queste zone.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
