@@ -167,6 +167,17 @@ Che cosa ritroviamo negli scavi? A Gerusalemme, nella Città di Davide, gli arch
 - **Regia:** dopo lo zoom dell’Evento 5, testi a sinistra e [mappa di Israele e dintorni](regia/mappa-israele-terremoto-uzia.svg) a destra, con Gerusalemme e Gat.
 - **Riferimenti:** [Amos 1,1](https://www.bibbiaedu.it/CEI2008/at/Am/1/) · [Zaccaria 14,5](https://www.bibbiaedu.it/CEI2008/at/Zc/14/) · [scavi di Gerusalemme, Regev et al.](https://www.pnas.org/doi/10.1073/pnas.2321024121) · [rapporto di Gat, Maeir, fig. 1.29](https://gath.wordpress.com/wp-content/uploads/2026/02/maeir_chapter-1-introduction_in-tell-es-safi-i_wiesbaden_2012.pdf#page=61).
 
+## Capitolo 8 — Uno tsunami ai tempi di Ozia?
+
+### Bozza di parlato — Da approvare
+
+A suggerirci l’ipotesi di uno tsunami è la fuga ricordata da Zaccaria. Il profeta parla di una fuga attraverso la valle fra i monti e la paragona a quella avvenuta durante il terremoto ai tempi di Ozia. Se al terremoto si fosse accompagnata un’onda sulla costa, chi abitava nella pianura costiera avrebbe potuto cercare riparo verso le alture. È questa la direzione che vediamo sulla mappa. Zaccaria ricorda la fuga, ma non dice che sia partita dalla costa.
+
+### Note di servizio per l’AI — Non recitare
+
+- **Regia:** [mappa della direzione ipotizzata](regia/mappa-fuga-tsunami-ozia.svg), con partenza schematica nella pianura costiera e movimento verso le alture. Gerusalemme e il Monte degli Ulivi orientano il richiamo di Zaccaria; non sono indicati come approdo dell’onda o meta della fuga.
+- **Riferimento:** [Zaccaria 14,4–5](https://www.bibbiaedu.it/CEI2008/at/Zc/14/); dossier madre *I diluvi dello Ionio e apocalittica ai tempi di Gesù*, sezione «Dopo Deucalione: il terremoto ai tempi di Uzzia». La valle appartiene alla scena profetica e la fuga al tempo di Ozia è il paragone. La partenza dalla costa e la salita sono la lettura del modello.
+
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
 1. Data: [Diluvio di Noè, §3: la data tradizionale](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/2100-diluvio-noe.html#cronologia).
