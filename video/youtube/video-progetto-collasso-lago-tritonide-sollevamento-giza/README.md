@@ -10,4 +10,4 @@
 - [Atlantide nel Sahara, il collasso del lago Tritonide](../video-atlantide-nel-sahara-collasso-lago-tritonide/README.md): video di riferimento, con [descrizione approvata per i rimandi](../video-atlantide-nel-sahara-collasso-lago-tritonide/descrizione.md).
 - [Regola di archiviazione e riferimento](../REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md)
 
-[Pagina di regia](regia/index.html): schermata della promessa. Locandina e link YouTube del nuovo video non ancora disponibili.
+[Pagina di regia](regia/index.html): apertura con il primo passo di Erodoto. Locandina e link YouTube del nuovo video non ancora disponibili.

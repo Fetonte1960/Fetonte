@@ -14,7 +14,7 @@ In questo video cercheremo di spiegare l’apparente contrasto. Metteremo a conf
 
 ### Regia (non leggere)
 
-- Aprire sulla domanda guida. Passare alla schermata delle camere funerarie su «Erodoto racconta» e a quella della laguna su «Poco dopo».
+- Aprire sulla schermata delle camere funerarie («Erodoto racconta»); passare a quella della laguna su «Poco dopo».
 - Passare al profilo altimetrico su «Ma è sempre Erodoto». La misura mostra il profilo attuale, non un sollevamento misurato nel tempo.
 - Passare alle foto della barca e della fossa navale su «C’è un altro particolare da spiegare». Le foto documentano il reperto e il contesto, non un sollevamento. Riferimento: [Grand Egyptian Museum, Khufu’s Boats Museum](https://gem.eg/collection/khufus-boats-museum/).
 - Le sovrimpressioni sono parafrasi di [Erodoto, *Storie* II, 124 e 127](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/2B%2A.html). Le immagini generate sono contrassegnate come ricostruzioni.
