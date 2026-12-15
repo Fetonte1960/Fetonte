@@ -16,6 +16,14 @@ L’archivio pubblico Git `video/youtube/` è il riferimento per trovare e citar
 - **Introduzioni con rimandi: non generare un testo nuovo.** Per ogni video richiamato in presentazione, abbina la locandina e il link a un estratto pertinente della sua descrizione YouTube e riportalo testualmente nel parlato. La trascrizione del video serve a verificare che la descrizione sia fedele al contenuto, non a sostituirla come testo dell’introduzione. Se la descrizione manca o non è adeguata, segnalalo e rivedi prima la descrizione, distinguendo la bozza dal testo pubblicato. Una volta pubblicata l’introduzione, prevedi il rimando di ritorno nelle descrizioni pertinenti.
 - Richiama questa regola nella **Nota per l’AI** dei nuovi copioni, senza copiarla per intero. Lo svolgimento del testo resta sotto la guida di Diego, un capitolo alla volta.
 
+## Flusso operativo per le locandine
+
+Quando si riprende un video, rivedere descrizione e locandina insieme, senza una revisione generale di tutto l’archivio.
+
+1. Se la locandina esistente è adatta, riusarla senza caricarla di nuovo.
+2. Se ne serve una nuova, l’AI la realizza con il generatore di immagini e consegna il file a Diego. Non sostituirla con un SVG per comodità di caricamento.
+3. Se va conservata su Git, Diego carica il file una volta nella cartella del video. L’AI collega quel file alla pagina di regia e lo riusa nei video successivi senza duplicarlo.
+
 ## Sito per realizzazione video
 
 È un **sito di servizio per la regia**: serve a produrre il video velocemente, non a offrire allo spettatore una pagina di approfondimento. Può essere pubblico su Fetonte.it senza essere inserito nella navigazione del sito.
