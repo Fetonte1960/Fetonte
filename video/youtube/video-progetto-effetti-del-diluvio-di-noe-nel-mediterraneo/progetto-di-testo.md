@@ -122,7 +122,13 @@ Platone dice che l’acqua risale dal basso, ma non dice che venga dal mare. È 
 
 ### Apertura — Rimando al video di Amos
 
-#### Da recitare (pronto per prova di lettura)
+#### Dettato di Diego (data da completare)
+
+> In questo video raccontiamo come, nella nostra ricerca, ci siamo cimentati nella ricerca di riscontri archeologici delle tante catastrofi di cui parla Platone. In particolare, ci siamo interrogati se un evento collocato intorno al …, profetizzato da Amos, rientri nello schema di Fetonte di cui parlano i dialoghi.
+
+#### Descrizione attualmente pubblicata (testo di confronto)
+
+
 
 > Catastrofi che si ripetono nella storia o un’unica fine del mondo? Partiamo dal Contro Celso di Origene e dal racconto di Fetonte in Platone per arrivare a una domanda concreta: quando Amos parla del «giorno del Signore», dell’oscurità a mezzogiorno e della terra che trema, possiamo trovare qualche riscontro nei dati?
 >
