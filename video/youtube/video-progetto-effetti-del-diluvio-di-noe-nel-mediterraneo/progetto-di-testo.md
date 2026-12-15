@@ -9,12 +9,14 @@ Bozza di lavoro guidata da Diego.
 ### Note di servizio per l’AI — Non recitare
 
 - **Regia:** mostrare la locandina del video citato.
-- **Origine del brano:** [descrizione ufficiale](../video-riscontri-storici-mito-fetonte-2100-ac/descrizione.md), ultime due frasi del primo paragrafo. Non leggere il riferimento alla mappa né il link.
+- **Origine del brano:** [descrizione ufficiale](../video-riscontri-storici-mito-fetonte-2100-ac/descrizione.md), riportata integralmente, parola per parola, nella sua parte narrativa. Non leggere il riferimento alla mappa né il link.
 - **Raccordo:** il passaggio al capitolo 1 è ancora da concordare. Non leggere la bozza del capitolo di seguito all’estratto.
 
 ### Da recitare
 
-> Mettiamo a confronto il Nilo inaridito nella profezia di Neferti, il vento del sud nelle lamentazioni mesopotamiche e le trasformazioni dei fiumi dell’Indo. È da questo percorso che nasce la nostra ipotesi: un passaggio del Distruttore sull’Himalaya avrebbe potuto liberare acqua dai ghiacci e alimentare piogge eccezionali.
+> Perché collochiamo il mito di Fetonte intorno al 2100 a.C., nel Primo Periodo Intermedio egizio? In questo video seguiamo una pista che va dal Nilo alla Mesopotamia e all’Himalaya. Mettiamo a confronto il Nilo inaridito nella profezia di Neferti, il vento del sud nelle lamentazioni mesopotamiche e le trasformazioni dei fiumi dell’Indo. È da questo percorso che nasce la nostra ipotesi: un passaggio del Distruttore sull’Himalaya avrebbe potuto liberare acqua dai ghiacci e alimentare piogge eccezionali.
+>
+> Il confronto si allarga alle tradizioni di grandi alluvioni in Cina, ai tempi di Yao, e al racconto biblico di Noè. Nel nostro quadro, il 2100 a.C. è una data di riferimento: i testi e le trasformazioni dei fiumi non datano tutti lo stesso episodio. Teniamo distinto anche il diluvio sumero di Ziusudra, che collochiamo in una fase precedente.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
