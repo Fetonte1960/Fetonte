@@ -7,8 +7,9 @@
 | Materiale | Stato |
 | --- | --- |
 | Link al singolo video | Da acquisire |
+| Descrizione riutilizzabile | [Testo per le segnalazioni](descrizione.md) |
 | Descrizione pubblicata | Da acquisire e verificare |
-| Locandina | Da acquisire |
+| Locandina rivista | [JPG 16:9](locandina.jpg) |
 | Trascrizione originale | [File integrale fornito da Diego](trascrizione.txt) |
 
 [Indice dei video](../README.md) · [Regola di archiviazione](../REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md)
