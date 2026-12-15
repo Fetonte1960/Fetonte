@@ -76,7 +76,7 @@ Consultare il dossier madre privato **I diluvi dello Ionio e apocalittica ai tem
 >
 > Questo esempio ci aiuta a capire che cosa può voler dire «tutta la terra». Noi oggi pensiamo subito al pianeta. Ma chi vede sommergere l’intera pianura in cui vive può dire: «È stata sommersa tutta la nostra terra, la terra in cui abitiamo». È in questo senso che leggiamo il diluvio di Noè: universale per chi lo vive, perché investe tutta la sua terra.
 >
-> Interpretiamo quindi il diluvio di Noè come l’allagamento di un bacino in queste zone.
+> Interpretiamo quindi il diluvio di Noè come l’allagamento di un bacino in queste zone. Così la domanda cambia: dobbiamo spiegare quanta acqua servirebbe a inondare quel bacino, non da dove verrebbe l’enorme quantità d’acqua necessaria a sommergere l’intero pianeta fino alla quota dell’Ararat moderno. La Genesi parla dei monti dell’Ararat come luogo di approdo, ma non ne indica la quota.
 
 ## Riferimenti di servizio per verificare il capitolo 1 — Non recitare
 
