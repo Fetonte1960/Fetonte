@@ -4,8 +4,6 @@ Archivio pubblico di lavoro dei video di Fetonte: progetti, schede, descrizioni 
 
 ## Video-progetti
 
-- [Il collasso del Lago tritonide ed il sollevamento della piana di Giza](video-progetto-collasso-lago-tritonide-sollevamento-giza/README.md): ipotesi sul deflusso del Tritonide e sul sollevamento di Giza dopo la costruzione delle piramidi.
-
 - [Effetti del diluvio di Noè nel Mediterraneo](video-progetto-effetti-del-diluvio-di-noe-nel-mediterraneo/README.md): video-progetto in preparazione, non ancora registrato.
 
 ## Video registrati nella timeline
@@ -32,6 +30,8 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 - [**Fetonte, Sodoma e la Linea di San Michele**](Fetonte-Sodoma-Linea-San-Michele.md): episodio in preparazione, con dossier di continuità. [Pagina di avvio](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/#celso) e [mappa per il corpo del video](https://fetonte1960.github.io/Fetonte-archivio/eventi-fetonte/sodoma.html#mappa). Trascrizione della registrazione e URL YouTube non ancora acquisiti. Nessun nuovo ID assegnato qui.
 
 ## Video di riferimento
+
+- [Il collasso del lago Tritonide e il sollevamento della piana di Giza](video-collasso-lago-tritonide-sollevamento-giza/README.md): caricato il 17 dicembre 2026 · [descrizione per i rimandi](video-collasso-lago-tritonide-sollevamento-giza/descrizione.md) · [locandina](video-collasso-lago-tritonide-sollevamento-giza/locandina.jpg) · [regia](video-collasso-lago-tritonide-sollevamento-giza/regia/). Link YouTube da acquisire.
 
 - [Atlantide nel Sahara, il collasso del lago Tritonide](video-atlantide-nel-sahara-collasso-lago-tritonide/README.md): [trascrizione originale](video-atlantide-nel-sahara-collasso-lago-tritonide/trascrizione.txt) · [locandina](video-atlantide-nel-sahara-collasso-lago-tritonide/locandina.jpg). [Descrizione approvata per i rimandi](video-atlantide-nel-sahara-collasso-lago-tritonide/descrizione.md). Link YouTube da acquisire.
 

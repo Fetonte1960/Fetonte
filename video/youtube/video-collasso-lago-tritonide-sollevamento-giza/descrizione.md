@@ -1,0 +1,3 @@
+Fin dove poteva arrivare una barca carica di pietre al tempo di Cheope? Erodoto racconta di un canale che portava l’acqua del Nilo al complesso funerario. Partiamo da quel racconto, dalle barche ritrovate accanto alla Grande Piramide e dalla scoperta di un antico ramo del Nilo oggi sepolto. Nella nostra ricostruzione, i materiali potevano arrivare per acqua fino ai piedi della piramide.
+
+Per spiegare la differenza di quota che vediamo oggi, propongo un’ipotesi: la piana di Giza potrebbe essersi sollevata dopo la costruzione delle piramidi. Esploro un possibile collegamento con il collasso degli argini del lago Tritonide e con lo spostamento di grandi masse d’acqua, partendo dalla mia proposta di tettonica transglaciale.
