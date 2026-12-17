@@ -1,7 +1,7 @@
 # Il collasso del lago Tritonide e il sollevamento della piana di Giza
 
 **Stato:** caricato su YouTube il 17 dicembre 2026, come comunicato da Diego.  
-**Link al singolo video:** da acquisire. Visibilità e descrizione effettivamente pubblicata non ancora verificate.
+**Link al singolo video:** [guarda su YouTube](https://youtu.be/hX0qgHAN5vc). Visibilità e descrizione integrale non verificate direttamente.
 
 ## Materiali
 

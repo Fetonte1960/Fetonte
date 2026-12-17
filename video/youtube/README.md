@@ -31,7 +31,7 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 ## Video di riferimento
 
-- [Il collasso del lago Tritonide e il sollevamento della piana di Giza](video-collasso-lago-tritonide-sollevamento-giza/README.md): caricato il 17 dicembre 2026 · [descrizione per i rimandi](video-collasso-lago-tritonide-sollevamento-giza/descrizione.md) · [locandina](video-collasso-lago-tritonide-sollevamento-giza/locandina.jpg) · [regia](video-collasso-lago-tritonide-sollevamento-giza/regia/). Link YouTube da acquisire.
+- [Il collasso del lago Tritonide e il sollevamento della piana di Giza](video-collasso-lago-tritonide-sollevamento-giza/README.md): caricato il 17 dicembre 2026 · [YouTube](https://youtu.be/hX0qgHAN5vc) · [descrizione per i rimandi](video-collasso-lago-tritonide-sollevamento-giza/descrizione.md) · [locandina](video-collasso-lago-tritonide-sollevamento-giza/locandina.jpg) · [regia](video-collasso-lago-tritonide-sollevamento-giza/regia/).
 
 - [Atlantide nel Sahara, il collasso del lago Tritonide](video-atlantide-nel-sahara-collasso-lago-tritonide/README.md): [trascrizione originale](video-atlantide-nel-sahara-collasso-lago-tritonide/trascrizione.txt) · [locandina](video-atlantide-nel-sahara-collasso-lago-tritonide/locandina.jpg). [Descrizione approvata per i rimandi](video-atlantide-nel-sahara-collasso-lago-tritonide/descrizione.md). Link YouTube da acquisire.
 
