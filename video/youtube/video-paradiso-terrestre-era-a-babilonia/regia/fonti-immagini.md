@@ -7,3 +7,6 @@
 - Immagine 5: schema delle sorgenti distinte; [FAO, bacino Tigri–Eufrate](https://www.fao.org/4/i0936e/i0936e02.pdf#page=65).
 - Immagine 6: schema della grande ansa nell’attuale Sudan; [UNESCO, Gebel Barkal e siti della regione di Napata](https://whc.unesco.org/en/list/1073/). L’accostamento al Ghicon è interpretativo; vedi [Genesi 2,13 nella Settanta](https://www.biblindex.org/en/bible/septuaginta/ge-2%3A13).
 - Immagine 7: schema originale della lettura geografica estesa. L’arco evidenziato dal Nilo alla Mesopotamia non rappresenta confini storici né una localizzazione accertata del giardino dell’Eden.
+
+# Scena 5 · Illustrazione
+- Immagine 8: ricostruzione visiva generata per il video. Gli scribi e il bacino raffigurano un’ipotesi narrativa, non un’identificazione archeologica.

@@ -11,3 +11,5 @@
 - [Scena 4 approvata: le due ipotesi](scena-04-approvata.txt)
 - [Immagine 5: sorgenti a nord](regia/05-cartina-sorgenti-nord.svg) · [Immagine 6: ansa del Nilo](regia/06-cartina-ansa-del-nilo.svg)
 - [Immagine 7: l’Eden e la Mezzaluna Fertile](regia/07-cartina-mezzaluna-fertile.svg)
+- [Scena 5 approvata: la nostra ipotesi](scena-05-approvata.txt)
+- [Immagine 8: gli scribi osservano il bacino](regia/08-scribi-bacino-babilonia.webp)
