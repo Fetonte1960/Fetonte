@@ -15,3 +15,7 @@
 - [Immagine 8: gli scribi osservano il bacino](regia/08-scribi-bacino-babilonia.webp)
 - [Scena 6 approvata: Enki e la terra di Dilmun](scena-06-approvata.txt)
 - [Immagine 9: l’acqua dolce di Dilmun](regia/09-dilmun-acqua-dolce.webp)
+
+## Ricerca in corso · separata dal copione
+
+- [Cus, Kish e il Ghicon: dossier di ricerca](ricerca-cus-kish-ghicon.md)
