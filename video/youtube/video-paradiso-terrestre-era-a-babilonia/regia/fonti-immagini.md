@@ -10,3 +10,6 @@
 
 # Scena 5 · Illustrazione
 - Immagine 8: ricostruzione visiva generata per il video. Gli scribi e il bacino raffigurano un’ipotesi narrativa, non un’identificazione archeologica.
+
+# Scena 6 · Illustrazione di Dilmun
+- Immagine 9: illustrazione originale generata per il video, ispirata all’arrivo dell’acqua dolce nel racconto sumero [Enki e Ninhursag, vv. 30–62](https://etcsl.orinst.ox.ac.uk/section1/tr111.htm). Non riproduce un sito specifico. Contesto storico: [Qal’at al-Bahrain, antico centro di Dilmun](https://whc.unesco.org/en/list/1192/).

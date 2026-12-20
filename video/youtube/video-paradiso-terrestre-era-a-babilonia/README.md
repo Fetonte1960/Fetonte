@@ -13,3 +13,5 @@
 - [Immagine 7: l’Eden e la Mezzaluna Fertile](regia/07-cartina-mezzaluna-fertile.svg)
 - [Scena 5 approvata: la nostra ipotesi](scena-05-approvata.txt)
 - [Immagine 8: gli scribi osservano il bacino](regia/08-scribi-bacino-babilonia.webp)
+- [Scena 6 approvata: Enki e la terra di Dilmun](scena-06-approvata.txt)
+- [Immagine 9: l’acqua dolce di Dilmun](regia/09-dilmun-acqua-dolce.webp)
