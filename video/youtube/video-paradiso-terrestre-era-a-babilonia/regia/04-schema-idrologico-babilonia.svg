@@ -1,16 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="tit desc">
-<title id="tit">Babilonia e le acque della pianura</title><desc id="desc">Schema ipotetico. Il Tigri e l’Eufrate confluiscono in un bacino all’altezza di Babilonia; due rami ne escono e costeggiano i lati opposti della pianura alluvionale.</desc>
+<title id="tit">Babilonia e le acque della pianura</title><desc id="desc">Schema ipotetico. Il Tigri e l’Eufrate confluiscono in un bacino all’altezza di Babilonia; dal bacino due rami regolati da chiuse costeggiano i lati opposti della pianura alluvionale e alimentano la rete di canali a valle.</desc>
 <defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#cfb49c" stroke-opacity=".15"/></pattern><linearGradient id="sand" x2="1" y2="1"><stop stop-color="#312a24"/><stop offset="1" stop-color="#151b22"/></linearGradient><marker id="flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="1.8" markerHeight="1.8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#87d9ef"/></marker></defs>
 <rect width="1600" height="900" fill="url(#sand)"/><rect x="510" width="1090" height="900" fill="url(#grid)"/><path d="M510 0V900" stroke="#bd9b7e" opacity=".36"/>
 <g fill="#fff2db" font-family="Georgia, serif"><text x="60" y="338" font-size="63">Babilonia</text><text x="60" y="412" font-size="51">e le acque</text><text x="60" y="474" font-size="51">della pianura</text></g>
 <g fill="#edb879" font-family="system-ui,sans-serif"><text x="60" y="228" font-size="25" font-weight="700" letter-spacing="2">RICOSTRUZIONE IPOTETICA</text><text x="60" y="813" fill="#e2d3bb" font-size="20">Schema non in scala</text></g>
 <path d="M872 470Q832 515 820 570Q796 627 769 689Q736 755 720 840H1354Q1320 765 1290 693Q1252 625 1239 557Q1232 514 1193 472Q1041 421 872 470Z" fill="#a88a49" fill-opacity=".29" stroke="#ddba78" stroke-opacity=".4" stroke-width="2" stroke-dasharray="8 8"/>
 <g fill="none" stroke="#87d9ef" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M682 96C697 161 768 167 781 227S836 293 883 325T953 361" marker-end="url(#flow)"/><path d="M1377 97C1359 166 1304 172 1280 233S1221 292 1184 326T1127 361" marker-end="url(#flow)"/><path d="M960 414Q867 466 834 524T776 656Q737 732 696 808" marker-end="url(#flow)"/><path d="M1120 414Q1215 469 1249 533T1300 661Q1340 735 1382 807" marker-end="url(#flow)"/></g>
-<path d="M947 352Q974 333 1014 342Q1042 350 1074 339Q1127 324 1150 367Q1161 388 1144 409Q1117 434 1069 427Q1029 416 995 433Q961 444 930 418Q898 385 947 352Z" fill="#4a9fb5" stroke="#9be1ee" stroke-width="3"/>
+<path d="M919 336Q967 314 1014 329Q1042 340 1074 327Q1162 313 1190 364Q1210 396 1171 423Q1134 448 1074 432Q1029 419 990 437Q936 452 895 419Q858 384 919 336Z" fill="#4a9fb5" stroke="#9be1ee" stroke-width="3"/>
+<g fill="none" stroke="#76c4da" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-label="Rete di canali">
+<path d="M819 549 Q884 555 919 580 T1000 619 L1030 629 M1258 552 Q1203 560 1170 587 T1081 621 L1030 629 M790 623Q854 610 916 635T1030 683 M1279 613Q1209 614 1163 651T1030 683 M765 680Q831 664 887 688T1029 738 M1310 680Q1246 677 1189 701T1029 738 M736 737Q809 724 877 751T1029 801 M1340 737Q1286 726 1213 756T1029 801 M1030 629L1030 801"/>
+<path d="M919 580L916 635 887 688 877 751 859 826 M1170 587L1163 651 1189 701 1213 756 1229 821 M946 708L941 773 M1113 700L1123 774 M809 724L790 784 M1286 726L1302 785" stroke-width="3" opacity=".8"/>
+</g>
+<g fill="none" stroke="#f4b77a" stroke-width="2.5" stroke-dasharray="4 5" opacity=".85"><path d="M923 464Q954 475 988 485"/><path d="M1158 464Q1129 475 1094 485"/></g>
+<g fill="#f3b77f" stroke="#132432" stroke-width="3" aria-label="Due chiuse alle uscite">
+<rect x="892" y="452" width="38" height="13" rx="3" transform="rotate(49 911 459)"/>
+<rect x="1151" y="452" width="38" height="13" rx="3" transform="rotate(-49 1170 459)"/>
+</g>
 <g font-family="system-ui,sans-serif" font-weight="640">
 <text x="734" y="136" fill="#a2e3f0" font-size="34">Eufrate</text><text x="1265" y="123" fill="#a2e3f0" font-size="34">Tigri</text>
-<text x="1038" y="399" fill="#101d26" text-anchor="middle" font-size="29" font-weight="750">Bacino</text>
+<text x="1038" y="399" fill="#101d26" text-anchor="middle" font-size="29" font-weight="750">Grande bacino</text>
 <circle cx="1029" cy="451" r="8" fill="#f3af70"/><text x="1051" y="461" fill="#ffc28a" font-size="35">Babilonia</text>
 <text x="759" y="586" fill="#b9e8f3" font-size="25" text-anchor="end">Ramo 1</text><text x="1301" y="586" fill="#b9e8f3" font-size="25">Ramo 2</text>
-<text x="1041" y="657" text-anchor="middle" fill="#fff2d6" font-size="37">Pianura alluvionale</text><text x="1041" y="702" text-anchor="middle" fill="#f0ddba" font-size="27">a valle</text>
+<text x="1041" y="503" text-anchor="middle" fill="#f4b77a" font-size="25">Chiuse</text>
+<text x="1041" y="547" text-anchor="middle" fill="#fff2d6" font-size="29">Pianura alluvionale</text>
+<text x="1041" y="847" text-anchor="middle" fill="#c6edf5" font-size="26">Rete di canali a valle</text>
 </g></svg>
