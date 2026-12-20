@@ -6,3 +6,5 @@
 - [Scena 2 approvata: dove si trovava Babilonia](scena-02-approvata.txt)
 - [Immagine 2: mappa di Babilonia](regia/02-mappa-babilonia.svg)
 - Immagine 3: [fondazioni della porta di Ishtar](regia/03a-fondazioni-porta-ishtar.webp) e [leone della Via Processionale](regia/03b-leone-via-processionale.webp). [Fonti e crediti](regia/fonti-immagini.md).
+- [Scena 3 approvata: il bacino e i due rami](scena-03-approvata.txt)
+- [Immagine 4: schema idrologico ipotetico](regia/04-schema-idrologico-babilonia.svg)
