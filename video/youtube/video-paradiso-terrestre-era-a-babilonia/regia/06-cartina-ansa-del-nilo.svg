@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="nilo-t nilo-d">
+<title id="nilo-t">La grande ansa del Nilo in Nubia</title><desc id="nilo-d">Il Nilo scorre da Khartum verso Abu Hamad, piega a sud-ovest passando presso Napata e Dongola, poi torna a nord verso l’Egitto. Il nesso con il Ghicon è una lettura ipotetica.</desc>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#cfb49c" stroke-opacity=".14"/></pattern><linearGradient id="sand" x2="1" y2="1"><stop stop-color="#312a24"/><stop offset="1" stop-color="#151b22"/></linearGradient><marker id="flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="1.7" markerHeight="1.7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#87d9ef"/></marker></defs>
+<rect width="1600" height="900" fill="url(#sand)"/><rect x="520" width="1080" height="900" fill="url(#grid)"/><path d="M520 0V900" stroke="#bd9b7e" opacity=".36"/>
+<g fill="#fff2db" font-family="Georgia, serif"><text x="60" y="336" font-size="61">Il Ghicon</text><text x="60" y="412" font-size="61">era il Nilo?</text></g>
+<g fill="#edb879" font-family="system-ui,sans-serif"><text x="60" y="221" font-size="23" font-weight="700" letter-spacing="2">SECONDA IPOTESI</text><text x="62" y="552" fill="#f3e4cf" font-size="24">La grande ansa è in Nubia,</text><text x="62" y="588" fill="#f3e4cf" font-size="24">nell’attuale Sudan.</text><text x="62" y="811" fill="#e2d3bb" font-size="20">Carta schematica</text></g>
+<g font-family="system-ui,sans-serif">
+<path d="M700 250Q876 179 1104 208T1455 292Q1562 369 1492 534T1254 647Q1065 608 923 691T655 661Q592 527 647 370Z" fill="#ad865d" fill-opacity=".22" stroke="#dec2a0" stroke-opacity=".32" stroke-width="2" stroke-dasharray="7 9"/>
+<path d="M551 202H1490" stroke="#e2c6a6" stroke-opacity=".48" stroke-width="2" stroke-dasharray="7 10"/>
+<g fill="#dec2a0" letter-spacing="3" font-size="23"><text x="1045" y="157">EGITTO</text><text x="1045" y="242">SUDAN</text><text x="965" y="435" fill="#e6bf90" opacity=".95">NUBIA</text></g>
+<path d="M1120 804C1133 744 1224 702 1273 616Q1294 579 1290 534Q1285 487 1233 475Q1175 466 1130 498Q1077 550 1018 563Q926 580 881 541Q820 510 826 454Q824 407 874 379Q902 346 848 301Q834 268 867 226Q890 179 893 130" fill="none" stroke="#87d9ef" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#flow)"/>
+<g fill="#fbd099"><circle cx="1120" cy="804" r="7"/><circle cx="1290" cy="534" r="7"/><circle cx="1020" cy="562" r="7"/><circle cx="874" cy="379" r="7"/></g>
+<g fill="#fff2db" font-size="27" font-weight="620"><text x="1151" y="824">Khartum</text><text x="1310" y="538">Abu Hamad</text><text x="969" y="616">Napata</text><text x="675" y="379">Dongola</text></g>
+<text x="891" y="697" fill="#a7e7f4" font-size="34" font-weight="700">Grande ansa</text><text x="1217" y="703" fill="#a7e7f4" font-size="27" font-weight="700">Nilo</text>
+</g>
+<path d="M1515 148V105m-9 12 9-12 9 12" fill="none" stroke="#fff3dd" stroke-width="3"/><text x="1506" y="92" fill="#fff3dd" font-family="system-ui,sans-serif" font-size="24">N</text>
+</svg>

@@ -8,3 +8,5 @@
 - Immagine 3: [fondazioni della porta di Ishtar](regia/03a-fondazioni-porta-ishtar.webp) e [leone della Via Processionale](regia/03b-leone-via-processionale.webp). [Fonti e crediti](regia/fonti-immagini.md).
 - [Scena 3 approvata: il bacino e i due rami](scena-03-approvata.txt)
 - [Immagine 4: schema idrologico ipotetico](regia/04-schema-idrologico-babilonia.svg)
+- [Scena 4 approvata: le due ipotesi](scena-04-approvata.txt)
+- [Immagine 5: sorgenti a nord](regia/05-cartina-sorgenti-nord.svg) · [Immagine 6: ansa del Nilo](regia/06-cartina-ansa-del-nilo.svg)
