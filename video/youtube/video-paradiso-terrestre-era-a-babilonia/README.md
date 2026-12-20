@@ -10,3 +10,4 @@
 - [Immagine 4: schema idrologico ipotetico](regia/04-schema-idrologico-babilonia.svg)
 - [Scena 4 approvata: le due ipotesi](scena-04-approvata.txt)
 - [Immagine 5: sorgenti a nord](regia/05-cartina-sorgenti-nord.svg) · [Immagine 6: ansa del Nilo](regia/06-cartina-ansa-del-nilo.svg)
+- [Immagine 7: l’Eden e la Mezzaluna Fertile](regia/07-cartina-mezzaluna-fertile.svg)

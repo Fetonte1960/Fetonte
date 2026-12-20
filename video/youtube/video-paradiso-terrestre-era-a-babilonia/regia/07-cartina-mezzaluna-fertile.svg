@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="titre descr">
+<title id="titre">Il paradiso terrestre come Mezzaluna Fertile</title><desc id="descr">Carta schematica dell’interpretazione ampia: valle e delta del Nilo, Levante, Mesopotamia tra Tigri ed Eufrate. L’associazione con l’Eden è ipotetica.</desc>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#cfb49c" stroke-opacity=".13"/></pattern><linearGradient id="sand" x2="1" y2="1"><stop stop-color="#312a24"/><stop offset="1" stop-color="#1b2227"/></linearGradient><clipPath id="frame"><rect x="520" y="58" width="1080" height="745"/></clipPath></defs>
+<rect width="1600" height="900" fill="url(#sand)"/><rect x="520" width="1080" height="900" fill="url(#grid)"/><path d="M520 0V900" stroke="#bd9b7e" opacity=".36"/>
+<g fill="#fff2db" font-family="Georgia, serif"><text x="60" y="311" font-size="57">Il paradiso</text><text x="60" y="380" font-size="57">terrestre</text><text x="60" y="464" font-size="52">e la Mezzaluna</text><text x="60" y="525" font-size="52">Fertile</text></g>
+<g fill="#edb879" font-family="system-ui,sans-serif"><text x="60" y="210" font-size="24" font-weight="700" letter-spacing="2">LETTURA GEOGRAFICA</text><text x="62" y="626" fill="#f3e4cf" font-size="23">Dal Nilo alla Mesopotamia,</text><text x="62" y="662" fill="#f3e4cf" font-size="23">passando per il Levante.</text><text x="62" y="811" fill="#e2d3bb" font-size="20">Carta schematica · ipotesi</text></g>
+<g clip-path="url(#frame)">
+<g fill="#2c4b5c" stroke="#8db0b7" stroke-width="1.5" stroke-opacity=".5"><path d="M520 105L618 123L579 154L563 193L618 245L657 255L696 276L754 252L813 280L898 255L941 255L949 280L941 294L945 322L930 354L914 392L898 420L879 441L809 451L758 434L715 441L676 459L629 448L520 434Z"/><path d="M813 486L816 525L852 560L887 567L898 536L914 508L906 560L957 623L988 662L1039 718L1086 805L1000 805L965 735L918 700L887 637L836 571Z"/><path d="M1421 480L1460 483L1499 525L1538 571L1612 602L1612 700L1542 683L1522 630L1483 609L1452 543L1425 515Z"/></g>
+<g fill="none" stroke="#c7cb79" stroke-linecap="round" stroke-linejoin="round"><path opacity=".36" stroke-width="31" d="M777 805L785 770L828 700L828 641L797 616L762 585L746 550L758 525L762 490L777 438"/><path opacity=".41" stroke-width="50" d="M887 448L922 399L957 343L980 298L1027 266L1125 255L1203 266L1245 308L1284 357L1331 413L1378 451"/><path opacity=".58" stroke-width="4" stroke-dasharray="6 8" d="M777 438L820 462L887 448"/></g>
+<g fill="none" stroke="#8fdaeb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M777 805L785 770L828 700L828 641L797 616L762 585L746 550L758 525L762 490L777 438"/><path d="M1128 171L1093 189L1035 196L1047 220L1062 249L1031 270L1066 284L1121 315L1144 340L1187 343L1226 364L1277 403L1320 427L1351 448L1394 455L1429 473"/><path d="M1082 193L1117 214L1160 217L1191 235L1203 252L1230 270L1245 298L1249 329L1277 375L1316 403L1339 424L1386 455L1401 455"/></g>
+<g font-family="system-ui,sans-serif" fill="#f7e8d0" font-weight="650" font-size="24">
+<text x="591" y="321" fill="#c1dfeb">Mediterraneo</text>
+<text x="610" y="577">Egitto</text><text x="779" y="627" fill="#a5e5f1">Nilo</text>
+<text x="819" y="354">Levante</text><text x="1168" y="565">Mesopotamia</text>
+<text x="1076" y="392" fill="#a5e5f1">Eufrate</text><text x="1299" y="323" fill="#a5e5f1">Tigri</text>
+<text x="876" y="739" fill="#c1dfeb" transform="rotate(-32 876 739)">Mar Rosso</text>
+</g></g>
+<g font-family="system-ui,sans-serif"><path d="M548 824h36" stroke="#c7cb79" stroke-width="9" stroke-linecap="round"/><text x="599" y="832" fill="#e8e4bf" font-size="22">Arco delle terre fertili, nella lettura più ampia</text><path d="M1515 148V105m-9 12 9-12 9 12" fill="none" stroke="#fff3dd" stroke-width="3"/><text x="1506" y="91" fill="#fff3dd" font-size="24">N</text></g>
+</svg>
