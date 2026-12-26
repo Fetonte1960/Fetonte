@@ -52,4 +52,18 @@ Esaminiamo la massa dei megaliti. Jean-Pierre Houdin, nel suo studio *The Big Vo
 
 Questi pesi non si trovano a livello del terreno. Il pavimento della Camera del Re è a circa 43 metri di quota; già il soffitto piano si trova a circa 49 metri. Houdin stima che le grandi travi e i puntoni superiori siano stati collocati fra le quote di circa +49 e +62 metri rispetto alla base della piramide. La sommità geometrica dello spiovente è distinta dalla quota di posa delle travi. Perché affrontare una simile impresa? Fonte: rilievo di Maragioglio–Rinaldi, tav. 3; [Houdin, The Second Cavity of the Northeast Edge](https://www.academia.edu/125023544/THE_SECOND_CAVITY_OF_THE_NORTHEAST_EDGE_2024_).
 
+## Promessa e presentazione — lettura continua (scene 4–7)
+
+In questo video vogliamo esaminare una particolare struttura della piramide di Cheope, le cosiddette camere di scarico, e capire perché, a nostro avviso, potrebbe essere considerata una possibile OOPArt.
+
+Osserviamo la sezione interna della piramide. Possiamo riconoscere due ambienti: la Camera della Regina e, più in alto, la Camera del Re.
+
+La Camera della Regina presenta una copertura a doppio spiovente. Nella Camera del Re troviamo invece un soffitto piano formato da enormi travi di granito, sopra il quale si sviluppano cinque camere sovrapposte, sormontate infine da una copertura a doppio spiovente. La spiegazione tradizionale attribuisce a questo complesso una funzione strutturale.
+
+Per comprendere l'entità di questa opera, consideriamo la massa dei suoi elementi. Secondo le stime di Houdin, il più pesante di questi megaliti raggiunge le 62 tonnellate e l'insieme dei 65 elementi supera le 2.500 tonnellate.
+
+Ma il problema ingegneristico non è rappresentato soltanto dal peso. Bisogna considerare anche l'altezza alla quale furono collocati. Il pavimento della Camera del Re si trova a circa 43 metri di quota; le prime travi si trovano a circa 49 metri, mentre gli elementi superiori arrivano a quote di posa intorno ai 62 metri dalla base della piramide.
+
+Ma perché portare elementi così pesanti a una quota tanto elevata, creando problemi tecnologici non indifferenti dal punto di vista esecutivo? È da questa domanda che parte la nostra indagine.
+
 [Continua la dettatura.]
