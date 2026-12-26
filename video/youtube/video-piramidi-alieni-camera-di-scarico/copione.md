@@ -66,4 +66,14 @@ Ma il problema ingegneristico non è rappresentato soltanto dal peso. Bisogna co
 
 Ma perché portare elementi così pesanti a una quota tanto elevata, creando problemi tecnologici non indifferenti dal punto di vista esecutivo? È da questa domanda che parte la nostra indagine.
 
+## Scena 8 — Configurazioni A e B: spiegazione tradizionale (testo approvato)
+
+Cerchiamo innanzitutto di comprendere la spiegazione proposta dagli studiosi. A differenza della Camera della Regina, nella Camera del Re si volle realizzare un soffitto piano. Le grandi travi orizzontali dovevano quindi essere protette dalle sollecitazioni prodotte dalla massa sovrastante. Secondo l'interpretazione tradizionale, la struttura superiore avrebbe deviato questi carichi lateralmente, preservando la Camera del Re. La domanda diventa: perché cinque livelli, invece della soluzione più semplice mostrata a destra?
+
+Nella slide A è il rilievo originale; B è lo schema controfattuale con un solo livello di travi orizzontali e copertura inclinata appoggiata sulla muratura ai lati, sollevata rispetto al soffitto piano. Sopra B è collocato un estratto originale della Camera della Regina. La prospettiva in questa fase è comprensiva, non polemica: ricostruire il miglior argomento a favore della lettura convenzionale, senza attribuire a tutti gli studiosi un'affermazione di crollo non documentata.
+
+## Fase successiva — I nostri dubbi (da sviluppare)
+
+Perché le quattro ulteriori file di travi dovrebbero risolvere un problema strutturale che il doppio spiovente, nella soluzione B, affronterebbe già mediante gli appoggi laterali? Diego vuole entrare nella specifica funzione delle travi, nella separazione dal vano ospitante e nelle condizioni di trasferimento dei carichi. Prima il contraddittorio tecnico, poi la tesi interpretativa.
+
 [Continua la dettatura.]
