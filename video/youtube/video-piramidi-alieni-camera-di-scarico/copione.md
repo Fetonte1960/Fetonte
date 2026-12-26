@@ -20,4 +20,6 @@ Fonti: [Manzanilla et al., Procedencia de la mica de Teotihuacan](https://www.sc
 
 Fonte: [INAH, El túnel y los nuevos hallazgos](https://visitateotihuacan.inah.gob.mx/explora/el-tunel-y-los-nuevos-hallazgos/); [Environmental legacy of pre-Columbian Maya mercury (2022), tabella 2](https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.986119/full) (circa 200 ml indicati sulla base di comunicazione del responsabile degli scavi, non una quantità certa per un originario deposito).
 
+**Raccordo con l'elettrotecnica proposto da Diego:** mica e mercurio richiamano due classi di materiali utilizzate anche nel mondo elettrico moderno: la prima come dielettrico/isolante, il secondo come conduttore allo stato liquido. Per Diego questa associazione suggerisce una possibile chiave OOPArt. La formulazione deve distinguere le proprietà fisiche effettive e gli impieghi moderni dall'inferenza su un impiego elettrico antico, per il quale non è documentato un circuito o un apparato associato a questi reperti. È una domanda tecnica che la ricerca alternativa propone, non una deduzione dalla semplice compresenza in città.
+
 [Continua la dettatura.]
