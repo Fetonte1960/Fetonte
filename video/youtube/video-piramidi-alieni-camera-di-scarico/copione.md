@@ -104,8 +104,8 @@ La lettura di Pincherle ci suggerisce una possibile ragione per cui i costruttor
 
 ## Conclusione proposta
 
-Se questo quadro concettuale acquisisce coerenza, mentre la spiegazione strutturale tradizionale ci lascia, dal nostro punto di vista, interrogativi importanti, ci sembra legittimo considerare lo Zed una possibile OOPArt. La sua particolare collocazione e la complessità della sua costruzione potrebbero allora suggerire una funzione specifica della Grande Piramide, diversa o ulteriore rispetto a quella strettamente funeraria.
+In presenza di una spiegazione funzionale che, dal nostro punto di vista, non è soddisfacente, ci sembra interessante esplorare l'ipotesi di Mario Pincherle: che lo Zed sia l'elemento funzionale centrale della piramide. Se lo interpretiamo come una sorta di antenna, la sua collocazione in quota acquista un possibile significato. In questa chiave diventerebbe comprensibile anche l'enorme impegno tecnologico sostenuto per trasportare e collocare questi megaliti a quelle altezze.
 
-È una chiave di lettura alternativa che proponiamo all'attenzione di chi studia questi monumenti, e un invito al confronto sulle anomalie presentate.
+La coerenza di questa lettura, a fronte degli interrogativi lasciati aperti dall'interpretazione strutturale tradizionale, ci induce a considerare lo Zed una possibile OOPArt: un elemento che potrebbe associare la costruzione della Grande Piramide a una funzione specifica, ulteriore rispetto a quella strettamente funeraria.
 
 [Conclusione da approvare e rifinire.]
