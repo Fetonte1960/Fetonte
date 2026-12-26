@@ -8,6 +8,12 @@ Alcuni appartenenti al mondo accademico si dedicano a criticare la ricerca alter
 
 E noi ricercatori alternativi cerchiamo di difenderci presentando delle pezze d'appoggio, degli indizi che potrebbero incoraggiare queste ipotesi. Richiamiamo qui le piramidi mesoamericane e la presenza di mica nei vari cunicoli.
 
-[Nota da verificare prima della bella copia: Diego ha detto «piramidi Maya»; identificare sito, contesto e fonte della mica, probabilmente Teotihuacan, e il link che intende citare.]
+## Scena 2 — La mica di Teotihuacan
+
+Prendiamo ad esempio Teotihuacan, una grande città del Messico antico. Qui gli archeologi hanno trovato quantità considerevoli di mica, un minerale che non è originario della valle. Nel complesso di Xalla, a nord della Piramide del Sole, sono state recuperate circa 37 chilogrammi di mica lavorata. Sono documentati anche pavimenti rivestiti di mica. È un materiale dalle notevoli proprietà isolanti e dalla struttura lamellare. Perché fu trasportato e impiegato in quei contesti? La ricerca alternativa si è interrogata sulla possibilità di una funzione tecnica diversa da quella decorativa o rituale.
+
+**Verifica documentale:** Teotihuacan non è una città maya. Le analisi di provenienza indicano in particolare i giacimenti di Oaxaca, in Messico, non il Brasile. Diego ricorda una divulgazione che attribuisce al Brasile la provenienza: riportare solo come ipotesi divulgativa non confermata, senza confonderla con i risultati archeometrici. Gli usi documentati comprendono rivestimenti, decorazioni rituali, ornamentali e funerari; non è accertato un impiego elettrico o extraterrestre. Le lamine nell'immagine sono una composizione illustrativa, non un reperto fotografato in situ.
+
+Fonti: [Manzanilla et al., Procedencia de la mica de Teotihuacan](https://www.sciencedirect.com/science/article/pii/S0185122516300327); [INAH, La mica: usos y distribución de un recurso alóctono en Teotihuacan](https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/17656); [studio sui pavimenti di mica](https://www.cambridge.org/core/journals/ancient-mesoamerica/article/blood-obsidian-and-the-teotihuacan-cult-of-the-mirror/4278B64ABA09FDAE789A9AD4AF03FF69).
 
 [Continua la dettatura.]
