@@ -15,3 +15,7 @@ Da definire con Diego: tesi, scaletta, copione, fonti e regia. Distinguere i dat
 ## Domanda centrale del video
 
 Perché la camera del re nella Grande Piramide di Cheope è posta in alto (indicativamente a 50 m, quota da precisare rispetto alla base), mentre la camera funeraria di Chefren è al livello del suolo/roccia di fondazione? È il punto di partenza della tesi di Diego sulla piramide imitativa, non la conclusione. Prima del copione verificare quote, sezioni e riferimenti altimetrici delle due strutture.
+
+## Secondo indizio e ipotesi
+
+La piramide di Chefren è successiva alla Grande Piramide di Cheope secondo la cronologia egittologica. La posizione molto più bassa della camera funeraria suggerisce a Diego un'apparente involuzione costruttiva: se il progetto precedente necessitava della camera in quota per una funzione specifica, perché il successore conserva la forma monumentale ma non quel particolare? Da qui l'ipotesi: Cheope sarebbe la piramide originariamente funzionale, Chefren una piramide imitativa, che riproduce gli elementi chiave senza conservarne necessariamente la funzione. La diversa quota non dimostra da sola l'ipotesi; il video metterà a confronto altri elementi architettonici e possibili spiegazioni.
