@@ -22,6 +22,10 @@ Fonte: [INAH, El túnel y los nuevos hallazgos](https://visitateotihuacan.inah.g
 
 **Raccordo con l'elettrotecnica proposto da Diego:** mica e mercurio richiamano due classi di materiali utilizzate anche nel mondo elettrico moderno: la prima come dielettrico/isolante, il secondo come conduttore allo stato liquido. Per Diego questa associazione suggerisce una possibile chiave OOPArt. La formulazione deve distinguere le proprietà fisiche effettive e gli impieghi moderni dall'inferenza su un impiego elettrico antico, per il quale non è documentato un circuito o un apparato associato a questi reperti. È una domanda tecnica che la ricerca alternativa propone, non una deduzione dalla semplice compresenza in città.
 
+## Scena 3 — Il richiamo all'elettrostatica
+
+Quello degli impieghi elettrici nell'antichità è un tema che abbiamo già coltivato sul nostro canale. Nel mondo dell'elettrotecnica la mica, come dielettrico, permette la separazione delle cariche nei condensatori e dunque l'accumulo di energia elettrostatica. Il mercurio, invece, è un conduttore liquido e potrebbe richiamare il tema del trasferimento di carica. Da questa associazione nasce la nostra ipotesi e il nostro interesse verso questi due materiali insoliti. Il montaggio grafico rappresenta l'analogia moderna, non un circuito archeologicamente rinvenuto.
+
 ## Transizione alla seconda anomalia — Le cosiddette camere di scarico
 
 Un indizio non va cancellato soltanto perché, considerato isolatamente, non dimostra l'ipotesi. Diego sottolinea che il primo esempio serve a introdurre il metodo di confronto delle anomalie; non deve occupare troppo spazio nel video.
