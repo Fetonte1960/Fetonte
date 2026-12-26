@@ -112,3 +112,13 @@ Diego propone che l'interruzione oggi rilevata del North Face Corridor corrispon
 ## Base tecnica delle immagini
 
 Diego conferma che i precedenti lavori grafici si appoggiavano ai rilievi pubblicati da Vito Maragioglio e Celeste Ambrogio Rinaldi, zoomando le tavole e disegnando sopra le porzioni pertinenti. [Registro delle fonti originali: Parte IV Cheope (1965), Parte V Chefren (1966) e tavole Digital Giza](fonti-maragioglio-rinaldi.md). Le immagini annotate dei progetti precedenti non sono ancora acquisite.
+
+## Riscontri successivi e confronti sui contrappesi
+
+Diego ricorda che, dopo un suo intervento, gli ospitatori di TV City apprezzarono una ricerca relativa all'utilizzo di contrappesi in altre piramidi, diverse da Cheope. Il riferimento specifico non è ancora identificato con certezza. Piste documentate:
+
+- Jean-Pierre Houdin, [intervista Muographix, 28 marzo 2023](https://news.muographix.u-tokyo.ac.jp/2023/03/28/researcher-interview-jean-pierre-houdin/news-local/): ipotizza una trincea per contrappeso sulla direttrice dell'attuale causeway di Chefren realizzata per il cantiere di Cheope; motiva la proposta con un tratto di circa 8 m costruito, anziché scavato, nel corridoio di Chefren. Richiama strutture analoghe ad Abu Rawash (Zedefra) e Zawyet el-Aryan. Si tratta dell'interpretazione architettonica di Houdin, non del ritrovamento di un macchinario né di una prova dell'impiego di zavorre d'acqua.
+- Simon Andreas Scheuring, *Construction of the Great Pyramid with pulley-like systems using counter-weights on sliding-ramps*, npj Heritage Science (2025), [DOI 10.1038/s40494-025-02018-w](https://doi.org/10.1038/s40494-025-02018-w): indipendente e importante convergenza con il modello dei tre passaggi, interpreta Grande Galleria, cunicolo ascendente e discendente come rampe di scorrimento per contrappesi, ma propone masse solide e sistemi simili a carrucole. È un articolo di proposta costruttiva su Cheope, non una conferma archeologica dell'uso in altre piramidi.
+- Landreau et al., *On the possible use of hydraulic force to assist with building the step pyramid of Saqqara*, PLOS ONE (2024), [articolo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11299825/): propone un sollevatore idraulico nella piramide a gradoni di Djoser. Il modello sfrutta l'acqua, ma è distinto dal nostro sistema di contrappesi e non è una dimostrazione storica.
+
+Prima di presentare il riferimento ricordato come conferma, identificare autore, data, piramide e riscontro materiale preciso. Conservare queste piste come confronti indipendenti, non assimilarle l'una all'altra.
