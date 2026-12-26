@@ -102,4 +102,10 @@ Nota di regia: a questo punto abbiamo raccolto più dubbi circostanziati sulla f
 
 La lettura di Pincherle ci suggerisce una possibile ragione per cui i costruttori avrebbero voluto portare tanti megaliti a quelle quote: se lo Zed avesse avuto una funzione analoga a quella di un'antenna, la collocazione elevata potrebbe avere un senso funzionale e non soltanto costruttivo. È questa la nostra interpretazione della sua ipotesi, non un dato sperimentale. La presentazione de [Il segreto dell'Arca](https://www.macrolibrarsi.live/libri/__il_segreto_dellarca.php) descrive lo Zed come un'antenna speciale associata alle forze superiori; [il sito di Pincherle](https://www.mariopincherle.it/zed-cheope.html) propone la piramide come protezione della torre. Non abbiamo verificato un passo originale in cui Pincherle attribuisca espressamente la quota al funzionamento di un'antenna: tale collegamento resta una lettura di Diego. L'immagine è un'analogia visiva, non un diagramma del campo fisico della piramide.
 
-[Continua la dettatura.]
+## Conclusione proposta
+
+Se questo quadro concettuale acquisisce coerenza, mentre la spiegazione strutturale tradizionale ci lascia, dal nostro punto di vista, interrogativi importanti, ci sembra legittimo considerare lo Zed una possibile OOPArt. La sua particolare collocazione e la complessità della sua costruzione potrebbero allora suggerire una funzione specifica della Grande Piramide, diversa o ulteriore rispetto a quella strettamente funeraria.
+
+È una chiave di lettura alternativa che proponiamo all'attenzione di chi studia questi monumenti, e un invito al confronto sulle anomalie presentate.
+
+[Conclusione da approvare e rifinire.]
