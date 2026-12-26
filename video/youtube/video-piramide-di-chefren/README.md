@@ -1,4 +1,4 @@
-# La piramide di Chefren, una piramide imitativa
+# Chefren, una piramide imitativa
 
 **Stato:** nuovo progetto video, in ideazione (26 dicembre 2026). Titolo scelto da Diego.
 
