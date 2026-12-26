@@ -22,4 +22,10 @@ Fonte: [INAH, El túnel y los nuevos hallazgos](https://visitateotihuacan.inah.g
 
 **Raccordo con l'elettrotecnica proposto da Diego:** mica e mercurio richiamano due classi di materiali utilizzate anche nel mondo elettrico moderno: la prima come dielettrico/isolante, il secondo come conduttore allo stato liquido. Per Diego questa associazione suggerisce una possibile chiave OOPArt. La formulazione deve distinguere le proprietà fisiche effettive e gli impieghi moderni dall'inferenza su un impiego elettrico antico, per il quale non è documentato un circuito o un apparato associato a questi reperti. È una domanda tecnica che la ricerca alternativa propone, non una deduzione dalla semplice compresenza in città.
 
+## Transizione alla seconda anomalia — Le cosiddette camere di scarico
+
+Un indizio non va cancellato soltanto perché, considerato isolatamente, non dimostra l'ipotesi. Diego sottolinea che il primo esempio serve a introdurre il metodo di confronto delle anomalie; non deve occupare troppo spazio nel video.
+
+Veniamo quindi in Egitto, alla piramide di Cheope. Qui ci troviamo davanti a una seconda anomalia: la struttura sovrapposta alla Camera del Re. Il termine «camere di scarico», secondo la critica di Diego, opera una normalizzazione (normoticità), perché presenta come già attribuita una funzione che invece merita ancora una verifica ingegneristica. È questo il cuore del video: mostrare l'assetto delle travi, la separazione laterale dal vano ospitante e chiedere quale vantaggio statico produca la pila rispetto alla copertura a doppio spiovente. Rimando alla [discussione tecnica e al contraddittorio](../video-piramide-di-chefren/README.md).
+
 [Continua la dettatura.]
