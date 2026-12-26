@@ -36,4 +36,12 @@ Un indizio non va cancellato soltanto perché, considerato isolatamente, non dim
 
 Veniamo quindi in Egitto, alla piramide di Cheope. Qui ci troviamo davanti a una seconda anomalia: la struttura sovrapposta alla Camera del Re. Il termine «camere di scarico», secondo la critica di Diego, opera una normalizzazione (normoticità), perché presenta come già attribuita una funzione che invece merita ancora una verifica ingegneristica. È questo il cuore del video: mostrare l'assetto delle travi, la separazione laterale dal vano ospitante e chiedere quale vantaggio statico produca la pila rispetto alla copertura a doppio spiovente. Rimando alla [discussione tecnica e al contraddittorio](../video-piramide-di-chefren/README.md).
 
+## Scene 4 e 5 — Cheope e le due camere
+
+All'interno della Grande Piramide troviamo due ambienti che ci interessano particolarmente: la cosiddetta Camera della Regina e la Camera del Re. La prima, posta a una quota di circa 21 metri rispetto alla base, è coperta da una volta a doppio spiovente. Le lastre inclinate formano un tetto che può convogliare i carichi lateralmente.
+
+La Camera del Re, invece, ha il pavimento a circa 43 metri di quota e un soffitto piano formato da enormi travi di granito. Al di sopra si trovano altre file di travi, che delimitano cinque vani sovrapposti; soltanto al più alto livello ricompare la copertura inclinata a doppio spiovente. È questa struttura complessa che viene chiamata «camere di scarico». La domanda da cui muoviamo è: perché in questo caso fu necessario costruire tutta quella sovrastruttura, anziché utilizzare uno spiovente immediatamente sopra la stanza?
+
+Fonti visive: V. Maragioglio e C. A. Rinaldi, *L'architettura delle piramidi menfite*, parte IV, tav. 3 fig. 1 e tav. 7 figg. 1–2 (1965), estratte dal PDF trasmesso da Diego, senza ridisegnare le linee o le quote. Il disegno comparativo delle sezioni non è ancora una simulazione del percorso dei carichi.
+
 [Continua la dettatura.]
