@@ -102,10 +102,16 @@ Nota di regia: a questo punto abbiamo raccolto più dubbi circostanziati sulla f
 
 La lettura di Pincherle ci suggerisce una possibile ragione per cui i costruttori avrebbero voluto portare tanti megaliti a quelle quote: se lo Zed avesse avuto una funzione analoga a quella di un'antenna, la collocazione elevata potrebbe avere un senso funzionale e non soltanto costruttivo. È questa la nostra interpretazione della sua ipotesi, non un dato sperimentale. La presentazione de [Il segreto dell'Arca](https://www.macrolibrarsi.live/libri/__il_segreto_dellarca.php) descrive lo Zed come un'antenna speciale associata alle forze superiori; [il sito di Pincherle](https://www.mariopincherle.it/zed-cheope.html) propone la piramide come protezione della torre. Non abbiamo verificato un passo originale in cui Pincherle attribuisca espressamente la quota al funzionamento di un'antenna: tale collegamento resta una lettura di Diego. L'immagine è un'analogia visiva, non un diagramma del campo fisico della piramide.
 
-## Conclusione proposta
+## Raccordo tra interpretazione classica e nuova interpretazione — approvato
 
-In presenza di una spiegazione funzionale che, dal nostro punto di vista, non è soddisfacente, ci sembra interessante esplorare l'ipotesi di Mario Pincherle: che lo Zed sia l'elemento funzionale centrale della piramide. Se lo interpretiamo come una sorta di antenna, la sua collocazione in quota acquista un possibile significato. In questa chiave diventerebbe comprensibile anche l'enorme impegno tecnologico sostenuto per trasportare e collocare questi megaliti a quelle altezze.
+Alla luce delle osservazioni che abbiamo presentato, la spiegazione tradizionale delle cosiddette camere di scarico non ci sembra per niente convincente. Gli stessi dubbi trovano riscontro nelle osservazioni di altri ricercatori. Riteniamo quindi legittimo esplorare altre possibili spiegazioni della funzione di questa struttura.
+
+## Pincherle e la quota — testo approvato
+
+È in questo spazio di ricerca che entra l'ipotesi di Mario Pincherle. Secondo la sua lettura, lo Zed, interpretato come una sorta di antenna, acquista un significato funzionale proprio nella sua collocazione in quota e nell'enorme sforzo richiesto per portare fin lassù quei megaliti. Da qui il ribaltamento: non più soltanto una struttura di protezione, ma il possibile elemento funzionale centrale della piramide.
+
+## Conclusione proposta
 
 La coerenza di questa lettura, a fronte degli interrogativi lasciati aperti dall'interpretazione strutturale tradizionale, ci induce a considerare lo Zed una possibile OOPArt: un elemento che potrebbe associare la costruzione della Grande Piramide a una funzione specifica, ulteriore rispetto a quella strettamente funeraria.
 
-[Conclusione da approvare e rifinire.]
+[Da collaudare con una lettura continua dell'intero video.]
