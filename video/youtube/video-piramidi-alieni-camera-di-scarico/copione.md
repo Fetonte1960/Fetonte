@@ -46,7 +46,7 @@ Fonti visive: V. Maragioglio e C. A. Rinaldi, *L'architettura delle piramidi men
 
 ## Scena 6 — L'ordine di grandezza dei pesi
 
-Esaminiamo la massa dei megaliti. Jean-Pierre Houdin, nel suo studio *The Big Void*, ha calcolato il peso stimato dei singoli elementi: 43 travi orizzontali in cinque livelli e 22 elementi inclinati in calcare, disposti in undici coppie. I singoli pezzi hanno masse comprese fra circa 25 e 62 tonnellate; le stime sommate sono circa 2.523 tonnellate per questi 65 elementi, escluse le altre murature. Mostrare la lista delle masse, per livello, senza mescolare quote e pesi. Fonte: [Houdin, nota informativa 2, p. 32](https://rolandkeller.org/download/the_big_void_en_v2.pdf#page=34). Sono stime geometriche, non pesature.
+Esaminiamo la massa dei megaliti. Jean-Pierre Houdin, nel suo studio *The Big Void*, ha calcolato il peso stimato dei singoli elementi: 43 travi orizzontali in cinque livelli e 22 elementi inclinati in calcare, disposti in undici coppie. Il più pesante di tutti questi megaliti, secondo le stime di Houdin, raggiunge le 62 tonnellate. Sommando le masse dei 65 elementi otteniamo circa 2.523 tonnellate, senza contare le altre murature. Mostrare la lista delle masse, per livello, senza mescolare quote e pesi. Fonte: [Houdin, nota informativa 2, p. 32](https://rolandkeller.org/download/the_big_void_en_v2.pdf#page=34). Sono stime geometriche, non pesature.
 
 ## Scena 7 — L'altezza
 
