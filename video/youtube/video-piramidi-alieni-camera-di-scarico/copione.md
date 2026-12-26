@@ -26,9 +26,9 @@ Fonte: [INAH, El túnel y los nuevos hallazgos](https://visitateotihuacan.inah.g
 
 Quello degli impieghi elettrici nell'antichità è un tema che abbiamo già coltivato sul nostro canale. Nel mondo dell'elettrotecnica la mica, come dielettrico, permette la separazione delle cariche nei condensatori e dunque l'accumulo di energia elettrostatica. Il mercurio, invece, è un conduttore liquido e potrebbe richiamare il tema del trasferimento di carica. A questi due elementi, nella nostra ipotesi, ne aggiungiamo un terzo: l'acqua, che potrebbe costituire una parte del sistema capacitivo, elettricamente separata mediante mica. Mercurio per il trasferimento di carica, acqua come mezzo ipotizzato per l'accumulo e mica per l'isolamento. L'energia elettrostatica si accumulerebbe nel campo elettrico di un eventuale sistema capacitivo: la sola acqua non costituisce un accumulatore; conducibilità, composizione, geometria e separazione degli elettrodi determinerebbero il comportamento. Da questa associazione nasce la nostra ipotesi e il nostro interesse verso questi materiali insoliti. Il montaggio grafico rappresenta l'analogia moderna, non un circuito archeologicamente rinvenuto.
 
-## Promessa del video
+## Promessa del video — testo approvato
 
-In questo video analizzeremo un altro elemento strutturale che, a nostro avviso, potrebbe essere interpretato come un OOPArt: una struttura la cui funzione non troviamo adeguatamente spiegata dalle conoscenze sulle civiltà di quel periodo. Questo apre, nella nostra prospettiva, l'ipotesi che una cultura dotata di conoscenze tecnologiche differenti, eventualmente anche di origine extraterrestre, possa aver concepito quello strumento o quella struttura per uno scopo ben preciso. Cercheremo di far capire perché poniamo questa domanda, entrando nel dettaglio della sua architettura.
+In questo video esaminiamo una struttura della piramide di Cheope: le cosiddette camere di scarico. La spiegazione corrente parla di una funzione strutturale. Noi mostreremo perché, nella nostra lettura, quella funzione resta problematica, guardando alla struttura, agli appoggi e al percorso dei carichi. Da qui può aprirsi anche la domanda più radicale: siamo davanti a una possibile OOPArt?
 
 ## Transizione alla seconda anomalia — Le cosiddette camere di scarico
 
