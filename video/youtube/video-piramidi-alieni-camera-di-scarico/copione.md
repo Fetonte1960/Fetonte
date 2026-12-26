@@ -44,4 +44,12 @@ La Camera del Re, invece, ha il pavimento a circa 43 metri di quota e un soffitt
 
 Fonti visive: V. Maragioglio e C. A. Rinaldi, *L'architettura delle piramidi menfite*, parte IV, tav. 3 fig. 1 e tav. 7 figg. 1–2 (1965), estratte dal PDF trasmesso da Diego, senza ridisegnare le linee o le quote. Il disegno comparativo delle sezioni non è ancora una simulazione del percorso dei carichi.
 
+## Scena 6 — L'ordine di grandezza dei pesi
+
+Esaminiamo la massa dei megaliti. Jean-Pierre Houdin, nel suo studio *The Big Void*, ha calcolato il peso stimato dei singoli elementi: 43 travi orizzontali in cinque livelli e 22 elementi inclinati in calcare, disposti in undici coppie. I singoli pezzi hanno masse comprese fra circa 25 e 62 tonnellate; le stime sommate sono circa 2.523 tonnellate per questi 65 elementi, escluse le altre murature. Mostrare la lista delle masse, per livello, senza mescolare quote e pesi. Fonte: [Houdin, nota informativa 2, p. 32](https://rolandkeller.org/download/the_big_void_en_v2.pdf#page=34). Sono stime geometriche, non pesature.
+
+## Scena 7 — L'altezza
+
+Questi pesi non si trovano a livello del terreno. Il pavimento della Camera del Re è a circa 43 metri di quota; già il soffitto piano si trova a circa 49 metri. Houdin stima che le grandi travi e i puntoni superiori siano stati collocati fra le quote di circa +49 e +62 metri rispetto alla base della piramide. La sommità geometrica dello spiovente è distinta dalla quota di posa delle travi. Perché affrontare una simile impresa? Fonte: rilievo di Maragioglio–Rinaldi, tav. 3; [Houdin, The Second Cavity of the Northeast Edge](https://www.academia.edu/125023544/THE_SECOND_CAVITY_OF_THE_NORTHEAST_EDGE_2024_).
+
 [Continua la dettatura.]
