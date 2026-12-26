@@ -6,9 +6,11 @@ Video autonomo di Fetonte, avviato il 26 dicembre 2026. Diego detta il racconto;
 - [Dossier di ricerca precedente: Chefren, una piramide imitativa](../video-piramide-di-chefren/README.md)
 - [Fonti tecniche Maragioglio e Rinaldi](../video-piramide-di-chefren/fonti-maragioglio-rinaldi.md)
 
-Il nuovo titolo esprime il taglio incisivo scelto da Diego: discutere il significato della struttura sovrapposta alla Camera del Re e il metodo di confronto delle spiegazioni concorrenti. Il dossier precedente rimane il riferimento documentale; non anticipare le scene o il testo che Diego deve ancora dettare.
+Il nuovo titolo esprime il taglio incisivo scelto da Diego: discutere il significato della struttura sovrapposta alla Camera del Re e il metodo di confronto delle spiegazioni concorrenti. Il dossier precedente rimane il riferimento documentale. La lettura completa è stata approvata e registrata con OBS Studio il 26 dicembre 2026; Diego ha confermato il buon esito della registrazione. Il video non è ancora indicato come pubblicato.
 
 ## Regia
 
-- Apertura: titolo, già predisposta.
-- Scene successive: da definire durante la dettatura.
+- 13 schermate: copertina, introduzione, mica, mercurio/acqua, sezione della piramide, camere, pesi, quote, confronto A/B, appoggi dello spiovente, pianta di Davison, Zed, antenna.
+- [Lettura definitiva registrata](lettura.md) (testo nell'ordine delle schermate).
+- [Copione di lavoro e fonti](copione.md).
+- Metodo di registrazione collaudato: voce della chiamata Dot catturata con OBS, immagini della regia in Chrome a schermo intero, avanzamento manuale. Un conto alla rovescia di Diego avvia la lettura; alla conclusione nessun commento aggiuntivo. Per la pubblicazione non monetizzata, inserire la nota «Voce generata con l'intelligenza artificiale».
