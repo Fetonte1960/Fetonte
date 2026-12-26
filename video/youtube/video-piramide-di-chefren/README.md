@@ -45,3 +45,5 @@ Fonti di confronto: [Houdin/Dassault Systèmes, 34 clues for the theory, p. 31](
 ## Ipotesi costruttiva dell'ospitata
 
 Nella ricostruzione di Diego, l'insieme dei cunicoli interni di Cheope viene interpretato in modo unitario come un enorme montacarichi, predisposto per il sollevamento e la messa in opera dei pesanti elementi della Camera del Re, dei cinque livelli delle cosiddette camere di scarico e dei grandi lastroni superiori. Il termine descrive un'ipotesi di funzione durante la costruzione, non un meccanismo accertato. Il problema della necessità delle strutture sovrastanti rimane distinto da quello di come i materiali furono trasportati e sollevati.
+
+Nel modello proposto, i cunicoli stretti e inclinati avrebbero ospitato zavorre mobili in legno riempite d'acqua, utilizzate come contrappesi del sistema di sollevamento. È una specifica ipotesi meccanica di Diego, da confrontare in seguito con sezioni dei passaggi, pendenze, volume disponibile, masse, attriti, eventuale percorso delle funi e alimentazione/scarico dell'acqua.
