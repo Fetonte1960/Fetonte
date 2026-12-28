@@ -1,6 +1,6 @@
 # Chefren, una piramide emulativa
 
-**Stato:** testo e regia approvati, prova di lettura integrale con OBS riuscita il 28 dicembre 2026. Titolo YouTube concordato: «Chefren: una piramide emulativa». Pubblicazione su YouTube da confermare.
+**Stato:** testo e regia approvati, prova di lettura integrale con OBS riuscita il 28 dicembre 2026. Titolo YouTube concordato: «Chefren: una piramide emulativa». Pubblicazione su YouTube confermata da Diego il 28 dicembre 2026; URL del singolo video da acquisire.
 
 **Materiali fondamentali:** [Testo approvato](lettura.md) · [Descrizione consegnata per YouTube](descrizione.md) · [Locandina YouTube JPG](locandina.jpg) · [Regia a 12 scene](regia/index.html).
 

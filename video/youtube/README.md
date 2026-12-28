@@ -4,6 +4,8 @@ Archivio pubblico di lavoro dei video di Fetonte: progetti, schede, descrizioni 
 
 ## Video-progetti
 
+- [Fetonte e il diluvio che distrusse Ninive](video-progetto-fetonte-e-il-diluvio-che-distrusse-ninive/README.md): progetto aperto il 28 dicembre 2026; Naum, tradizione di Diodoro, archeologia del 612 a.C. e anomalie naturali contemporanee.
+
 - [Effetti del diluvio di Noè nel Mediterraneo](video-progetto-effetti-del-diluvio-di-noe-nel-mediterraneo/README.md): video-progetto in preparazione, non ancora registrato.
 
 ## Video registrati nella timeline
@@ -33,7 +35,7 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 - [Piramidi, alieni e la camera di scarico](video-piramidi-alieni-camera-di-scarico/README.md): registrato il 26 dicembre 2026 e pubblicato secondo Diego · [locandina originale](video-piramidi-alieni-camera-di-scarico/locandina.jpg) · [descrizione consegnata](video-piramidi-alieni-camera-di-scarico/descrizione.md) · [lettura definitiva](video-piramidi-alieni-camera-di-scarico/lettura.md). Link YouTube da acquisire.
 
-- [Chefren: una piramide emulativa](video-piramide-di-chefren/README.md): registrazione riuscita, pubblicazione YouTube da confermare · [testo approvato](video-piramide-di-chefren/lettura.md) · [regia](video-piramide-di-chefren/regia/) · [locandina](video-piramide-di-chefren/locandina.jpg) · [descrizione](video-piramide-di-chefren/descrizione.md).
+- [Chefren: una piramide emulativa](video-piramide-di-chefren/README.md): registrazione riuscita, pubblicazione confermata da Diego il 28 dicembre 2026 (URL YouTube da acquisire) · [testo approvato](video-piramide-di-chefren/lettura.md) · [regia](video-piramide-di-chefren/regia/) · [locandina](video-piramide-di-chefren/locandina.jpg) · [descrizione](video-piramide-di-chefren/descrizione.md).
 
 - [Il collasso del lago Tritonide e il sollevamento della piana di Giza](video-collasso-lago-tritonide-sollevamento-giza/README.md): caricato il 17 dicembre 2026 · [YouTube](https://youtu.be/hX0qgHAN5vc) · [descrizione per i rimandi](video-collasso-lago-tritonide-sollevamento-giza/descrizione.md) · [locandina](video-collasso-lago-tritonide-sollevamento-giza/locandina.jpg) · [regia](video-collasso-lago-tritonide-sollevamento-giza/regia/).
 
