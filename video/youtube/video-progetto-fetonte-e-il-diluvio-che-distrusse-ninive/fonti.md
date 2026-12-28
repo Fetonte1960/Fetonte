@@ -43,3 +43,17 @@ Il 614 è cronologicamente vicino; il 606 è nominalmente successivo. Sorgenti e
 2. Allargare la ricerca a siti indipendenti in Anatolia, Levante, Zagros e Mesopotamia, distinguendo incendi da guerra da alluvioni o danni sismici.
 3. Confrontare il 614 e il 606 a.C. con dati dendrocronologici, altri proxy e cronologie di eruzioni. Non confondere gli anni della serie HolVol con determinazioni esatte del giorno o della causa.
 4. Redigere copione e regia solo dopo il confronto con Diego.
+
+## Indizio guida: i profeti successivi ad Amos e il giorno del Signore
+
+Diego ha indicato il 28 dicembre 2026 la successione degli annunci profetici successivi ad Amos come indizio centrale. Separare le datazioni del ministero dei profeti da quelle di redazione dei singoli oracoli: non presumere che tutti si riferiscano allo stesso evento.
+
+- [Amos 5,18–20](https://www.bibbiaedu.it/CEI2008/at/Am/5/): VIII secolo a.C., giorno del Signore come tenebre invece di luce; [8,9](https://www.bibbiaedu.it/CEI2008/at/Am/8/) oscuramento del sole nel corso del giorno.
+- [Isaia 2,12–21](https://www.bibbiaedu.it/CEI2008/at/Is/2/): giorno del Signore, abbassamento delle potenze e terra scossa; verificare datazione specifica dell'oracolo. [Isaia 13](https://www.bibbiaedu.it/CEI2008/at/Is/13/) contiene oscuramento astrale ma riguarda Babilonia; secondo la nota CEI può essere esilico o immediatamente successivo, quindi non una sicura testimonianza anteriore a Ninive.
+- **Sofonia è il ponte più diretto:** [introduzione CEI](https://www.bibbiaedu.it/CEI2008/at/Sof/) colloca la predicazione sotto Giosia, presumibilmente prima della riforma del 622 a.C.; [1,14–18](https://www.bibbiaedu.it/CEI2008/at/Sof/1/) associa al giorno del Signore oscuramento, nubi e fuoco; [2,13–15](https://www.bibbiaedu.it/CEI2008/at/Sof/2/) annuncia specificamente la rovina di Ninive e Assur. Il legame letterario tra i due temi è interno allo stesso libro. Verificare storia redazionale e data relativa dell'oracolo contro Ninive prima di giudicarne l'anteriorità effettiva al 612.
+- [Naum 1–3](https://www.bibbiaedu.it/CEI2008/at/Na/): VII secolo a.C.; presenta immagini di giudizio mediante tempesta, terremoto, piena e fuoco e oracoli specifici sulla città. Non è necessario che ricorra la formula tecnica «giorno del Signore» per il confronto tematico.
+- [Geremia 46,2–10](https://www.bibbiaedu.it/CEI2008/at/Ger/46/): oracolo sulla battaglia di Carchemis del 605 a.C., con giorno della vendetta divina e immagini fluviali; ancora cronologica distinta e successiva alla caduta di Ninive.
+- [Gioele, introduzione CEI](https://www.bibbiaedu.it/CEI2008/at/Gl/introduzione/): temi paralleli e fenomeni cosmici, ma datazione discussa; non usarlo come prova di anteriorità al 612.
+
+Ipotesi di lavoro per il video: approfondire soprattutto Sofonia e Naum, con il precedente di Amos e il controllo cronologico di Geremia. Distinguere il possibile richiamo a eventi naturali dalla teologia del giudizio e dal linguaggio figurato della tradizione profetica.
+
