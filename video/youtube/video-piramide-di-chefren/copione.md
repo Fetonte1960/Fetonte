@@ -32,4 +32,8 @@ Partiamo dalla spiegazione tradizionale. Secondo l'interpretazione egittologica,
 
 *Riferimenti:* [Digital Giza, Royal Pyramid Complexes](https://giza.fas.harvard.edu/lessons/royal-pyramid-complexes/); [Metropolitan Museum of Art, Egypt in the Old Kingdom](https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c). L'ascesa celeste è documentata nella religione funeraria; la spiegazione specifica della quota della camera è una lettura simbolica da sottoporre al confronto, non un'asserzione univoca dell'egittologia.
 
+## 6 — La promessa del video
+
+Ma se dietro un simile sforzo vi era davvero il desiderio di evocare l'ascesa del faraone verso le stelle, in questo video ci poniamo una domanda: perché, nella piramide successiva, quella di Chefren, un simile sforzo non venne ripetuto e la camera funeraria principale fu collocata in prossimità del livello del suolo?
+
 Il seguito sarà definito con Diego.
