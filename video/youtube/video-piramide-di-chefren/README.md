@@ -1,6 +1,6 @@
-# Chefren, una piramide imitativa
+# Chefren, una piramide emulativa
 
-**Stato:** nuovo progetto video, in ideazione (26 dicembre 2026). Titolo scelto da Diego.
+**Stato:** prossimo video, in preparazione (27 dicembre 2026). Titolo concordato con Diego: «Chefren, una piramide emulativa» (la precedente formulazione era «imitativa»).
 
 ## Contesto
 
