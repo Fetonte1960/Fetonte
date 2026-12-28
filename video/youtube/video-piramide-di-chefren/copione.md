@@ -46,4 +46,12 @@ Per collocarli in quella posizione non serviva quindi una grande infrastruttura 
 
 *Regia da definire dopo l'approvazione del testo:* foto esterna, sezione della piramide con evidenziato il livello di base e dettaglio della copertura. Fonti e quote da precisare sui rilievi originali; nessun disegno di meccanismi aggiuntivi ancora necessario.
 
+## 8 — La nostra ipotesi: una piramide emulativa
+
+Da questa differenza nasce la nostra ipotesi. E se i promotori della costruzione della piramide di Cheope fossero stati diversi da quelli della piramide di Chefren?
+
+I secondi avrebbero potuto imitare la forma monumentale della prima, senza però riprodurre le sue straordinarie complessità interne e l'enorme apparato necessario a collocare la Camera del Re e i grandi monoliti a quelle quote. Forse neppure loro comprendevano la ragione di quello sforzo.
+
+La piramide di Chefren sarebbe dunque una piramide emulativa: riproduce la forma del monumento precedente, ma non necessariamente la sua funzione originaria.
+
 Il seguito sarà definito con Diego.
