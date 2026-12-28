@@ -36,4 +36,18 @@ Partiamo dalla spiegazione tradizionale. Secondo l'interpretazione egittologica,
 
 Ma se dietro un simile sforzo vi era davvero il desiderio di evocare l'ascesa del faraone verso le stelle, in questo video ci poniamo una domanda: perché, nella piramide successiva, quella di Chefren, un simile sforzo non venne ripetuto e la camera funeraria principale fu collocata in prossimità del livello del suolo?
 
+## 7 — La camera funeraria di Chefren
+
+Osserviamo adesso la piramide di Chefren.
+
+A differenza di quella di Cheope, la camera funeraria principale si trova in prossimità della base della piramide, parzialmente ricavata nella roccia.
+
+La sua copertura è costituita da grandi lastroni disposti a doppio spiovente.
+
+La collocazione di questi elementi avrebbe quindi richiesto uno sforzo assai minore rispetto a quello sostenuto nella piramide di Cheope, senza la necessità di trasportare enormi monoliti a cinquanta o sessanta metri di altezza.
+
+Viene così meno proprio quella difficoltà costruttiva che abbiamo cercato di spiegare nel video precedente.
+
+*Regia da definire dopo l'approvazione del testo:* foto esterna, sezione della piramide con evidenziato il livello di base e dettaglio della copertura. Fonti e quote da precisare sui rilievi originali; nessun disegno di meccanismi aggiuntivi ancora necessario.
+
 Il seguito sarà definito con Diego.
