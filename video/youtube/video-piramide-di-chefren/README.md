@@ -2,6 +2,8 @@
 
 **Stato:** prossimo video, in preparazione (27 dicembre 2026). Titolo concordato con Diego: «Chefren, una piramide emulativa» (la precedente formulazione era «imitativa»).
 
+**Regia iniziale · 28 dicembre 2026.** [Apri il sito di regia](https://fetonte.it/video/youtube/video-piramide-di-chefren/regia/). Riepilogo: locandina del precedente video «Piramidi, alieni e la camera di scarico», poi le nove schermate tecniche originali (sezione generale, Camera del Re, pesi, quote, confronto A/B, appoggi dello spiovente, pianta di Davison, Zed, analogia dell'antenna). Le immagini e le annotate tavole provengono direttamente dalla regia precedente. Il riepilogo è seguito da una nuova domanda centrale: «Perché impiegare tutte queste energie per portare quei megaliti a una quota così importante?». Il resto del video verrà costruito con Diego, senza anticipare le scene.
+
 ## Contesto
 
 - Serie di Diego sulla piramide di Cheope e la piana di Giza: i video antecedenti non sono ancora tutti archiviati.
