@@ -26,4 +26,10 @@ Ma oggi spostiamo l'attenzione dal come al perché. Perché impiegare tutte ques
 
 *Nota di regia:* identificare data, titolo e link dell'ospitata esatta prima di visualizzare un riferimento puntuale. Non attribuire a Houdin l'ipotesi completa di Diego; distinguere il sistema da lui proposto e i successivi indizi. Il riferimento a Scheuring è [Construction of the Great Pyramid with pulley-like systems using counter-weights on sliding-ramps](https://doi.org/10.1038/s40494-025-02018-w), *npj Heritage Science* 13, 473, pubblicato il 25/09/2025. La convergenza riguarda l'uso dei cunicoli come rampe di contrappeso; non implica derivazione né coincidenza dei meccanismi. La data dell'ospitata va verificata prima di una dichiarazione di priorità cronologica puntuale.
 
+## 5 — L'interpretazione funeraria
+
+Partiamo dalla spiegazione tradizionale. Secondo l'interpretazione egittologica, la Camera del Re era destinata alla sepoltura del faraone. Nella concezione religiosa dell'antico Egitto, il sovrano defunto era destinato a raggiungere il cielo e a unirsi alle stelle imperiture. In questa lettura simbolica, la collocazione della camera in alto potrebbe quindi evocare la sua destinazione finale nell'oltretomba.
+
+*Riferimenti:* [Digital Giza, Royal Pyramid Complexes](https://giza.fas.harvard.edu/lessons/royal-pyramid-complexes/); [Metropolitan Museum of Art, Egypt in the Old Kingdom](https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c). L'ascesa celeste è documentata nella religione funeraria; la spiegazione specifica della quota della camera è una lettura simbolica da sottoporre al confronto, non un'asserzione univoca dell'egittologia.
+
 Il seguito sarà definito con Diego.
