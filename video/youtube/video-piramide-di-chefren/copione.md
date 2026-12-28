@@ -38,13 +38,9 @@ Ma se dietro un simile sforzo vi era davvero il desiderio di evocare l'ascesa de
 
 ## 7 — La camera funeraria di Chefren
 
-Osserviamo adesso la piramide di Chefren.
+E infatti, come possiamo vedere dai disegni della piramide di Chefren, la camera funeraria è ricavata alla quota di base, nella roccia di fondazione. Anche i due lastroni inclinati che vediamo in sezione, disposti a formare una copertura a doppio spiovente, si trovano in prossimità del livello del suolo.
 
-A differenza di quella di Cheope, la camera funeraria principale si trova in prossimità della base della piramide, parzialmente ricavata nella roccia.
-
-La sua copertura è costituita da grandi lastroni disposti a doppio spiovente.
-
-La collocazione di questi elementi avrebbe quindi richiesto uno sforzo assai minore rispetto a quello sostenuto nella piramide di Cheope, senza la necessità di trasportare enormi monoliti a cinquanta o sessanta metri di altezza.
+Per collocarli in quella posizione sarebbe stato quindi sufficiente trascinarli fino alla camera e metterli in opera, senza ricorrere a una particolare infrastruttura di sollevamento per portarli a cinquanta o sessanta metri di altezza.
 
 Viene così meno proprio quella difficoltà costruttiva che abbiamo cercato di spiegare nel video precedente.
 
