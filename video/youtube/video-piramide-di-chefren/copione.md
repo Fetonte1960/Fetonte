@@ -1,6 +1,6 @@
 # Chefren, una piramide emulativa — copione di lavoro
 
-**Stato:** bozza in costruzione con Diego; non testo definitivo da registrare. [Regia](https://fetonte.it/video/youtube/video-piramide-di-chefren/regia/).
+**Stato:** testo integrale approvato in chiamata da Diego il 28 dicembre 2026. La [lettura definitiva](lettura.md) conserva esattamente il testo approvato; il presente file conserva note e fonti. [Regia](https://fetonte.it/video/youtube/video-piramide-di-chefren/regia/).
 
 ## 1 — Locandina del video precedente
 
@@ -24,7 +24,7 @@ In questa logica, il grande portale e il cunicolo scoperto recentemente sulla fa
 
 Ma oggi spostiamo l'attenzione dal come al perché. Perché impiegare tutte queste energie per portare quei megaliti a una quota così importante?
 
-*Nota di regia:* identificare data, titolo e link dell'ospitata esatta prima di visualizzare un riferimento puntuale. Non attribuire a Houdin l'ipotesi completa di Diego; distinguere il sistema da lui proposto e i successivi indizi. Il riferimento a Scheuring è [Construction of the Great Pyramid with pulley-like systems using counter-weights on sliding-ramps](https://doi.org/10.1038/s40494-025-02018-w), *npj Heritage Science* 13, 473, pubblicato il 25/09/2025. La convergenza riguarda l'uso dei cunicoli come rampe di contrappeso; non implica derivazione né coincidenza dei meccanismi. La data dell'ospitata va verificata prima di una dichiarazione di priorità cronologica puntuale.
+*Nota di regia:* copertina YouTube dell'ospitata da fornire da Diego; lasciare in sospeso la slide, senza ricostruirla. Identificare data, titolo e link dell'ospitata esatta prima di visualizzare un riferimento puntuale. Non attribuire a Houdin l'ipotesi completa di Diego; distinguere il sistema da lui proposto e i successivi indizi. Il riferimento a Scheuring è [Construction of the Great Pyramid with pulley-like systems using counter-weights on sliding-ramps](https://doi.org/10.1038/s40494-025-02018-w), *npj Heritage Science* 13, 473, pubblicato il 25/09/2025. La convergenza riguarda l'uso dei cunicoli come rampe di contrappeso; non implica derivazione né coincidenza dei meccanismi. La data dell'ospitata va verificata prima di una dichiarazione di priorità cronologica puntuale.
 
 ## 5 — L'interpretazione funeraria
 
@@ -66,4 +66,4 @@ E voi, che cosa ne pensate? Quale funzione attribuireste a questa straordinaria 
 
 Se apprezzate il nostro lavoro di ricerca, iscrivetevi al canale e condividete il video. Grazie per averci seguito e alla prossima indagine di Fetonte.
 
-*Fine del racconto proposto; resta da approvare la lettura completa e preparare la regia delle sezioni 5–10.*
+*Lettura completa approvata; passaggio successivo: preparare le immagini di regia senza alterare la narrazione. Locandina YouTube dell'ospitata in sospeso, in attesa di Diego.*
