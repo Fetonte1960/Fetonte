@@ -4,7 +4,7 @@
 
 ## 1 — Locandina del video precedente
 
-Nel nostro precedente video, *Piramidi, alieni e la camera di scarico*, abbiamo presentato come possibile anomalia archeologica la struttura che Mario Pincherle chiamava Zed, sopra la Camera del Re della piramide di Cheope.
+Nel nostro precedente video, *Piramidi, alieni e la camera di scarico*, abbiamo presentato come possibile anomalia archeologica la struttura che Mario Pincherle chiamava Zed, sopra la Camera del Re della piramide di Cheope. Troverete il link a quel video nelle schermate finali.
 
 ## 2 — Pesi dei megaliti
 
@@ -16,7 +16,7 @@ Questi elementi furono collocati a quote notevoli, fra circa quarantanove e sess
 
 ## 4 — La domanda centrale
 
-Per dare la misura dell'enormità dello sforzo necessario a portare questi megaliti a quelle quote, ricordiamo che, in una precedente ospitata televisiva, avevamo presentato l'ipotesi che addirittura i cunicoli interni della piramide di Cheope formassero un gigantesco montacarichi, dedicato proprio al sollevamento di questi megaliti, molto più pesanti dei conci ordinari della piramide. Partendo dalla tesi di Houdin sulla Grande Galleria, avevamo esteso questa interpretazione agli altri cunicoli, portando ulteriori indizi a sostegno.
+Per dare la misura dell'enormità dello sforzo necessario a portare questi megaliti a quelle quote, ricordiamo che, in una precedente ospitata televisiva, avevamo presentato l'ipotesi che addirittura i cunicoli interni della piramide di Cheope formassero un gigantesco montacarichi, dedicato proprio al sollevamento di questi megaliti, molto più pesanti dei conci ordinari della piramide. Partendo dalla tesi di Houdin sulla Grande Galleria, avevamo esteso questa interpretazione agli altri cunicoli, portando ulteriori indizi a sostegno. Anche il link a quell'ospitata sarà nelle schermate finali.
 
 Questa ipotesi ha trovato una significativa eco in una ricerca successiva, pubblicata nel 2025 da Simon Andreas Scheuring, nella quale anche la Grande Galleria, il cunicolo ascendente e quello discendente vengono interpretati come rampe per lo scorrimento di contrappesi, destinati a produrre la forza necessaria al sollevamento dei blocchi.
 
