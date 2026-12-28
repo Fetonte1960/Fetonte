@@ -60,4 +60,10 @@ Ricollegandoci così all'ipotesi esposta nel nostro precedente video, il confron
 
 Il fatto che un'opera monumentale analoga, come la piramide di Chefren, non riproponga quella complessa struttura interna ci induce a chiederci se lo Zed potesse assolvere una funzione diversa da quelle che l'egittologia gli attribuisce tradizionalmente.
 
-Il seguito sarà definito con Diego.
+## 10 — Saluti
+
+E voi, che cosa ne pensate? Quale funzione attribuireste a questa straordinaria struttura? Fatecelo sapere nei commenti.
+
+Se apprezzate il nostro lavoro di ricerca, iscrivetevi al canale e condividete il video. Grazie per averci seguito e alla prossima indagine di Fetonte.
+
+*Fine del racconto proposto; resta da approvare la lettura completa e preparare la regia delle sezioni 5–10.*
