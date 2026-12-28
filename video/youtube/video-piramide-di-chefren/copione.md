@@ -16,7 +16,7 @@ Questi elementi furono collocati a quote notevoli, fra circa quarantanove e sess
 
 ## 4 — La domanda centrale
 
-In una nostra precedente ospitata televisiva avevamo illustrato una possibile spiegazione di come questi monoliti potessero essere portati in alto: i cunicoli della piramide, letti nel loro insieme, avrebbero costituito un enorme montacarichi. Partendo dall'ipotesi di Houdin sulla Grande Galleria, avevamo proposto ulteriori indizi per estendere il modello agli altri cunicoli.
+Per dare la misura dell'enormità dello sforzo necessario a portare questi megaliti a quelle quote, ricordiamo che, in una precedente ospitata televisiva, avevamo presentato l'ipotesi che addirittura i cunicoli interni della piramide di Cheope formassero un gigantesco montacarichi, dedicato proprio al sollevamento di questi megaliti, molto più pesanti dei conci ordinari della piramide. Partendo dalla tesi di Houdin sulla Grande Galleria, avevamo esteso questa interpretazione agli altri cunicoli, portando ulteriori indizi a sostegno.
 
 Ma oggi spostiamo l'attenzione dal come al perché. Perché impiegare tutte queste energie per portare quei megaliti a una quota così importante?
 
