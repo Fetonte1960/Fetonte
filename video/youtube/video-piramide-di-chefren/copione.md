@@ -54,4 +54,10 @@ I secondi avrebbero potuto imitare la forma monumentale della prima, senza però
 
 La piramide di Chefren sarebbe dunque una piramide emulativa: riproduce la forma del monumento precedente, ma non necessariamente la sua funzione originaria.
 
+## 9 — Ritorno allo Zed
+
+Ricollegandoci così all'ipotesi esposta nel nostro precedente video, il confronto fra le due piramidi mette ancora più in risalto l'anomalia dello Zed e l'enorme sforzo compiuto per realizzarlo a quelle quote.
+
+Il fatto che un'opera monumentale analoga, come la piramide di Chefren, non riproponga quella complessa struttura interna ci induce a chiederci se lo Zed potesse assolvere una funzione diversa da quelle che l'egittologia gli attribuisce tradizionalmente.
+
 Il seguito sarà definito con Diego.
