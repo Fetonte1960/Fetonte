@@ -38,11 +38,11 @@ Ma se dietro un simile sforzo vi era davvero il desiderio di evocare l'ascesa de
 
 ## 7 — La camera funeraria di Chefren
 
+**Testo approvato da Diego (28 dicembre 2026).**
+
 E infatti, come possiamo vedere dai disegni della piramide di Chefren, la camera funeraria è ricavata alla quota di base, nella roccia di fondazione. Anche i due lastroni inclinati che vediamo in sezione, disposti a formare una copertura a doppio spiovente, si trovano in prossimità del livello del suolo.
 
-Per collocarli in quella posizione sarebbe stato quindi sufficiente trascinarli fino alla camera e metterli in opera, senza ricorrere a una particolare infrastruttura di sollevamento per portarli a cinquanta o sessanta metri di altezza.
-
-Viene così meno proprio quella difficoltà costruttiva che abbiamo cercato di spiegare nel video precedente.
+Per collocarli in quella posizione non serviva quindi una grande infrastruttura per sollevarli a cinquanta o sessanta metri: il punto è l’assenza del grande dislivello, pur restando necessarie le normali operazioni di trascinamento e posa.
 
 *Regia da definire dopo l'approvazione del testo:* foto esterna, sezione della piramide con evidenziato il livello di base e dettaglio della copertura. Fonti e quote da precisare sui rilievi originali; nessun disegno di meccanismi aggiuntivi ancora necessario.
 
