@@ -33,7 +33,7 @@ Per V01–V08 la timeline attesta l’analisi di trascrizioni o sintesi. I commi
 
 - [Piramidi, alieni e la camera di scarico](video-piramidi-alieni-camera-di-scarico/README.md): registrato il 26 dicembre 2026 e pubblicato secondo Diego · [locandina originale](video-piramidi-alieni-camera-di-scarico/locandina.jpg) · [descrizione consegnata](video-piramidi-alieni-camera-di-scarico/descrizione.md) · [lettura definitiva](video-piramidi-alieni-camera-di-scarico/lettura.md). Link YouTube da acquisire.
 
-- [Chefren, una piramide emulativa](video-piramide-di-chefren/README.md): in preparazione · [testo approvato](video-piramide-di-chefren/lettura.md) · [regia](video-piramide-di-chefren/regia/). Locandina del nuovo episodio e descrizione da definire prima di pubblicare.
+- [Chefren, una piramide emulativa](video-piramide-di-chefren/README.md): in preparazione · [testo approvato](video-piramide-di-chefren/lettura.md) · [regia](video-piramide-di-chefren/regia/). Locandina del nuovo episodio e descrizione da definire prima di pubblicare. · [Locandina](video-piramide-di-chefren/locandina.jpg) · [Descrizione](video-piramide-di-chefren/descrizione.md) · [Testo](video-piramide-di-chefren/lettura.md)
 
 - [Il collasso del lago Tritonide e il sollevamento della piana di Giza](video-collasso-lago-tritonide-sollevamento-giza/README.md): caricato il 17 dicembre 2026 · [YouTube](https://youtu.be/hX0qgHAN5vc) · [descrizione per i rimandi](video-collasso-lago-tritonide-sollevamento-giza/descrizione.md) · [locandina](video-collasso-lago-tritonide-sollevamento-giza/locandina.jpg) · [regia](video-collasso-lago-tritonide-sollevamento-giza/regia/).
 
