@@ -49,3 +49,7 @@ Pulsante «Cassone ad acqua»: panoramica; dettaglio del cassone pieno (acqua az
 Su richiesta di Diego, la scena del cassone pieno mostra una freccia azzurra parallela alla discesa lungo il cunicolo; la scena vuota mostra una freccia dorata in senso opposto, per il recupero. Le frecce sono temporanee, spariscono al ritorno alla panoramica o con Esc.
 
 **Collaudo approvato da Diego:** testo, cassone pieno con freccia di discesa, cassone vuoto con freccia di risalita, ritorno alla panoramica. Conservare tutto invariato.
+
+## Camera della Regina e recupero del contrappeso (testo approvato, viste in collaudo)
+
+Pulsante «Recupero · Regina»: panoramica di riferimento; zoom sulla Camera della Regina senza nascondere il contesto; zoom sul cassone vuoto con la stessa freccia dorata di risalita del capitolo precedente; ritorno alla panoramica. I dettagli dell'argano sono da approfondire nel capitolo seguente.
