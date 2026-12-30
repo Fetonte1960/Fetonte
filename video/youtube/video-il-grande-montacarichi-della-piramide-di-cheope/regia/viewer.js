@@ -261,6 +261,7 @@ const cues=[
  {name:'Ritorno alla panoramica dopo il percorso del monolite',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Cunicoli discendente e ascendente',onlyPrefix:'DC-',includePrefixes:['AS-','GG-'],direction:[.10,.18,1],keepContext:true,face:true,hideGround:true},
  {name:'Cunicolo ascendente',onlyPrefix:'AS-',direction:[.15,.20,1],keepContext:true,face:true,hideGround:true},
+ {name:'Ritorno alla panoramica dopo i cunicoli',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
