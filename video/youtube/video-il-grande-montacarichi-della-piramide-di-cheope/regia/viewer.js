@@ -247,7 +247,7 @@ const cues=[
  {name:'Presentazione del modello 3D',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Houdin – Grande Galleria, vista laterale',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[.15,.20,1],face:false},
  {name:'Houdin – Soggettiva dall’ingresso',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{position:[-1.35,1.04,-.79],target:[15,8.7,-.79]}},
- {name:'Houdin – Soggettiva dietro il monolite',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{"position":[14.20579,8.77617,-0.79],"target":[18.29126,11.34502,-0.79]}},
+ {name:'Houdin – Carrellata sopra il monolite',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{"position":[12.69845,10.93208,-0.79],"target":[27.59462,18.09919,-0.79]}},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
  {name:'Flusso dei monoliti',view:'fit',face:false},
