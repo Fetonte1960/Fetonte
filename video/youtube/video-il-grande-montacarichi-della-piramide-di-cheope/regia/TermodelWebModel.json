@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 625,
+  "primitiveCount": 627,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1187,6 +1187,39 @@
         ],
         "orientation": "Di taglio, lungo il piano virtuale, inclinazione pari al raccordo.",
         "note": "Rappresentazione di una seconda fase o di un secondo carico identico; slitta e fune di tiro orizzontale non ancora modellate."
+      },
+      "haulingRopes": {
+        "count": 2,
+        "diameterNominalM": 0.07,
+        "lines": [
+          {
+            "id": "MECC-NFC-GG-FUNE-TIRO-1",
+            "startXYZ": [
+              -17.847696385449392,
+              0.55,
+              -0.5630231648907248
+            ],
+            "endXYZ": [
+              -0.89,
+              0.55,
+              0.12000000000000005
+            ]
+          },
+          {
+            "id": "MECC-NFC-GG-FUNE-TIRO-2",
+            "startXYZ": [
+              -17.847696385449392,
+              1.03,
+              -0.5630231648907248
+            ],
+            "endXYZ": [
+              -0.89,
+              1.03,
+              0.12000000000000005
+            ]
+          }
+        ],
+        "note": "Due funi di tiro del carico in arrivo, separate dalla fune di recupero. Attacco schematico alla testata, senza legature né slitta. Si arrestano al nodo dello zero in attesa di definire il percorso verso l'argano della Regina."
       }
     },
     "liftingPlatform": {
@@ -123901,6 +123934,422 @@
         12,
         13,
         14
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: tiro del monolite dal percorso di trasferimento verso il nodo della Grande Galleria",
+      "parte": "Fune di tiro orizzontale 1",
+      "numero": 1,
+      "id": "MECC-NFC-GG-FUNE-TIRO-1",
+      "tipo": "Ipotesi",
+      "descrizione": "Fune indipendente dalla fune di recupero del cassone, in attesa di definire il rinvio e l'argano dedicato",
+      "filterMetadata": false,
+      "color": "#c87a31",
+      "opacity": 1,
+      "vertices": [
+        [
+          -17.8491,
+          0.55,
+          -0.52805
+        ],
+        [
+          -17.84892,
+          0.5325,
+          -0.53274
+        ],
+        [
+          -17.8484,
+          0.51969,
+          -0.54554
+        ],
+        [
+          -17.8477,
+          0.515,
+          -0.56302
+        ],
+        [
+          -17.84699,
+          0.51969,
+          -0.58051
+        ],
+        [
+          -17.84648,
+          0.5325,
+          -0.59331
+        ],
+        [
+          -17.84629,
+          0.55,
+          -0.59799
+        ],
+        [
+          -17.84648,
+          0.5675,
+          -0.59331
+        ],
+        [
+          -17.84699,
+          0.58031,
+          -0.58051
+        ],
+        [
+          -17.8477,
+          0.585,
+          -0.56302
+        ],
+        [
+          -17.8484,
+          0.58031,
+          -0.54554
+        ],
+        [
+          -17.84892,
+          0.5675,
+          -0.53274
+        ],
+        [
+          -0.89141,
+          0.55,
+          0.15497
+        ],
+        [
+          -0.89122,
+          0.5325,
+          0.15029
+        ],
+        [
+          -0.8907,
+          0.51969,
+          0.13749
+        ],
+        [
+          -0.89,
+          0.515,
+          0.12
+        ],
+        [
+          -0.8893,
+          0.51969,
+          0.10251
+        ],
+        [
+          -0.88878,
+          0.5325,
+          0.08971
+        ],
+        [
+          -0.88859,
+          0.55,
+          0.08503
+        ],
+        [
+          -0.88878,
+          0.5675,
+          0.08971
+        ],
+        [
+          -0.8893,
+          0.58031,
+          0.10251
+        ],
+        [
+          -0.89,
+          0.585,
+          0.12
+        ],
+        [
+          -0.8907,
+          0.58031,
+          0.13749
+        ],
+        [
+          -0.89122,
+          0.5675,
+          0.15029
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        13,
+        0,
+        13,
+        12,
+        1,
+        2,
+        14,
+        1,
+        14,
+        13,
+        2,
+        3,
+        15,
+        2,
+        15,
+        14,
+        3,
+        4,
+        16,
+        3,
+        16,
+        15,
+        4,
+        5,
+        17,
+        4,
+        17,
+        16,
+        5,
+        6,
+        18,
+        5,
+        18,
+        17,
+        6,
+        7,
+        19,
+        6,
+        19,
+        18,
+        7,
+        8,
+        20,
+        7,
+        20,
+        19,
+        8,
+        9,
+        21,
+        8,
+        21,
+        20,
+        9,
+        10,
+        22,
+        9,
+        22,
+        21,
+        10,
+        11,
+        23,
+        10,
+        23,
+        22,
+        11,
+        0,
+        12,
+        11,
+        12,
+        23
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: tiro del monolite dal percorso di trasferimento verso il nodo della Grande Galleria",
+      "parte": "Fune di tiro orizzontale 2",
+      "numero": 2,
+      "id": "MECC-NFC-GG-FUNE-TIRO-2",
+      "tipo": "Ipotesi",
+      "descrizione": "Fune indipendente dalla fune di recupero del cassone, in attesa di definire il rinvio e l'argano dedicato",
+      "filterMetadata": false,
+      "color": "#c87a31",
+      "opacity": 1,
+      "vertices": [
+        [
+          -17.8491,
+          1.03,
+          -0.52805
+        ],
+        [
+          -17.84892,
+          1.0125,
+          -0.53274
+        ],
+        [
+          -17.8484,
+          0.99969,
+          -0.54554
+        ],
+        [
+          -17.8477,
+          0.995,
+          -0.56302
+        ],
+        [
+          -17.84699,
+          0.99969,
+          -0.58051
+        ],
+        [
+          -17.84648,
+          1.0125,
+          -0.59331
+        ],
+        [
+          -17.84629,
+          1.03,
+          -0.59799
+        ],
+        [
+          -17.84648,
+          1.0475,
+          -0.59331
+        ],
+        [
+          -17.84699,
+          1.06031,
+          -0.58051
+        ],
+        [
+          -17.8477,
+          1.065,
+          -0.56302
+        ],
+        [
+          -17.8484,
+          1.06031,
+          -0.54554
+        ],
+        [
+          -17.84892,
+          1.0475,
+          -0.53274
+        ],
+        [
+          -0.89141,
+          1.03,
+          0.15497
+        ],
+        [
+          -0.89122,
+          1.0125,
+          0.15029
+        ],
+        [
+          -0.8907,
+          0.99969,
+          0.13749
+        ],
+        [
+          -0.89,
+          0.995,
+          0.12
+        ],
+        [
+          -0.8893,
+          0.99969,
+          0.10251
+        ],
+        [
+          -0.88878,
+          1.0125,
+          0.08971
+        ],
+        [
+          -0.88859,
+          1.03,
+          0.08503
+        ],
+        [
+          -0.88878,
+          1.0475,
+          0.08971
+        ],
+        [
+          -0.8893,
+          1.06031,
+          0.10251
+        ],
+        [
+          -0.89,
+          1.065,
+          0.12
+        ],
+        [
+          -0.8907,
+          1.06031,
+          0.13749
+        ],
+        [
+          -0.89122,
+          1.0475,
+          0.15029
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        13,
+        0,
+        13,
+        12,
+        1,
+        2,
+        14,
+        1,
+        14,
+        13,
+        2,
+        3,
+        15,
+        2,
+        15,
+        14,
+        3,
+        4,
+        16,
+        3,
+        16,
+        15,
+        4,
+        5,
+        17,
+        4,
+        17,
+        16,
+        5,
+        6,
+        18,
+        5,
+        18,
+        17,
+        6,
+        7,
+        19,
+        6,
+        19,
+        18,
+        7,
+        8,
+        20,
+        7,
+        20,
+        19,
+        8,
+        9,
+        21,
+        8,
+        21,
+        20,
+        9,
+        10,
+        22,
+        9,
+        22,
+        21,
+        10,
+        11,
+        23,
+        10,
+        23,
+        22,
+        11,
+        0,
+        12,
+        11,
+        12,
+        23
       ]
     }
   ]
