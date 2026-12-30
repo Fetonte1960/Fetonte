@@ -2,8 +2,8 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 6,
-  "description": "Cunicolo ascendente, inviluppo nominale rettangolare; posizionamento assoluto provvisorio",
+  "primitiveCount": 21,
+  "description": "Cunicolo ascendente e corridoio Camera della Regina, inviluppi nominali distinti",
   "metadata": {
     "units": "m",
     "axis": "X sud, Y est, Z alto",
@@ -26,7 +26,40 @@
     ],
     "placement": "Prima registrazione relativa schematica, da affinare sul rilievo quotato; estremità inferiore teorica, tappo e restringimenti non rappresentati",
     "phase": "Cunicolo vuoto prima dei tappi, involucro nominale, non rilievo esecutivo",
-    "groundReference": "Petrie §38: pavimento al termine superiore ascendente +852.6 in = 21.65604 m sopra il pavimento di base; aggiunta provvisoria di 0.43 m per origine locale. Piano base di rilievo, non misura della pavimentazione esterna moderna variabile."
+    "groundReference": "Petrie §38: pavimento al termine superiore ascendente +852.6 in = 21.65604 m sopra il pavimento di base; aggiunta provvisoria di 0.43 m per origine locale. Piano base di rilievo, non misura della pavimentazione esterna moderna variabile.",
+    "queenPassage": {
+      "source": "Maragioglio e Rinaldi IV p. 40, tav.6; Petrie §40 p.66",
+      "widthM": 1.05,
+      "lengthFromGalleryNorthM": 38.72992,
+      "openLengthM": 5.1,
+      "coveredSlopeLengthM": 28.1,
+      "coveredSlopeDropM": 0.08,
+      "slopePercent": -0.2846975088967971,
+      "stepFromGalleryNorthM": 33.2,
+      "stepDropM": 0.5003799999999998,
+      "firstFlatFloorAbovePavementM": 21.803359999999998,
+      "coveredStartXYZ": [
+        4.2299999999999995,
+        0.79,
+        -0.30316000000000015
+      ],
+      "stepUpperXYZ": [
+        32.330000000000005,
+        0.79,
+        -0.38316000000000017
+      ],
+      "stepLowerXYZ": [
+        32.330000000000005,
+        0.79,
+        -0.88354
+      ],
+      "endXYZ": [
+        37.85992,
+        0.79,
+        -0.88354
+      ],
+      "note": "Raccordo iniziale aperto: profilo schematico tra punti misurati, da dettagliare. Pendenza tratto coperto e gradino documentati; ultimo tratto assunto orizzontale. La camera non è ancora modellata."
+    }
   },
   "primitives": [
     {
@@ -308,6 +341,636 @@
         0,
         2,
         0,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Pavimento RACCORDO",
+      "numero": 0,
+      "id": "H-RACCORDO-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento RACCORDO",
+      "filterMetadata": false,
+      "color": "#90a9ac",
+      "opacity": 1,
+      "vertices": [
+        [
+          -0.87,
+          0.265,
+          -0.43
+        ],
+        [
+          0.4508,
+          0.265,
+          -0.28664
+        ],
+        [
+          0.4508,
+          1.315,
+          -0.28664
+        ],
+        [
+          -0.87,
+          1.315,
+          -0.43
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete ovest RACCORDO",
+      "numero": 0,
+      "id": "H-RACCORDO-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest RACCORDO",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          -0.87,
+          0.265,
+          -0.43
+        ],
+        [
+          -0.87,
+          0.265,
+          -0.43
+        ],
+        [
+          0.4508,
+          0.265,
+          0.21562
+        ],
+        [
+          0.4508,
+          0.265,
+          -0.28664
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete est RACCORDO",
+      "numero": 0,
+      "id": "H-RACCORDO-EST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est RACCORDO",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          -0.87,
+          1.315,
+          -0.43
+        ],
+        [
+          0.4508,
+          1.315,
+          -0.28664
+        ],
+        [
+          0.4508,
+          1.315,
+          0.21562
+        ],
+        [
+          -0.87,
+          1.315,
+          -0.43
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Pavimento APERTO",
+      "numero": 0,
+      "id": "H-APERTO-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento APERTO",
+      "filterMetadata": false,
+      "color": "#90a9ac",
+      "opacity": 1,
+      "vertices": [
+        [
+          0.4508,
+          0.265,
+          -0.28664
+        ],
+        [
+          4.23,
+          0.265,
+          -0.30316
+        ],
+        [
+          4.23,
+          1.315,
+          -0.30316
+        ],
+        [
+          0.4508,
+          1.315,
+          -0.28664
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete ovest APERTO",
+      "numero": 0,
+      "id": "H-APERTO-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest APERTO",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          0.4508,
+          0.265,
+          -0.28664
+        ],
+        [
+          0.4508,
+          0.265,
+          0.21562
+        ],
+        [
+          4.23,
+          0.265,
+          0.86684
+        ],
+        [
+          4.23,
+          0.265,
+          -0.30316
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete est APERTO",
+      "numero": 0,
+      "id": "H-APERTO-EST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est APERTO",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          0.4508,
+          1.315,
+          -0.28664
+        ],
+        [
+          4.23,
+          1.315,
+          -0.30316
+        ],
+        [
+          4.23,
+          1.315,
+          0.86684
+        ],
+        [
+          0.4508,
+          1.315,
+          0.21562
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Pavimento PENDENZA",
+      "numero": 0,
+      "id": "H-PENDENZA-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento PENDENZA",
+      "filterMetadata": false,
+      "color": "#90a9ac",
+      "opacity": 1,
+      "vertices": [
+        [
+          4.23,
+          0.265,
+          -0.30316
+        ],
+        [
+          32.33,
+          0.265,
+          -0.38316
+        ],
+        [
+          32.33,
+          1.315,
+          -0.38316
+        ],
+        [
+          4.23,
+          1.315,
+          -0.30316
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete ovest PENDENZA",
+      "numero": 0,
+      "id": "H-PENDENZA-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest PENDENZA",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          4.23,
+          0.265,
+          -0.30316
+        ],
+        [
+          4.23,
+          0.265,
+          0.86684
+        ],
+        [
+          32.33,
+          0.265,
+          0.78684
+        ],
+        [
+          32.33,
+          0.265,
+          -0.38316
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete est PENDENZA",
+      "numero": 0,
+      "id": "H-PENDENZA-EST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est PENDENZA",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          4.23,
+          1.315,
+          -0.30316
+        ],
+        [
+          32.33,
+          1.315,
+          -0.38316
+        ],
+        [
+          32.33,
+          1.315,
+          0.78684
+        ],
+        [
+          4.23,
+          1.315,
+          0.86684
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Soffitto PENDENZA",
+      "numero": 0,
+      "id": "H-PENDENZA-SOFF",
+      "tipo": "Rilievo",
+      "descrizione": "Soffitto PENDENZA",
+      "filterMetadata": false,
+      "color": "#b8ceca",
+      "opacity": 0.18,
+      "vertices": [
+        [
+          4.23,
+          0.265,
+          0.86684
+        ],
+        [
+          4.23,
+          1.315,
+          0.86684
+        ],
+        [
+          32.33,
+          1.315,
+          0.78684
+        ],
+        [
+          32.33,
+          0.265,
+          0.78684
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Gradino discendente circa 0,50 m",
+      "numero": 0,
+      "id": "H-GRADINO",
+      "tipo": "Rilievo",
+      "descrizione": "Gradino discendente circa 0,50 m",
+      "filterMetadata": false,
+      "color": "#7e9c9b",
+      "opacity": 1,
+      "vertices": [
+        [
+          32.33,
+          0.265,
+          -0.38316
+        ],
+        [
+          32.33,
+          1.315,
+          -0.38316
+        ],
+        [
+          32.33,
+          1.315,
+          -0.88354
+        ],
+        [
+          32.33,
+          0.265,
+          -0.88354
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Pavimento FINALE",
+      "numero": 0,
+      "id": "H-FINALE-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento FINALE",
+      "filterMetadata": false,
+      "color": "#90a9ac",
+      "opacity": 1,
+      "vertices": [
+        [
+          32.33,
+          0.265,
+          -0.88354
+        ],
+        [
+          37.85992,
+          0.265,
+          -0.88354
+        ],
+        [
+          37.85992,
+          1.315,
+          -0.88354
+        ],
+        [
+          32.33,
+          1.315,
+          -0.88354
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete ovest FINALE",
+      "numero": 0,
+      "id": "H-FINALE-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest FINALE",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          32.33,
+          0.265,
+          -0.88354
+        ],
+        [
+          32.33,
+          0.265,
+          0.78684
+        ],
+        [
+          37.85992,
+          0.265,
+          0.78684
+        ],
+        [
+          37.85992,
+          0.265,
+          -0.88354
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Parete est FINALE",
+      "numero": 0,
+      "id": "H-FINALE-EST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est FINALE",
+      "filterMetadata": false,
+      "color": "#a4bfbe",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          32.33,
+          1.315,
+          -0.88354
+        ],
+        [
+          37.85992,
+          1.315,
+          -0.88354
+        ],
+        [
+          37.85992,
+          1.315,
+          0.78684
+        ],
+        [
+          32.33,
+          1.315,
+          0.78684
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6 e Petrie §40",
+      "parte": "Soffitto FINALE",
+      "numero": 0,
+      "id": "H-FINALE-SOFF",
+      "tipo": "Rilievo",
+      "descrizione": "Soffitto FINALE",
+      "filterMetadata": false,
+      "color": "#b8ceca",
+      "opacity": 0.18,
+      "vertices": [
+        [
+          32.33,
+          0.265,
+          0.78684
+        ],
+        [
+          32.33,
+          1.315,
+          0.78684
+        ],
+        [
+          37.85992,
+          1.315,
+          0.78684
+        ],
+        [
+          37.85992,
+          0.265,
+          0.78684
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
         3
       ]
     }
