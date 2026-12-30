@@ -56,6 +56,8 @@ Pulsante «Camera Regina»: panoramica di riferimento; zoom sulla Camera della R
 
 **Collaudo approvato da Diego:** zoom sulla Camera Regina, zoom del cassone vuoto con freccia di risalita e ritorno alla panoramica. Testo fissato all'ultima lettura approvata.
 
-## Travaso e recupero (testo approvato, viste in collaudo)
+## Travaso e recupero (testo e viste approvati)
 
 Pulsante «Travaso e recupero»: panoramica, cassone pieno in discesa con freccia; dettaglio illustrativo dei due cassoni al raccordo (ascendente vuoto e discendente pieno, nessun dispositivo idraulico inventato); zoom sugli operai all'argano della Camera della Regina; ritorno alla panoramica. I due cassoni di dimostrazione compaiono solo nel cue del travaso, senza cambiare le viste precedenti. Il cassone nel discendente ha dimensioni nominali duplicate per leggibilità; il trasferimento idraulico, la gestione dell'acqua e l'energia disponibile restano da verificare in un approfondimento separato.
+
+**Collaudo approvato da Diego:** testo e quattro viste di discesa, travaso, operatori all'argano e panoramica. Conservare invariati.
