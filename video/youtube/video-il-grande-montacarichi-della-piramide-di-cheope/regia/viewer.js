@@ -246,7 +246,7 @@ const cues=[
  {name:'Cantiere ipotetico di Cheope con rampa e portale',media:'image',src:'../../video-piramide-di-chefren/regia/05-cheope-cantiere.png'},
  {name:'Houdin – Grande Galleria, vista laterale',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[.15,.20,1],face:false},
  {name:'Houdin – Soggettiva dall’ingresso',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{position:[-1.35,1.04,-.79],target:[15,8.7,-.79]}},
- {name:'Houdin – Grande Galleria, prospettiva in salita',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false},
+ {name:'Houdin – Soggettiva dietro il monolite',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{"position":[14.20579,8.77617,-0.79],"target":[18.29126,11.34502,-0.79]}},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
  {name:'Flusso dei monoliti',view:'fit',face:false},
