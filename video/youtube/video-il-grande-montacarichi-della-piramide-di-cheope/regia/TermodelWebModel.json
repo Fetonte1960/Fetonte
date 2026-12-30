@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 607,
+  "primitiveCount": 608,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1157,6 +1157,24 @@
       "waterMassT": 11.9,
       "grossRemainingTravelM": 25.18,
       "note": "Prima ipotesi dimensionale 14,1 m ricavata per 17,8 t teoriche a sezione piena senza pareti, per trascinamento orizzontale. Con giochi e pareti nominali il volume effettivo 11,9 m³ non basta a rappresentare 17,8 t, e la salita inclinata richiede dimensionamento e rapporto di rinvio distinti. Cassone illustrato pieno, chiuso; riempimento, sfiato, scarico, tenuta, massa propria e attacchi fune da definire."
+    },
+    "hypotheticalHorizontalTrack": {
+      "startXYZ": [
+        -42.10521372785124,
+        0.79,
+        -2.09
+      ],
+      "endXYZ": [
+        -0.87,
+        0.79,
+        -0.43
+      ],
+      "planLengthM": 41.235213727851246,
+      "riseM": 1.66,
+      "slopePercent": 4.025685451652689,
+      "widthM": 2.09,
+      "thicknessM": 0.25,
+      "note": "Piano virtuale, geometria e volume di passaggio non osservati. Fondo del North Face Corridor rilevato rimane chiuso. L'asse della ricostruzione e la quota sono ancora nominali; verifica con dati ScanPyramids e fonte comune."
     }
   },
   "primitives": [
@@ -122148,6 +122166,98 @@
         81,
         79,
         40
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: percorso per i monoliti dal vano nord alla Grande Galleria",
+      "parte": "Piano virtuale di scorrimento",
+      "numero": 0,
+      "id": "MECC-NFC-GG-PIANO",
+      "tipo": "Ipotesi",
+      "descrizione": "Raccordo quasi orizzontale ipotetico tra fondo NFC e ingresso Grande Galleria; non cavità rilevata",
+      "filterMetadata": false,
+      "color": "#d89840",
+      "opacity": 0.78,
+      "vertices": [
+        [
+          -42.10521,
+          -0.255,
+          -2.34
+        ],
+        [
+          -0.87,
+          -0.255,
+          -0.68
+        ],
+        [
+          -0.87,
+          1.835,
+          -0.68
+        ],
+        [
+          -42.10521,
+          1.835,
+          -2.34
+        ],
+        [
+          -42.10521,
+          -0.255,
+          -2.09
+        ],
+        [
+          -0.87,
+          -0.255,
+          -0.43
+        ],
+        [
+          -0.87,
+          1.835,
+          -0.43
+        ],
+        [
+          -42.10521,
+          1.835,
+          -2.09
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
       ]
     }
   ]
