@@ -28,6 +28,6 @@ I pulsanti dei capitoli sostituiscono il riepilogo NFC nel piè di pagina. Ogni 
 
 ## Confronto con Houdin e contrappeso nell'ascendente (in collaudo)
 
-Pulsante «Contrappeso»: panoramica di riferimento; prima vista della sola Grande Galleria, per illustrare il ruolo attribuitole da Houdin senza spacciare il nostro monolite per il suo contrappeso; vista del monolite sulla nostra piattaforma; zoom sul cassone nell'ascendente mantenendo il contesto; vista della fune dal cassone fino alla slitta; primo piano del rinvio superiore; ritorno esatto alla panoramica di riferimento. Transizioni fluide.
+Pulsante «Contrappeso»: panoramica di riferimento; primo zoom sulla Grande Galleria per spiegare Houdin; secondo zoom sul cunicolo ascendente e sul contrappeso della nostra ipotesi, mantenendo visibile il contesto; ritorno esatto alla panoramica di riferimento. Transizioni fluide. Due zoom soltanto, come richiesto da Diego.
 
 Fonte di confronto: Jean-Pierre Houdin, [The Big Void](https://rolandkeller.org/download/the_big_void_en_v2.pdf), pp. 11–18: il contrappeso principale di Houdin scorre nella Grande Galleria, mentre i monoliti sono trasportati su rampe esterne e la forza umana integra la trazione. Il nostro monolite nella Galleria non è una rappresentazione del carrello di Houdin.
