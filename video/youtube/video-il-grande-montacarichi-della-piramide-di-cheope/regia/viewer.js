@@ -244,7 +244,7 @@ document.getElementById('rotate').onclick=()=>{controls.autoRotate=!controls.aut
 const cues=[
  {name:'Ospitata TV City',media:'image',src:'../../video-piramide-di-chefren/regia/04-ospitata-tv-city.jpg'},
  {name:'Cantiere ipotetico di Cheope con rampa e portale',media:'image',src:'../../video-piramide-di-chefren/regia/05-cheope-cantiere.png'},
- {name:'Contesto',view:'fit',face:true},
+ {name:'Prima vista generale approvata',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
  {name:'Flusso dei monoliti',view:'fit',face:false},
@@ -286,6 +286,10 @@ function applyCue(index){
  if(typeof cue.envelope==='boolean')setEnvelope(cue.envelope);
  if(typeof cue.face==='boolean')setFace(cue.face);
  if(typeof cue.lock==='boolean')setLock(cue.lock);
+ if(cue.pose){
+  camera.up.set(0,1,0);camera.position.set(...cue.pose.position);controls.target.set(...cue.pose.target);
+  camera.near=.01;camera.updateProjectionMatrix();controls.update();
+ }
  // Nessun testo sovrapposto nella registrazione.
  document.body.dataset.cue=String(index+1);
  document.body.dataset.cueName=cue.name;
