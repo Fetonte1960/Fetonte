@@ -179,7 +179,14 @@ function resize(){
 new ResizeObserver(resize).observe(stage);resize();
 let envelopeVisible=false;
 function setEnvelope(value){envelopeVisible=value;for(const mesh of modelGroup.children){if((mesh.userData.id||mesh.userData.filter?.id)==='NFC-INVOLUCRO-IPOTESI')mesh.visible=value;}document.getElementById('envelope')?.setAttribute('aria-pressed',String(value));}
-function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setEnvelope(false);}
+let lockVisible=true;
+function setLock(value){
+ lockVisible=value;
+ for(const group of [modelGroup,edgeGroup])for(const mesh of group.children){if((mesh.userData.id||mesh.userData.filter?.id)==='MECC-QR-BLOCCO')mesh.visible=value;}
+ document.getElementById('lock')?.setAttribute('aria-pressed',String(value));
+}
+document.getElementById('lock').onclick=()=>setLock(!lockVisible);
+function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setEnvelope(false);setLock(lockVisible);}
 document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
 document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
 document.getElementById('queen').onclick=()=>{

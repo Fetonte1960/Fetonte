@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 579,
+  "primitiveCount": 580,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1080,6 +1080,15 @@
           }
         ],
         "note": "Riferimento antropometrico a scala; nessuna animazione e nessuna pretesa di contatto esatto nella posizione corrente delle aste."
+      },
+      "lock": {
+        "id": "MECC-QR-BLOCCO",
+        "angleFromVerticalDeg": 30,
+        "sectionM": 0.13,
+        "shaftInsertionM": 0.25000000000000006,
+        "radialLengthM": 0.6334166975080231,
+        "positionY": 1.595,
+        "note": "Fermo amovibile, rappresentazione di principio; sotto la trazione della fune in ingresso dal nord il lato superiore tende a spostarsi verso sud, dove il fermo incontra la nicchia. Quattro operatori mettono in tiro, si rimuove il fermo scarico, nuova corsa, reinserimento del fermo e riposizionamento leve. Foro, appoggio e verifica strutturale non ancora modellati."
       }
     }
   },
@@ -96220,6 +96229,98 @@
         159,
         160,
         175
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: arresto antiritorno amovibile dentro la nicchia",
+      "parte": "Asta di arresto",
+      "numero": 0,
+      "id": "MECC-QR-BLOCCO",
+      "tipo": "Ipotesi",
+      "descrizione": "Fermo radiale amovibile, inserito nell'albero e contrastato dalla parete sud della nicchia al secondo restringimento; foro e resistenze da verificare",
+      "filterMetadata": false,
+      "color": "#be5940",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.20792,
+          1.53,
+          1.12415
+        ],
+        [
+          41.32051,
+          1.53,
+          1.05915
+        ],
+        [
+          41.20792,
+          1.66,
+          1.12415
+        ],
+        [
+          41.32051,
+          1.66,
+          1.05915
+        ],
+        [
+          41.52463,
+          1.53,
+          1.6727
+        ],
+        [
+          41.63721,
+          1.53,
+          1.6077
+        ],
+        [
+          41.52463,
+          1.66,
+          1.6727
+        ],
+        [
+          41.63721,
+          1.66,
+          1.6077
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        3,
+        0,
+        3,
+        2,
+        4,
+        6,
+        7,
+        4,
+        7,
+        5,
+        0,
+        4,
+        5,
+        0,
+        5,
+        1,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        0,
+        2,
+        6,
+        0,
+        6,
+        4,
+        1,
+        5,
+        7,
+        1,
+        7,
+        3
       ]
     }
   ]
