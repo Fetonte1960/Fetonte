@@ -61,3 +61,7 @@ Pulsante «Camera Regina»: panoramica di riferimento; zoom sulla Camera della R
 Pulsante «Travaso e recupero»: panoramica, cassone pieno in discesa con freccia; dettaglio illustrativo dei due cassoni al raccordo (ascendente vuoto e discendente pieno, nessun dispositivo idraulico inventato); zoom sugli operai all'argano della Camera della Regina; ritorno alla panoramica. I due cassoni di dimostrazione compaiono solo nel cue del travaso, senza cambiare le viste precedenti. Il cassone nel discendente ha dimensioni nominali duplicate per leggibilità; il trasferimento idraulico, la gestione dell'acqua e l'energia disponibile restano da verificare in un approfondimento separato.
 
 **Collaudo approvato da Diego:** testo e quattro viste di discesa, travaso, operatori all'argano e panoramica. Conservare invariati.
+
+## Ingegneria inversa — incavo della Camera di recupero (viste in collaudo)
+
+Pulsante «Incavo Regina»: panoramica, un unico zoom ravvicinato sulla Camera della Regina, con incavo a gradoni, albero di avvolgimento, leve, operatori e fermo inserito ben visibili; ritorno alla panoramica. Nessun filtro sul contesto. Introduzione e descrizione dell'incavo già approvate. Il passaggio sulla duplice funzione dell'incavo sarà fissato all'approvazione dell'ultima lettura.

@@ -287,6 +287,8 @@ const cues=[
  {name:'Travaso – Acqua dal cassone ascendente al discendente',onlyPrefix:'DEMO-TRAVASO-',direction:[.04,.22,1],keepContext:true,face:true,transferDemo:true,hideGround:true},
  {name:'Travaso – Operai all’argano della Regina',view:'queen',face:true,lock:true,hideIds:['MECC-AS-CASSONE-ACQUA']},
  {name:'Ritorno alla panoramica dopo il travaso e recupero',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
+ {name:'Incavo Regina – Albero e fermo',onlyPrefix:'QR-',includePrefixes:['MECC-QR-TAMBURO-','MECC-QR-BLOCCO','MECC-QR-LEVA-','MECC-QR-OPERAIO-','MECC-QR-ADDETTO-BLOCCO-'],direction:[-.70,.48,1],keepContext:true,face:true,lock:true},
+ {name:'Ritorno alla panoramica dopo l’incavo Regina',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
