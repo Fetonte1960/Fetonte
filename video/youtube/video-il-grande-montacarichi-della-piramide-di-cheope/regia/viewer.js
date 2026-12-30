@@ -171,6 +171,7 @@ function renderModelData(data){
     if(primitive.kind==='mesh')createMeshPrimitive(primitive);
     else if(primitive.kind==='lineSegments')createLinePrimitive(primitive);
   }
+  setTransferDemo(false);
   setEnvelope(false);
   fitView();
   if(!modelGroup.children.length)throw new Error('Nessuna geometria visualizzabile');
@@ -203,7 +204,14 @@ function setFace(value){
  document.getElementById('face')?.setAttribute('aria-pressed',String(value));
 }
 document.getElementById('face').onclick=()=>setFace(!faceVisible);
-function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setEnvelope(false);setLock(lockVisible);setFace(faceVisible);if(floor)floor.visible=true;}
+function setTransferDemo(value){
+ for(const group of [modelGroup,edgeGroup])for(const mesh of group.children){
+  const id=mesh.userData.id||mesh.userData.filter?.id||'';
+  if(id.startsWith('DEMO-TRAVASO-'))mesh.visible=!!value;
+  else if(value&&(id.startsWith('MECC-AS-CASSONE-')||id==='MECC-GG-FUNE-TRAZIONE'||id==='MECC-AS-FUNE-RECUPERO'))mesh.visible=false;
+ }
+}
+function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setTransferDemo(false);setEnvelope(false);setLock(lockVisible);setFace(faceVisible);if(floor)floor.visible=true;}
 document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
 document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
 document.getElementById('junction').onclick=()=>{
@@ -275,6 +283,10 @@ const cues=[
  {name:'Camera della Regina – recupero del contrappeso',view:'queen',face:true,lock:true},
  {name:'Recupero del cassone vuoto',cycleArrow:'up',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true,hideIds:['MECC-AS-CASSONE-ACQUA']},
  {name:'Ritorno alla panoramica dopo il recupero',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
+ {name:'Travaso – Cassone pieno in discesa',cycleArrow:'down',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true},
+ {name:'Travaso – Acqua dal cassone ascendente al discendente',onlyPrefix:'DEMO-TRAVASO-',direction:[.04,.22,1],keepContext:true,face:true,transferDemo:true,hideGround:true},
+ {name:'Travaso – Operai all’argano della Regina',view:'queen',face:true,lock:true,hideIds:['MECC-AS-CASSONE-ACQUA']},
+ {name:'Ritorno alla panoramica dopo il travaso e recupero',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
@@ -387,6 +399,7 @@ function applyCue(index){
   camera.near=.01;camera.updateProjectionMatrix();controls.update();
  }
  if(cue.hideIds)for(const group of [modelGroup,edgeGroup])for(const mesh of group.children){const id=mesh.userData.id||mesh.userData.filter?.id||'';if(cue.hideIds.includes(id))mesh.visible=false;}
+ if(cue.transferDemo)setTransferDemo(true);
  if(cue.hideGround&&floor)floor.visible=false;
  if(was3D)startCueTransition(fromPosition,fromTarget,cue.duration||1500);
  // Nessun testo sovrapposto nella registrazione.
@@ -396,7 +409,7 @@ function applyCue(index){
 function setPresentation(value,startIndex=0){
  chapterStartIndex=null;chapterWaiting=false;cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
- else{setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
+ else{if(cues[cueIndex]?.transferDemo)restoreAll();setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }
 document.getElementById('presentation').onclick=()=>setPresentation(true);
 const referenceCueIndex=cues.findIndex(cue=>cue.name==='Presentazione del modello 3D');

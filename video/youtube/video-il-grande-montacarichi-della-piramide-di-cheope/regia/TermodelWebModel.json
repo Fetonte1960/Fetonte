@@ -1373,6 +1373,17 @@
         0.79,
         -6.31958
       ]
+    },
+    "waterTransferDemonstration": {
+      "status": "solo ipotesi visiva di regia",
+      "ascendantTravelM": 23.05,
+      "descendingTankStartFromEntranceM": 30.3,
+      "nominalTankDimensionsM": [
+        14.1,
+        0.95,
+        1.1
+      ],
+      "note": "Due cassoni visualizzati temporaneamente al raccordo: ascendente vuoto, discendente pieno. Nessun dispositivo di travaso, valvola o percorso idraulico rappresentato; la possibilità concreta resta da verificare."
     }
   },
   "primitives": [
@@ -136726,6 +136737,1202 @@
         0,
         2,
         3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: cassone ascendente svuotato al termine della discesa, visibile solo nel cue travaso",
+      "parte": "Fondo ligneo del cassone",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-AS-CASSONE-FONDO",
+      "tipo": "Ipotesi",
+      "descrizione": "Fondo ligneo del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 1,
+      "vertices": [
+        [
+          -22.94795,
+          0.315,
+          -11.16634
+        ],
+        [
+          -35.61555,
+          0.315,
+          -17.35843
+        ],
+        [
+          -35.61555,
+          1.265,
+          -17.35843
+        ],
+        [
+          -22.94795,
+          1.265,
+          -11.16634
+        ],
+        [
+          -22.96991,
+          0.315,
+          -11.12142
+        ],
+        [
+          -35.63751,
+          0.315,
+          -17.31351
+        ],
+        [
+          -35.63751,
+          1.265,
+          -17.31351
+        ],
+        [
+          -22.96991,
+          1.265,
+          -11.12142
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: secondo cassone nel discendente, dimensioni nominali duplicate, visibile solo nel cue travaso",
+      "parte": "Fondo ligneo del cassone",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-DC-CASSONE-FONDO",
+      "tipo": "Ipotesi",
+      "descrizione": "Fondo ligneo del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 1,
+      "vertices": [
+        [
+          -34.26383,
+          0.315,
+          -18.56131
+        ],
+        [
+          -21.62367,
+          0.315,
+          -24.80922
+        ],
+        [
+          -21.62367,
+          1.265,
+          -24.80922
+        ],
+        [
+          -34.26383,
+          1.265,
+          -18.56131
+        ],
+        [
+          -34.24167,
+          0.315,
+          -18.51649
+        ],
+        [
+          -21.60151,
+          0.315,
+          -24.7644
+        ],
+        [
+          -21.60151,
+          1.265,
+          -24.7644
+        ],
+        [
+          -34.24167,
+          1.265,
+          -18.51649
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: cassone ascendente svuotato al termine della discesa, visibile solo nel cue travaso",
+      "parte": "Coperchio del cassone (trasparente per mostrare acqua)",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-AS-CASSONE-COPERCHIO",
+      "tipo": "Ipotesi",
+      "descrizione": "Coperchio del cassone (trasparente per mostrare acqua)",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.22,
+      "vertices": [
+        [
+          -23.40907,
+          0.315,
+          -10.22301
+        ],
+        [
+          -36.07666,
+          0.315,
+          -16.4151
+        ],
+        [
+          -36.07666,
+          1.265,
+          -16.4151
+        ],
+        [
+          -23.40907,
+          1.265,
+          -10.22301
+        ],
+        [
+          -23.43103,
+          0.315,
+          -10.17809
+        ],
+        [
+          -36.09862,
+          0.315,
+          -16.37018
+        ],
+        [
+          -36.09862,
+          1.265,
+          -16.37018
+        ],
+        [
+          -23.43103,
+          1.265,
+          -10.17809
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: secondo cassone nel discendente, dimensioni nominali duplicate, visibile solo nel cue travaso",
+      "parte": "Coperchio del cassone (trasparente per mostrare acqua)",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-DC-CASSONE-COPERCHIO",
+      "tipo": "Ipotesi",
+      "descrizione": "Coperchio del cassone (trasparente per mostrare acqua)",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.22,
+      "vertices": [
+        [
+          -33.79855,
+          0.315,
+          -17.62002
+        ],
+        [
+          -21.15841,
+          0.315,
+          -23.86794
+        ],
+        [
+          -21.15841,
+          1.265,
+          -23.86794
+        ],
+        [
+          -33.79855,
+          1.265,
+          -17.62002
+        ],
+        [
+          -33.7764,
+          0.315,
+          -17.5752
+        ],
+        [
+          -21.13625,
+          0.315,
+          -23.82312
+        ],
+        [
+          -21.13625,
+          1.265,
+          -23.82312
+        ],
+        [
+          -33.7764,
+          1.265,
+          -17.5752
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: cassone ascendente svuotato al termine della discesa, visibile solo nel cue travaso",
+      "parte": "Parete ovest del cassone",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-AS-CASSONE-OVEST",
+      "tipo": "Ipotesi",
+      "descrizione": "Parete ovest del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.2,
+      "vertices": [
+        [
+          -22.96991,
+          0.315,
+          -11.12142
+        ],
+        [
+          -35.63751,
+          0.315,
+          -17.31351
+        ],
+        [
+          -35.63751,
+          0.365,
+          -17.31351
+        ],
+        [
+          -22.96991,
+          0.365,
+          -11.12142
+        ],
+        [
+          -23.40907,
+          0.315,
+          -10.22301
+        ],
+        [
+          -36.07666,
+          0.315,
+          -16.4151
+        ],
+        [
+          -36.07666,
+          0.365,
+          -16.4151
+        ],
+        [
+          -23.40907,
+          0.365,
+          -10.22301
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: secondo cassone nel discendente, dimensioni nominali duplicate, visibile solo nel cue travaso",
+      "parte": "Parete ovest del cassone",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-DC-CASSONE-OVEST",
+      "tipo": "Ipotesi",
+      "descrizione": "Parete ovest del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.2,
+      "vertices": [
+        [
+          -34.24167,
+          0.315,
+          -18.51649
+        ],
+        [
+          -21.60151,
+          0.315,
+          -24.7644
+        ],
+        [
+          -21.60151,
+          0.365,
+          -24.7644
+        ],
+        [
+          -34.24167,
+          0.365,
+          -18.51649
+        ],
+        [
+          -33.79855,
+          0.315,
+          -17.62002
+        ],
+        [
+          -21.15841,
+          0.315,
+          -23.86794
+        ],
+        [
+          -21.15841,
+          0.365,
+          -23.86794
+        ],
+        [
+          -33.79855,
+          0.365,
+          -17.62002
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: cassone ascendente svuotato al termine della discesa, visibile solo nel cue travaso",
+      "parte": "Parete est del cassone",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-AS-CASSONE-EST",
+      "tipo": "Ipotesi",
+      "descrizione": "Parete est del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.36,
+      "vertices": [
+        [
+          -22.96991,
+          1.215,
+          -11.12142
+        ],
+        [
+          -35.63751,
+          1.215,
+          -17.31351
+        ],
+        [
+          -35.63751,
+          1.265,
+          -17.31351
+        ],
+        [
+          -22.96991,
+          1.265,
+          -11.12142
+        ],
+        [
+          -23.40907,
+          1.215,
+          -10.22301
+        ],
+        [
+          -36.07666,
+          1.215,
+          -16.4151
+        ],
+        [
+          -36.07666,
+          1.265,
+          -16.4151
+        ],
+        [
+          -23.40907,
+          1.265,
+          -10.22301
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: secondo cassone nel discendente, dimensioni nominali duplicate, visibile solo nel cue travaso",
+      "parte": "Parete est del cassone",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-DC-CASSONE-EST",
+      "tipo": "Ipotesi",
+      "descrizione": "Parete est del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.36,
+      "vertices": [
+        [
+          -34.24167,
+          1.215,
+          -18.51649
+        ],
+        [
+          -21.60151,
+          1.215,
+          -24.7644
+        ],
+        [
+          -21.60151,
+          1.265,
+          -24.7644
+        ],
+        [
+          -34.24167,
+          1.265,
+          -18.51649
+        ],
+        [
+          -33.79855,
+          1.215,
+          -17.62002
+        ],
+        [
+          -21.15841,
+          1.215,
+          -23.86794
+        ],
+        [
+          -21.15841,
+          1.265,
+          -23.86794
+        ],
+        [
+          -33.79855,
+          1.265,
+          -17.62002
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: cassone ascendente svuotato al termine della discesa, visibile solo nel cue travaso",
+      "parte": "Testata a monte",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-AS-CASSONE-TESTA",
+      "tipo": "Ipotesi",
+      "descrizione": "Testata a monte",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -22.96991,
+          0.365,
+          -11.12142
+        ],
+        [
+          -23.01483,
+          0.365,
+          -11.14338
+        ],
+        [
+          -23.01483,
+          1.215,
+          -11.14338
+        ],
+        [
+          -22.96991,
+          1.215,
+          -11.12142
+        ],
+        [
+          -23.40907,
+          0.365,
+          -10.22301
+        ],
+        [
+          -23.45399,
+          0.365,
+          -10.24497
+        ],
+        [
+          -23.45399,
+          1.215,
+          -10.24497
+        ],
+        [
+          -23.40907,
+          1.215,
+          -10.22301
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: secondo cassone nel discendente, dimensioni nominali duplicate, visibile solo nel cue travaso",
+      "parte": "Testata a monte",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-DC-CASSONE-TESTA",
+      "tipo": "Ipotesi",
+      "descrizione": "Testata a monte",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -34.24167,
+          0.365,
+          -18.51649
+        ],
+        [
+          -34.19685,
+          0.365,
+          -18.53864
+        ],
+        [
+          -34.19685,
+          1.215,
+          -18.53864
+        ],
+        [
+          -34.24167,
+          1.215,
+          -18.51649
+        ],
+        [
+          -33.79855,
+          0.365,
+          -17.62002
+        ],
+        [
+          -33.75373,
+          0.365,
+          -17.64218
+        ],
+        [
+          -33.75373,
+          1.215,
+          -17.64218
+        ],
+        [
+          -33.79855,
+          1.215,
+          -17.62002
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: cassone ascendente svuotato al termine della discesa, visibile solo nel cue travaso",
+      "parte": "Testata a valle",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-AS-CASSONE-CODA",
+      "tipo": "Ipotesi",
+      "descrizione": "Testata a valle",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -35.59259,
+          0.365,
+          -17.29155
+        ],
+        [
+          -35.63751,
+          0.365,
+          -17.31351
+        ],
+        [
+          -35.63751,
+          1.215,
+          -17.31351
+        ],
+        [
+          -35.59259,
+          1.215,
+          -17.29155
+        ],
+        [
+          -36.03174,
+          0.365,
+          -16.39314
+        ],
+        [
+          -36.07666,
+          0.365,
+          -16.4151
+        ],
+        [
+          -36.07666,
+          1.215,
+          -16.4151
+        ],
+        [
+          -36.03174,
+          1.215,
+          -16.39314
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: secondo cassone nel discendente, dimensioni nominali duplicate, visibile solo nel cue travaso",
+      "parte": "Testata a valle",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-DC-CASSONE-CODA",
+      "tipo": "Ipotesi",
+      "descrizione": "Testata a valle",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -21.64634,
+          0.365,
+          -24.74224
+        ],
+        [
+          -21.60151,
+          0.365,
+          -24.7644
+        ],
+        [
+          -21.60151,
+          1.215,
+          -24.7644
+        ],
+        [
+          -21.64634,
+          1.215,
+          -24.74224
+        ],
+        [
+          -21.20323,
+          0.365,
+          -23.84578
+        ],
+        [
+          -21.15841,
+          0.365,
+          -23.86794
+        ],
+        [
+          -21.15841,
+          1.215,
+          -23.86794
+        ],
+        [
+          -21.20323,
+          1.215,
+          -23.84578
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi illustrativa: secondo cassone nel discendente, dimensioni nominali duplicate, visibile solo nel cue travaso",
+      "parte": "Volume interno acqua (cassone pieno)",
+      "numero": 0,
+      "id": "DEMO-TRAVASO-DC-CASSONE-ACQUA",
+      "tipo": "Ipotesi",
+      "descrizione": "Volume interno acqua (cassone pieno)",
+      "filterMetadata": false,
+      "color": "#3b9be3",
+      "opacity": 0.78,
+      "vertices": [
+        [
+          -34.19685,
+          0.365,
+          -18.53864
+        ],
+        [
+          -21.64634,
+          0.365,
+          -24.74224
+        ],
+        [
+          -21.64634,
+          1.215,
+          -24.74224
+        ],
+        [
+          -34.19685,
+          1.215,
+          -18.53864
+        ],
+        [
+          -33.75373,
+          0.365,
+          -17.64218
+        ],
+        [
+          -21.20323,
+          0.365,
+          -23.84578
+        ],
+        [
+          -21.20323,
+          1.215,
+          -23.84578
+        ],
+        [
+          -33.75373,
+          1.215,
+          -17.64218
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
       ]
     }
   ]
