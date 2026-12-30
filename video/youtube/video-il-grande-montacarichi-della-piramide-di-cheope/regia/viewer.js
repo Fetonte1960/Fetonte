@@ -244,10 +244,9 @@ document.getElementById('rotate').onclick=()=>{controls.autoRotate=!controls.aut
 const cues=[
  {name:'Ospitata TV City',media:'image',src:'../../video-piramide-di-chefren/regia/04-ospitata-tv-city.jpg'},
  {name:'Cantiere ipotetico di Cheope con rampa e portale',media:'image',src:'../../video-piramide-di-chefren/regia/05-cheope-cantiere.png'},
- {name:'Prima vista generale approvata',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Houdin – Grande Galleria, vista laterale',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[.15,.20,1],face:false},
- {name:'Houdin – Grande Galleria, prospettiva in salita',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false},
  {name:'Houdin – Soggettiva dall’ingresso',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{position:[-1.35,1.04,-.79],target:[15,8.7,-.79]}},
+ {name:'Houdin – Grande Galleria, prospettiva in salita',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
  {name:'Flusso dei monoliti',view:'fit',face:false},
@@ -257,7 +256,7 @@ const cues=[
  {name:'Rimozione del fermo',view:'queen',face:false,lock:false},
  {name:'Fermo inserito',view:'queen',face:false,lock:true},
  {name:'Rinvio superiore',view:'summit',face:false},
- {name:'Vista d’insieme',view:'fit',face:true,lock:true}
+ {name:'Vista generale finale',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}}
 ];
 let presentationMode=false,cueIndex=-1;
 const main=document.querySelector('main');
