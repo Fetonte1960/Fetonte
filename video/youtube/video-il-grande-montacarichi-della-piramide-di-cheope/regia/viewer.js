@@ -238,6 +238,59 @@ document.getElementById('summit').onclick=()=>{
 };
 document.getElementById('edges').onclick=()=>{edgeGroup.visible=!edgeGroup.visible;document.getElementById('edges').setAttribute('aria-pressed',String(edgeGroup.visible));};
 document.getElementById('rotate').onclick=()=>{controls.autoRotate=!controls.autoRotate;document.getElementById('rotate').setAttribute('aria-pressed',String(controls.autoRotate));};
+
+// Regia manuale a cue: il conduttore controlla il tempo con la barra spaziatrice.
+// Sequenza PROVVISORIA, da sostituire quando sarà approvato il copione.
+const cues=[
+ {name:'Contesto',view:'fit',face:true},
+ {name:'Portale rilevato',view:'portal',face:true,envelope:false},
+ {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
+ {name:'Flusso dei monoliti',view:'fit',face:false},
+ {name:'Grande Galleria e incavi',view:'slots',face:false},
+ {name:'Raccordo',view:'junction',face:false},
+ {name:'Argano della Regina',view:'queen',face:false,lock:true},
+ {name:'Rimozione del fermo',view:'queen',face:false,lock:false},
+ {name:'Fermo inserito',view:'queen',face:false,lock:true},
+ {name:'Rinvio superiore',view:'summit',face:false},
+ {name:'Vista d’insieme',view:'fit',face:true,lock:true}
+];
+let presentationMode=false,cueIndex=-1;
+const main=document.querySelector('main');
+function stopOrbit(){
+ controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
+}
+function applyCue(index){
+ if(index<0||index>=cues.length)return;
+ cueIndex=index;
+ const cue=cues[index];
+ stopOrbit();restoreAll();
+ if(typeof cue.face==='boolean')setFace(cue.face);
+ if(typeof cue.lock==='boolean')setLock(cue.lock);
+ document.getElementById(cue.view)?.click();
+ if(typeof cue.envelope==='boolean')setEnvelope(cue.envelope);
+ if(typeof cue.face==='boolean')setFace(cue.face);
+ if(typeof cue.lock==='boolean')setLock(cue.lock);
+ // Nessun testo sovrapposto nella registrazione.
+ document.body.dataset.cue=String(index+1);
+ document.body.dataset.cueName=cue.name;
+}
+function setPresentation(value){
+ presentationMode=value;main.classList.toggle('presentation',value);resize();
+ if(value){document.activeElement?.blur();applyCue(0);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
+ else{document.getElementById('presentation')?.focus({preventScroll:true});}
+}
+document.getElementById('presentation').onclick=()=>setPresentation(true);
+window.addEventListener('keydown',event=>{
+ if(!presentationMode)return;
+ if(event.key==='Escape'){event.preventDefault();event.stopPropagation();setPresentation(false);return;}
+ if(event.code==='Space'||event.key==='ArrowRight'){
+  event.preventDefault();event.stopPropagation();if(!event.repeat)applyCue(cueIndex+1);return;
+ }
+ if(event.key==='ArrowLeft'||event.key==='Backspace'){
+  event.preventDefault();event.stopPropagation();if(!event.repeat)applyCue(cueIndex-1);
+ }
+},true);
+
 controls.autoRotateSpeed=1.6;
 renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,camera);});
 try {
