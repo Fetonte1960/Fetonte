@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 598,
+  "primitiveCount": 605,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1120,6 +1120,18 @@
         ],
         "note": "Fune illustrativa da 6 cm, tangente inferiore del tamburo; percorso rettilineo fino al raccordo ascendente. Rinvio e percorso inclinato da definire. Diametro non dimensionato."
       }
+    },
+    "waterCounterweight": {
+      "lengthM": 14.1,
+      "widthM": 0.95,
+      "heightNormalM": 1.1,
+      "wallThicknessNominalM": 0.05,
+      "gapBottomM": 0.05,
+      "upslopeOffsetM": 1.5,
+      "waterVolumeM3": 11.9,
+      "waterMassT": 11.9,
+      "grossRemainingTravelM": 25.18,
+      "note": "Prima ipotesi dimensionale 14,1 m ricavata per 17,8 t teoriche a sezione piena senza pareti, per trascinamento orizzontale. Con giochi e pareti nominali il volume effettivo 11,9 m³ non basta a rappresentare 17,8 t, e la salita inclinata richiede dimensionamento e rapporto di rinvio distinti. Cassone illustrato pieno, chiuso; riempimento, sfiato, scarico, tenuta, massa propria e attacchi fune da definire."
     }
   },
   "primitives": [
@@ -118241,6 +118253,650 @@
         395,
         396,
         407
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: cassone mobile con zavorra d'acqua nel cunicolo ascendente",
+      "parte": "Fondo ligneo del cassone",
+      "numero": 0,
+      "id": "MECC-AS-CASSONE-FONDO",
+      "tipo": "Ipotesi",
+      "descrizione": "Fondo ligneo del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 1,
+      "vertices": [
+        [
+          -2.23957,
+          0.315,
+          -1.04381
+        ],
+        [
+          -14.90717,
+          0.315,
+          -7.2359
+        ],
+        [
+          -14.90717,
+          1.265,
+          -7.2359
+        ],
+        [
+          -2.23957,
+          1.265,
+          -1.04381
+        ],
+        [
+          -2.26153,
+          0.315,
+          -0.99889
+        ],
+        [
+          -14.92913,
+          0.315,
+          -7.19098
+        ],
+        [
+          -14.92913,
+          1.265,
+          -7.19098
+        ],
+        [
+          -2.26153,
+          1.265,
+          -0.99889
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: cassone mobile con zavorra d'acqua nel cunicolo ascendente",
+      "parte": "Coperchio del cassone (trasparente per mostrare acqua)",
+      "numero": 0,
+      "id": "MECC-AS-CASSONE-COPERCHIO",
+      "tipo": "Ipotesi",
+      "descrizione": "Coperchio del cassone (trasparente per mostrare acqua)",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.22,
+      "vertices": [
+        [
+          -2.70069,
+          0.315,
+          -0.10048
+        ],
+        [
+          -15.36828,
+          0.315,
+          -6.29257
+        ],
+        [
+          -15.36828,
+          1.265,
+          -6.29257
+        ],
+        [
+          -2.70069,
+          1.265,
+          -0.10048
+        ],
+        [
+          -2.72265,
+          0.315,
+          -0.05556
+        ],
+        [
+          -15.39024,
+          0.315,
+          -6.24765
+        ],
+        [
+          -15.39024,
+          1.265,
+          -6.24765
+        ],
+        [
+          -2.72265,
+          1.265,
+          -0.05556
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: cassone mobile con zavorra d'acqua nel cunicolo ascendente",
+      "parte": "Parete ovest del cassone",
+      "numero": 0,
+      "id": "MECC-AS-CASSONE-OVEST",
+      "tipo": "Ipotesi",
+      "descrizione": "Parete ovest del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.2,
+      "vertices": [
+        [
+          -2.26153,
+          0.315,
+          -0.99889
+        ],
+        [
+          -14.92913,
+          0.315,
+          -7.19098
+        ],
+        [
+          -14.92913,
+          0.365,
+          -7.19098
+        ],
+        [
+          -2.26153,
+          0.365,
+          -0.99889
+        ],
+        [
+          -2.70069,
+          0.315,
+          -0.10048
+        ],
+        [
+          -15.36828,
+          0.315,
+          -6.29257
+        ],
+        [
+          -15.36828,
+          0.365,
+          -6.29257
+        ],
+        [
+          -2.70069,
+          0.365,
+          -0.10048
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: cassone mobile con zavorra d'acqua nel cunicolo ascendente",
+      "parte": "Parete est del cassone",
+      "numero": 0,
+      "id": "MECC-AS-CASSONE-EST",
+      "tipo": "Ipotesi",
+      "descrizione": "Parete est del cassone",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.36,
+      "vertices": [
+        [
+          -2.26153,
+          1.215,
+          -0.99889
+        ],
+        [
+          -14.92913,
+          1.215,
+          -7.19098
+        ],
+        [
+          -14.92913,
+          1.265,
+          -7.19098
+        ],
+        [
+          -2.26153,
+          1.265,
+          -0.99889
+        ],
+        [
+          -2.70069,
+          1.215,
+          -0.10048
+        ],
+        [
+          -15.36828,
+          1.215,
+          -6.29257
+        ],
+        [
+          -15.36828,
+          1.265,
+          -6.29257
+        ],
+        [
+          -2.70069,
+          1.265,
+          -0.10048
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: cassone mobile con zavorra d'acqua nel cunicolo ascendente",
+      "parte": "Testata a monte",
+      "numero": 0,
+      "id": "MECC-AS-CASSONE-TESTA",
+      "tipo": "Ipotesi",
+      "descrizione": "Testata a monte",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -2.26153,
+          0.365,
+          -0.99889
+        ],
+        [
+          -2.30645,
+          0.365,
+          -1.02085
+        ],
+        [
+          -2.30645,
+          1.215,
+          -1.02085
+        ],
+        [
+          -2.26153,
+          1.215,
+          -0.99889
+        ],
+        [
+          -2.70069,
+          0.365,
+          -0.10048
+        ],
+        [
+          -2.74561,
+          0.365,
+          -0.12244
+        ],
+        [
+          -2.74561,
+          1.215,
+          -0.12244
+        ],
+        [
+          -2.70069,
+          1.215,
+          -0.10048
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: cassone mobile con zavorra d'acqua nel cunicolo ascendente",
+      "parte": "Testata a valle",
+      "numero": 0,
+      "id": "MECC-AS-CASSONE-CODA",
+      "tipo": "Ipotesi",
+      "descrizione": "Testata a valle",
+      "filterMetadata": false,
+      "color": "#b78a54",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -14.88421,
+          0.365,
+          -7.16902
+        ],
+        [
+          -14.92913,
+          0.365,
+          -7.19098
+        ],
+        [
+          -14.92913,
+          1.215,
+          -7.19098
+        ],
+        [
+          -14.88421,
+          1.215,
+          -7.16902
+        ],
+        [
+          -15.32336,
+          0.365,
+          -6.27061
+        ],
+        [
+          -15.36828,
+          0.365,
+          -6.29257
+        ],
+        [
+          -15.36828,
+          1.215,
+          -6.29257
+        ],
+        [
+          -15.32336,
+          1.215,
+          -6.27061
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: cassone mobile con zavorra d'acqua nel cunicolo ascendente",
+      "parte": "Volume interno acqua (cassone pieno)",
+      "numero": 0,
+      "id": "MECC-AS-CASSONE-ACQUA",
+      "tipo": "Ipotesi",
+      "descrizione": "Volume interno acqua (cassone pieno)",
+      "filterMetadata": false,
+      "color": "#3b9be3",
+      "opacity": 0.78,
+      "vertices": [
+        [
+          -2.30645,
+          0.365,
+          -1.02085
+        ],
+        [
+          -14.88421,
+          0.365,
+          -7.16902
+        ],
+        [
+          -14.88421,
+          1.215,
+          -7.16902
+        ],
+        [
+          -2.30645,
+          1.215,
+          -1.02085
+        ],
+        [
+          -2.74561,
+          0.365,
+          -0.12244
+        ],
+        [
+          -15.32336,
+          0.365,
+          -6.27061
+        ],
+        [
+          -15.32336,
+          1.215,
+          -6.27061
+        ],
+        [
+          -2.74561,
+          1.215,
+          -0.12244
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
       ]
     }
   ]
