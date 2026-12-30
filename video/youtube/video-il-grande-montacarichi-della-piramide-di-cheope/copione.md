@@ -34,3 +34,5 @@ Nella nostra ipotesi, dopo aver percorso in discesa il cunicolo ascendente caric
 Entriamo adesso nel dettaglio della nostra ricostruzione attraverso un lavoro di ingegneria inversa, cercando di capire quale funzione potessero avere i diversi elementi architettonici della Camera della Regina, che nella nostra ipotesi ridefiniamo Camera di recupero del contrappeso.
 
 Concentriamo in particolare la nostra attenzione su un elemento architettonico molto singolare: l’incavo presente nella parete orientale della camera. Si tratta di una nicchia alta quasi cinque metri, che si restringe progressivamente verso l’alto attraverso una serie di gradoni. Nella nostra interpretazione, questa conformazione potrebbe avere una precisa funzione meccanica.
+
+Più precisamente, attribuiamo a questo incavo una duplice funzione: alloggiare l’estremità dell’albero di avvolgimento delle funi di recupero del contrappeso e consentire il bloccaggio dell’albero durante il riposizionamento delle leve, tra una fase di trazione e la successiva.

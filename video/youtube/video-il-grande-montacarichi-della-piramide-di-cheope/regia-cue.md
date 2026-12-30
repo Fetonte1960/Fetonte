@@ -62,6 +62,8 @@ Pulsante «Travaso e recupero»: panoramica, cassone pieno in discesa con frecci
 
 **Collaudo approvato da Diego:** testo e quattro viste di discesa, travaso, operatori all'argano e panoramica. Conservare invariati.
 
-## Ingegneria inversa — incavo della Camera di recupero (viste in collaudo)
+## Ingegneria inversa — incavo della Camera di recupero (vista approvata)
 
-Pulsante «Incavo Regina»: panoramica, un unico zoom ravvicinato sulla Camera della Regina, con incavo a gradoni, albero di avvolgimento, leve, operatori e fermo inserito ben visibili; ritorno alla panoramica. Nessun filtro sul contesto. Introduzione e descrizione dell'incavo già approvate. Il passaggio sulla duplice funzione dell'incavo sarà fissato all'approvazione dell'ultima lettura.
+Pulsante «Incavo Regina»: panoramica, un unico zoom ravvicinato sulla Camera della Regina, con incavo a gradoni, albero di avvolgimento, leve, operatori e fermo inserito ben visibili; ritorno alla panoramica. Nessun filtro sul contesto. Introduzione e descrizione dell'incavo già approvate. La duplice funzione dell'incavo è registrata nel copione.
+
+**Approvazione di Diego:** mantenere l'unica vista sulla camera anche durante l'illustrazione della sequenza operativa; non aggiungere altre viste.
