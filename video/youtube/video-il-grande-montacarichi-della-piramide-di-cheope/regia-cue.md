@@ -33,3 +33,9 @@ Pulsante «Contrappeso»: panoramica di riferimento; primo zoom sulla Grande Gal
 Fonte di confronto: Jean-Pierre Houdin, [The Big Void](https://rolandkeller.org/download/the_big_void_en_v2.pdf), pp. 11–18: il contrappeso principale di Houdin scorre nella Grande Galleria, mentre i monoliti sono trasportati su rampe esterne e la forza umana integra la trazione. Il nostro monolite nella Galleria non è una rappresentazione del carrello di Houdin.
 
 **Approvato da Diego:** testo del confronto senza commenti di regia e tre viste (Grande Galleria, ascendente, ritorno alla panoramica).
+
+## Scheuring — convergenza con la nostra ipotesi (testo approvato, viste in collaudo)
+
+Pulsante «Scheuring»: panoramica di riferimento; vista laterale dell'allineamento Grande Galleria–ascendente; zoom più obliquo sul cunicolo ascendente mantenendo il contesto, poi esatto ritorno alla panoramica. Il cassone d'acqua rimane la nostra proposta, non un oggetto attribuito a Scheuring.
+
+Fonti: [webinar di Diego Quattrone su TV City](https://www.youtube.com/watch?v=p7NP7fWesuw), data 13 maggio 2024 verificata nei dettagli del video YouTube; Simon Andreas Scheuring, [Construction of the Great Pyramid with pulley-like systems using counter-weights on sliding-ramps](https://doi.org/10.1038/s40494-025-02018-w), *npj Heritage Science* 13, 473, pubblicato 25 settembre 2025. L'autore legge Grande Galleria e ascendente come pista continua di contrappesi; la convergenza riguarda la funzione dell'ascendente, non un'identità dei sistemi o una derivazione tra autori.
