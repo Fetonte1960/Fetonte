@@ -1,0 +1,11 @@
+# Regia — riferimenti per il conduttore, non da recitare
+
+[Regia online](https://fetonte.it/video/youtube/video-il-grande-montacarichi-della-piramide-di-cheope/regia/) · [Copione approvato](copione.md)
+
+- «Nascondi strumenti» azzera la sequenza, mostra la prima immagine, nasconde l'interfaccia. Spazio avanza di un cue, freccia sinistra torna indietro, Esc ripristina gli strumenti.
+- Immagini, video e viste 3D si alternano nella stessa pagina. Nessuna apertura di nuove pagine. Nessuna indicazione di regia o commento durante la lettura: Diego governa i cambi in OBS, Dot legge esclusivamente il copione approvato.
+- I passaggi fra tutte le inquadrature 3D devono essere fluidi (circa 1,5 s, accelerazione/rallentamento); nessun salto secco della camera. Modello e filtri definiti in funzione del discorso, rivelando la macchina progressivamente.
+- Ordine delle scene fino a Houdin: 1) Locandina originale TV City (link da inserire nelle schermate finali: https://www.youtube.com/live/p7NP7fWesuw). 2) Tavola pittorica del precedente video Chefren, grande portale come via di transito (non tavola degli approdi). 3) Prima vista 3D generale dalla schermata di Diego, sulla frase «Per questo passiamo dalle immagini a un modello tridimensionale». 4) Grande Galleria laterale con slitta e monolite. 5) Soggettiva all'ingresso dal basso. 6) Carrellata verso il monolite, telecamera rialzata per vedere oltre il carico. 7) Ritorno alla stessa panoramica complessiva al termine di Houdin, in corrispondenza del passaggio alla nostra interpretazione.
+- Nei tre cue di Houdin sono visibili Galleria, slitta e monolite, ma non gli elementi specifici della macchina Fetonte. Nel testo si distingue l'interpretazione di Houdin (Galleria come guida di un contrappeso) dalla nostra proposta di uso dei cunicoli.
+- Da collocare nel copione/nei titoli: ringraziamento richiesto da Diego «Ringraziamo Termodel.it per averci fornito gli strumenti necessari alla realizzazione di questo modello». Non è inserito retroattivamente nel testo già approvato.
+- Le scene successive al capitolo Houdin restano provvisorie, da riorganizzare in base al racconto approvato.

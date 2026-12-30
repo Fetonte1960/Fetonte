@@ -1,6 +1,6 @@
 # Il grande montacarichi della piramide di Cheope
 
-**Stato (30 dicembre 2026):** modello 3D incrementale e regia interattiva in sviluppo, collaudati visivamente per singoli elementi da Diego. Copione e locandina ancora da realizzare. La verifica geometrica precede i conti esecutivi e il racconto. Tenere separati dati misurati, assunzioni, risultati e interpretazioni.
+**Stato (30 dicembre 2026):** modello 3D incrementale e regia interattiva in sviluppo, collaudati visivamente per singoli elementi da Diego. Prima parte del copione approvata (introduzione–Houdin), locandina ancora da realizzare. La verifica geometrica precede i conti esecutivi e il racconto. Tenere separati dati misurati, assunzioni, risultati e interpretazioni.
 
 ## Continuità del percorso Fetonte
 
@@ -84,3 +84,9 @@ La [regia](https://fetonte.it/video/youtube/video-il-grande-montacarichi-della-p
 6. Il montacarichi: grande monolite, slitta, canale sotto, fune principale e carrucola superiore; incavi e tiranti, sforzi e margini da valutare.
 7. Verifiche di fattibilità: massa, corsa, rapporto meccanico, attriti, ancoraggi, energia, riempimento/scarico e geometrie ancora da leggere. Eventuali configurazioni da confrontare, non forzare l’esito.
 8. Chiusura: distinguere compatibilità osservate e proposta meccanica, lasciare il modello esplorabile su Fetonte e ringraziare Termodel per il viewer. Niente slide di solo testo. Diego conduce navigazione e regia OBS, Dot prepara testo completo, viste e animazioni dei cicli dopo le verifiche.
+
+
+## Copione e regia approvati in parte
+
+- [Copione approvato, introduzione fino a Houdin](copione.md), 30 dicembre 2026: non modificare senza accordo.
+- [Regia e cue, separati dal testo recitato](regia-cue.md). Regola editoriale: transizioni 3D fluide, controllo manuale del ritmo, immagini introduttive e poi modello navigabile nella stessa pagina. Vista generale approvata da screenshot, tre viste Houdin e ritorno al complessivo. Prossimi capitoli da scrivere insieme.
