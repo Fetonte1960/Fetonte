@@ -70,4 +70,4 @@ Pulsante «Incavo Regina»: panoramica, un unico zoom ravvicinato sulla Camera d
 
 ## Trasmissione della forza (testo approvato, viste in collaudo)
 
-Pulsante «Trasmissione forza»: panoramica, vista laterale della continuità del percorso della fune dal cassone fino alla sommità; dettaglio della carrucola superiore e della sua inversione; zoom sulla slitta e sul monolite con il ritorno della fune; ritorno alla panoramica. Nessun filtro sul contesto. È uno schema cinematico illustrativo del collegamento, non una verifica del rapporto di rinvio o della capacità di sollevamento.
+Pulsante «Trasmissione forza»: panoramica, vista laterale della continuità del percorso della fune dal cassone fino alla sommità; zoom sul punto zero per vedere il passaggio dall'ascendente al canale centrale della Grande Galleria; dettaglio della carrucola superiore e della sua inversione; zoom sulla slitta e sul monolite con il ritorno della fune; ritorno alla panoramica. Nessun filtro sul contesto. È uno schema cinematico illustrativo del collegamento, non una verifica del rapporto di rinvio o della capacità di sollevamento.
