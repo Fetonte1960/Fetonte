@@ -247,6 +247,7 @@ const cues=[
  {name:'Prima vista generale approvata',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Houdin – Grande Galleria, vista laterale',onlyPrefix:'GG-',direction:[.15,.20,1],face:false},
  {name:'Houdin – Grande Galleria, prospettiva in salita',onlyPrefix:'GG-',direction:[-.85,.42,.80],face:false},
+ {name:'Houdin – Soggettiva dall’ingresso',onlyPrefix:'GG-',direction:[-.85,.42,.80],face:false,pose:{position:[-1.35,1.04,-.79],target:[15,8.7,-.79]}},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
  {name:'Flusso dei monoliti',view:'fit',face:false},
