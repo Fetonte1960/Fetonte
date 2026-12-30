@@ -1,9 +1,16 @@
 # Il grande montacarichi della piramide di Cheope — copione approvato
 
-**Approvazione:** Diego, 30 dicembre 2026. Prima parte, dall'introduzione alla conclusione di Houdin, trascritta dall'ultima lettura senza indicazioni di regia. Non modificare la parte approvata senza accordo. Il copione proseguirà in sessioni successive.
+**Approvazione:** Diego, 30 dicembre 2026. Prima parte, dall'introduzione alla conclusione di Houdin, e parentesi sul nuovo cunicolo, trascritta dall'ultima lettura senza indicazioni di regia. Non modificare la parte approvata senza accordo. Il copione proseguirà in sessioni successive.
 
 ---
 
 In questo webinar, disponibile su YouTube, di cui trovate il link nelle schermate finali, abbiamo presentato l’ipotesi secondo cui il sistema di cunicoli della piramide di Cheope potrebbe essere letto come una grande macchina di sollevamento. Lì il tempo era limitato e non potevamo mostrarne tutta la complessità. Per questo passiamo dalle immagini a un modello tridimensionale, per esplorare con calma ogni passaggio, distinguendo sempre i rilievi dalle nostre ipotesi.
 
 La nostra ipotesi prende le mosse dagli studi dell’architetto francese Jean-Pierre Houdin, che ha dedicato molti anni alle tecniche costruttive della piramide di Cheope. Osserviamo la Grande Galleria. Houdin l’ha interpretata come parte di un grande sistema di sollevamento per i pesanti monoliti destinati alla Camera del Re e alle strutture sovrastanti. Guardiamola dal basso. Le banchine laterali diventano, nella sua ipotesi, le guide di un contrappeso, la cui discesa, attraverso funi, avrebbe aiutato il sollevamento. Immaginiamo di trovarci al suo ingresso. Altezza, pendenza e forma acquistano così un possibile significato meccanico. Noi cerchiamo di estendere questa lettura agli altri cunicoli, come parti di una macchina più ampia.
+
+
+In una fase preliminare del nostro lavoro abbiamo preso in esame il cunicolo scoperto recentemente, mediante una sonda, sulla faccia settentrionale della piramide di Cheope.
+
+Secondo la nostra interpretazione, questo cunicolo avrebbe fatto parte di una via di transito riservata ai grandi monoliti destinati alla costruzione della Camera del Re e delle strutture sovrastanti.
+
+Un percorso che avrebbe consentito di proseguire contemporaneamente due attività costruttive differenti: all’esterno, il completamento della piramide con blocchi di calcare di dimensioni molto più contenute; all’interno, il trasporto e la posa dei grandi elementi megalitici.

@@ -9,3 +9,7 @@
 - Nei tre cue di Houdin sono visibili Galleria, slitta e monolite, ma non gli elementi specifici della macchina Fetonte. Nel testo si distingue l'interpretazione di Houdin (Galleria come guida di un contrappeso) dalla nostra proposta di uso dei cunicoli.
 - Da collocare nel copione/nei titoli: ringraziamento richiesto da Diego «Ringraziamo Termodel.it per averci fornito gli strumenti necessari alla realizzazione di questo modello». Non è inserito retroattivamente nel testo già approvato.
 - Le scene successive al capitolo Houdin restano provvisorie, da riorganizzare in base al racconto approvato.
+
+## Parentesi approvata sul cunicolo nord
+
+Dopo il ritorno alla panoramica al termine di Houdin: 8) nuovo cunicolo rilevato, inquadratura concentrata sul volume e il fronte; 9) soggettiva esterna dell'ingresso del grande portale; 10) transito dentro il portale, vista del percorso ipotetico (nasconde temporaneamente il fondo rilevato NFC, senza modificarlo nel modello); 11) avanzamento verso il monolite sul percorso virtuale; 12) arrivo alla base della Grande Galleria; 13) arrivo alla sua sommità. Le carrellate più lunghe durano 2,2–3,5 s; i passaggi 3D rimangono fluidi. Non anticipare argano, cassone o rinvio superiore nelle viste soggettive del percorso.

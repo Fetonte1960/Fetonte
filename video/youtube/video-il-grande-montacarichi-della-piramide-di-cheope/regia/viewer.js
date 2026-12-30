@@ -249,9 +249,12 @@ const cues=[
  {name:'Houdin – Soggettiva dall’ingresso',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{position:[-1.35,1.04,-.79],target:[15,8.7,-.79]}},
  {name:'Houdin – Carrellata sopra il monolite',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-.85,.42,.80],face:false,pose:{"position":[12.69845,10.93208,-0.79],"target":[27.59462,18.09919,-0.79]}},
  {name:'Passaggio da Houdin alla macchina complessiva',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
- {name:'Portale rilevato',view:'portal',face:true,envelope:false},
- {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
- {name:'Flusso dei monoliti',view:'fit',face:false},
+ {name:'Cunicolo nord rilevato',onlyPrefix:'NFC-',direction:[-1,.5,1],face:true,envelope:false,pose:{position:[-60,5.5,8],target:[-47.6,-.65,-.79]}},
+ {name:'Soggettiva ingresso del grande portale',onlyPrefix:'NFC-',direction:[-1,.2,.4],face:true,envelope:false,pose:{position:[-56,-.49,-.79],target:[-45,-.49,-.79]}},
+ {name:'Transito dentro il portale – percorso ipotetico',onlyPrefix:'NFC-',includePrefixes:['MECC-NFC-GG-PIANO','MECC-NFC-GG-MONOLITO-62T','GG-','MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],excludeIds:['NFC-FONDO'],direction:[-1,.2,.5],face:false,envelope:false,pose:{position:[-49,-.50,-.79],target:[-28,.10,-.79]},duration:2200},
+ {name:'Monolite sul percorso di trasferimento',onlyPrefix:'NFC-',includePrefixes:['MECC-NFC-GG-PIANO','MECC-NFC-GG-MONOLITO-62T','GG-','MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],excludeIds:['NFC-FONDO'],direction:[-1,.2,.5],face:false,envelope:false,pose:{position:[-28,.95,-.79],target:[-11,1.15,-.79]},duration:2600},
+ {name:'Arrivo all’ingresso della Grande Galleria',onlyPrefix:'NFC-',includePrefixes:['MECC-NFC-GG-PIANO','MECC-NFC-GG-MONOLITO-62T','GG-','MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],excludeIds:['NFC-FONDO'],direction:[-1,.2,.5],face:false,envelope:false,pose:{position:[-5,1.15,-.79],target:[15,8.7,-.79]},duration:2800},
+ {name:'Arrivo in cima alla Grande Galleria',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-1,.2,.5],face:false,pose:{position:[38.6,21.22,-.79],target:[42.05,22.1,-.79]},duration:3500},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
@@ -275,11 +278,11 @@ function setMedia(cue){
   const video=document.createElement('video');video.src=cue.src;video.playsInline=true;video.muted=cue.muted!==false;video.loop=!!cue.loop;video.autoplay=true;video.controls=false;mediaStage.append(video);video.play().catch(()=>{});
  }
 }
-function fitCueObjects(direction,prefix,includePrefixes=[]){
+function fitCueObjects(direction,prefix,includePrefixes=[],excludeIds=[]){
  const box=new THREE.Box3();
  for(const group of [modelGroup,edgeGroup])for(const obj of group.children){
   const id=obj.userData.id||obj.userData.filter?.id||'';
-  obj.visible=id.startsWith(prefix)||includePrefixes.some(p=>id.startsWith(p));
+  obj.visible=(id.startsWith(prefix)||includePrefixes.some(p=>id.startsWith(p)))&&!excludeIds.includes(id);
   if(group===modelGroup&&obj.visible)box.union(new THREE.Box3().setFromObject(obj));
  }
  if(box.isEmpty())return;
@@ -297,14 +300,14 @@ function cancelCueTransition(){
  if(!cueTransition)return;
  controls.enabled=true;controls.enableDamping=true;cueTransition=null;
 }
-function startCueTransition(fromPosition,fromTarget){
+function startCueTransition(fromPosition,fromTarget,duration=1500){
  const toPosition=camera.position.clone(),toTarget=controls.target.clone();
  const a=fromPosition.clone().sub(fromTarget),b=toPosition.clone().sub(toTarget);
  const aLength=a.length(),bLength=b.length();
  if(aLength<.01||bLength<.01)return;
  if(fromPosition.distanceTo(toPosition)<.001&&fromTarget.distanceTo(toTarget)<.001)return;
  const direction=a.normalize(),rotation=new THREE.Quaternion().setFromUnitVectors(direction,b.normalize());
- cueTransition={start:performance.now(),duration:1500,fromTarget,toTarget,direction,rotation,aLength,bLength,toPosition};
+ cueTransition={start:performance.now(),duration,fromTarget,toTarget,direction,rotation,aLength,bLength,toPosition};
  controls.enableDamping=false;controls.enabled=false;
  controls.target.copy(fromTarget);camera.position.copy(fromPosition);controls.update();
 }
@@ -332,7 +335,7 @@ function applyCue(index){
  setMedia(null);restoreAll();
  if(typeof cue.face==='boolean')setFace(cue.face);
  if(typeof cue.lock==='boolean')setLock(cue.lock);
- if(cue.onlyPrefix)fitCueObjects(cue.direction,cue.onlyPrefix,cue.includePrefixes);
+ if(cue.onlyPrefix)fitCueObjects(cue.direction,cue.onlyPrefix,cue.includePrefixes,cue.excludeIds);
  else if(cue.view)document.getElementById(cue.view)?.click();
  if(typeof cue.envelope==='boolean')setEnvelope(cue.envelope);
  if(typeof cue.face==='boolean')setFace(cue.face);
@@ -341,7 +344,7 @@ function applyCue(index){
   camera.up.set(0,1,0);camera.position.set(...cue.pose.position);controls.target.set(...cue.pose.target);
   camera.near=.01;camera.updateProjectionMatrix();controls.update();
  }
- if(was3D)startCueTransition(fromPosition,fromTarget);
+ if(was3D)startCueTransition(fromPosition,fromTarget,cue.duration||1500);
  // Nessun testo sovrapposto nella registrazione.
  document.body.dataset.cue=String(index+1);
  document.body.dataset.cueName=cue.name;
