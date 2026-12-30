@@ -1,0 +1,184 @@
+// Estratto/adattato dal renderer Termodel Web di Diego Quattrone:
+// https://github.com/Fetonte1960/Termodel_front/blob/main/docs/termodel-ui-demo/app.js
+// Funzioni geometriche e fit originali; questo involucro è indipendente.
+// Nessuna scrittura o dipendenza dal servizio, dal CAD o dal database Termodel.
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const stage=document.getElementById('viewer');
+const status=document.getElementById('status');
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0x171d24);
+const camera=new THREE.PerspectiveCamera(42,1,0.01,1000);
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1,2));
+stage.appendChild(renderer.domElement);
+const controls=new OrbitControls(camera,renderer.domElement);
+controls.enableDamping=true;
+controls.dampingFactor=0.07;
+controls.enablePan=true;
+scene.add(new THREE.HemisphereLight(0xfff6e5,0x40516a,1.9));
+const light=new THREE.DirectionalLight(0xffffff,2.4);
+light.position.set(4,7,5);
+scene.add(light);
+const modelGroup=new THREE.Group(),edgeGroup=new THREE.Group();
+scene.add(modelGroup,edgeGroup);
+let floor=null,homeView=null;
+function primitiveFilterData(primitive){return {id:primitive.id||'',tipo:primitive.tipo||''};}
+function fromTermodelPoint(vertex) {
+  // Termodel/Helix usa Z-up. Three.js usa Y-up.
+  return [vertex[0], vertex[2], -vertex[1]];
+}
+
+function createMeshPrimitive(primitive) {
+  if (!Array.isArray(primitive.vertices) || primitive.vertices.length === 0) return;
+
+  const positions = [];
+  primitive.vertices.forEach((vertex) => positions.push(...fromTermodelPoint(vertex)));
+
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+
+  if (Array.isArray(primitive.indices) && primitive.indices.length >= 3)
+    geometry.setIndex(primitive.indices);
+
+  geometry.computeVertexNormals();
+  geometry.computeBoundingBox();
+  geometry.computeBoundingSphere();
+
+  const opacity = Number.isFinite(primitive.opacity) ? primitive.opacity : 1;
+  const material = new THREE.MeshStandardMaterial({
+    color: primitive.color || '#A0522D',
+    roughness: 0.82,
+    metalness: 0,
+    side: THREE.DoubleSide,
+    transparent: opacity < 1,
+    opacity
+  });
+
+  const filter = primitiveFilterData(primitive);
+  const mesh = new THREE.Mesh(geometry, material);
+  mesh.userData = {
+    numero: primitive.numero,
+    id: primitive.id || '',
+    tipo: primitive.tipo || '',
+    descrizione: primitive.descrizione || '',
+    parte: primitive.parte || '',
+    filter
+  };
+  modelGroup.add(mesh);
+
+  const edgeGeometry = new THREE.EdgesGeometry(geometry, 20);
+  const edges = new THREE.LineSegments(
+    edgeGeometry,
+    new THREE.LineBasicMaterial({ color: 0x00e58a })
+  );
+  edges.userData = { filter };
+  edgeGroup.add(edges);
+}
+
+function createLinePrimitive(primitive) {
+  if (!Array.isArray(primitive.vertices) || primitive.vertices.length < 2) return;
+
+  const positions = [];
+  primitive.vertices.forEach((vertex) => positions.push(...fromTermodelPoint(vertex)));
+
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+
+  if (Array.isArray(primitive.indices) && primitive.indices.length >= 2)
+    geometry.setIndex(primitive.indices);
+
+  const line = new THREE.LineSegments(
+    geometry,
+    new THREE.LineBasicMaterial({ color: primitive.color || '#00e58a' })
+  );
+  line.userData = { filter: primitiveFilterData(primitive) };
+  modelGroup.add(line);
+}
+
+function updateFloor(box) {
+  if (floor) {
+    scene.remove(floor);
+    floor.geometry.dispose();
+    floor.material.dispose();
+  }
+
+  const size = new THREE.Vector3();
+  box.getSize(size);
+  const floorSize = Math.max(size.x, size.z, 10) * 2.2;
+
+  floor = new THREE.Mesh(
+    new THREE.PlaneGeometry(floorSize, floorSize),
+    new THREE.MeshStandardMaterial({ color: 0xd3d3d3, roughness: 1 })
+  );
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.y = box.min.y - 0.03;
+  scene.add(floor);
+}
+
+function fitView() {
+  const box = new THREE.Box3().setFromObject(modelGroup);
+  if (box.isEmpty()) return;
+
+  const center = new THREE.Vector3();
+  const size = new THREE.Vector3();
+  box.getCenter(center);
+  box.getSize(size);
+
+  const maxSize = Math.max(size.x, size.y, size.z, 1);
+  const fov = THREE.MathUtils.degToRad(camera.fov);
+  const distance = (maxSize / (2 * Math.tan(fov / 2))) * 1.35;
+  const direction = new THREE.Vector3(1.2, 0.82, 1.25).normalize();
+  const position = center.clone().add(direction.multiplyScalar(distance));
+
+  camera.near = Math.max(0.01, distance / 1000);
+  camera.far = Math.max(1000, distance * 50);
+  camera.position.copy(position);
+  camera.updateProjectionMatrix();
+
+  controls.target.copy(center);
+  controls.minDistance = Math.max(maxSize * 0.04, 0.3);
+  controls.maxDistance = Math.max(maxSize * 12, 30);
+  controls.update();
+
+  homeView = { position: position.clone(), target: center.clone() };
+  updateFloor(box);
+}
+
+function disposeObject(group) {
+  while(group.children.length){
+    const object=group.children[0];group.remove(object);
+    object.geometry?.dispose();object.material?.dispose();
+  }
+}
+function renderModelData(data){
+  if(data.format!=='TermodelWebModel'||data.version!==3||!Array.isArray(data.primitives)) throw new Error('Formato TermodelWebModel v3 non valido');
+  disposeObject(modelGroup);disposeObject(edgeGroup);
+  for(const primitive of data.primitives){
+    if(primitive.kind==='mesh')createMeshPrimitive(primitive);
+    else if(primitive.kind==='lineSegments')createLinePrimitive(primitive);
+  }
+  fitView();
+  if(!modelGroup.children.length)throw new Error('Nessuna geometria visualizzabile');
+  const box=new THREE.Box3().setFromObject(modelGroup),size=new THREE.Vector3();
+  box.getSize(size);
+  const fmt=n=>n.toFixed(2).replace('.',',');
+  status.textContent='JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
+  status.dataset.ready='true';
+  document.body.dataset.viewerReady='true';
+}
+function resize(){
+  const w=Math.max(stage.clientWidth,1),h=Math.max(stage.clientHeight,1);
+  camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);
+}
+new ResizeObserver(resize).observe(stage);resize();
+document.getElementById('fit').onclick=fitView;
+document.getElementById('edges').onclick=()=>{edgeGroup.visible=!edgeGroup.visible;document.getElementById('edges').setAttribute('aria-pressed',String(edgeGroup.visible));};
+document.getElementById('rotate').onclick=()=>{controls.autoRotate=!controls.autoRotate;document.getElementById('rotate').setAttribute('aria-pressed',String(controls.autoRotate));};
+controls.autoRotateSpeed=1.6;
+renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,camera);});
+try {
+  const response=await fetch('./TermodelWebModel.json',{cache:'no-store'});
+  if(!response.ok)throw new Error('HTTP '+response.status);
+  renderModelData(await response.json());
+} catch(error){status.textContent='Errore: '+error.message;console.error(error);}
