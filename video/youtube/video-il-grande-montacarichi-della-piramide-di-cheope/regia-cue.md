@@ -34,8 +34,10 @@ Fonte di confronto: Jean-Pierre Houdin, [The Big Void](https://rolandkeller.org/
 
 **Approvato da Diego:** testo del confronto senza commenti di regia e tre viste (Grande Galleria, ascendente, ritorno alla panoramica).
 
-## Scheuring — convergenza con la nostra ipotesi (testo approvato, viste in collaudo)
+## Scheuring — convergenza con la nostra ipotesi (testo e viste approvati)
 
 Pulsante «Scheuring»: panoramica di riferimento; vista laterale dell'allineamento Grande Galleria–ascendente; zoom più obliquo sul cunicolo ascendente mantenendo il contesto, poi esatto ritorno alla panoramica. Il cassone d'acqua rimane la nostra proposta, non un oggetto attribuito a Scheuring.
 
 Fonti: [webinar di Diego Quattrone su TV City](https://www.youtube.com/watch?v=p7NP7fWesuw), data 13 maggio 2024 verificata nei dettagli del video YouTube; Simon Andreas Scheuring, [Construction of the Great Pyramid with pulley-like systems using counter-weights on sliding-ramps](https://doi.org/10.1038/s40494-025-02018-w), *npj Heritage Science* 13, 473, pubblicato 25 settembre 2025. L'autore legge Grande Galleria e ascendente come pista continua di contrappesi; la convergenza riguarda la funzione dell'ascendente, non un'identità dei sistemi o una derivazione tra autori.
+
+**Collaudo approvato da Diego:** entrambe le inquadrature Scheuring e ritorno alla panoramica; conservare la sequenza.
