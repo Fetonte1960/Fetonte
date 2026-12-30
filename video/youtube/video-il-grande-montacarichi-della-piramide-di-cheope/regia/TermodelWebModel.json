@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 608,
+  "primitiveCount": 622,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1175,6 +1175,23 @@
       "widthM": 2.09,
       "thicknessM": 0.25,
       "note": "Piano virtuale, geometria e volume di passaggio non osservati. Fondo del North Face Corridor rilevato rimane chiuso. L'asse della ricostruzione e la quota sono ancora nominali; verifica con dati ScanPyramids e fonte comune."
+    },
+    "liftingPlatform": {
+      "lengthM": 7.33,
+      "widthM": 1.95,
+      "structuralHeightM": 0.25,
+      "topFromGalleryCentralFloorNormalM": 0.77,
+      "positionSlopeStartM": 19.39185,
+      "positionSlopeEndM": 26.721850000000003,
+      "runnerWidthM": 0.44999999999999996,
+      "runnerHeightM": 0.12,
+      "plankCount": 12,
+      "plankWidthAlongSlopeM": 0.53,
+      "plankThicknessM": 0.13,
+      "woodVolumeM3": 2.4039,
+      "illustrativeMassAt500kgM3T": 1.20195,
+      "source": "Houdin, The Big Void, p.32 nota 187: stima di 14 cubiti (7,33 m) per le travi dei primi quattro soffitti; non misura di ogni elemento. https://rolandkeller.org/download/the_big_void_en_v2.pdf#page=35",
+      "note": "Slitta mobile al centro della Galleria, due pattini appoggiati sulle banchine e traverse superiori, canale sotto libero. Ingombro e massa teorici, non verifica strutturale di carico da 62 t, concentrato o distribuito. Il raccordo col piano di trasferimento virtuale deve essere portato alla quota di carico; attacchi, dispositivi antiritorno e transizione al piano inclinato ancora da definire."
     }
   },
   "primitives": [
@@ -122219,6 +122236,1294 @@
           -42.10521,
           1.835,
           -2.09
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Pattino longitudinale ovest",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-PATTINO-O",
+      "tipo": "Ipotesi",
+      "descrizione": "Pattino longitudinale ovest",
+      "filterMetadata": false,
+      "color": "#956130",
+      "opacity": 1,
+      "vertices": [
+        [
+          16.29773,
+          -0.185,
+          8.60235
+        ],
+        [
+          22.87385,
+          -0.185,
+          11.84018
+        ],
+        [
+          22.87385,
+          0.265,
+          11.84018
+        ],
+        [
+          16.29773,
+          0.265,
+          8.60235
+        ],
+        [
+          16.24472,
+          -0.185,
+          8.71001
+        ],
+        [
+          22.82084,
+          -0.185,
+          11.94784
+        ],
+        [
+          22.82084,
+          0.265,
+          11.94784
+        ],
+        [
+          16.24472,
+          0.265,
+          8.71001
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Pattino longitudinale est",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-PATTINO-E",
+      "tipo": "Ipotesi",
+      "descrizione": "Pattino longitudinale est",
+      "filterMetadata": false,
+      "color": "#956130",
+      "opacity": 1,
+      "vertices": [
+        [
+          16.29773,
+          1.315,
+          8.60235
+        ],
+        [
+          22.87385,
+          1.315,
+          11.84018
+        ],
+        [
+          22.87385,
+          1.765,
+          11.84018
+        ],
+        [
+          16.29773,
+          1.765,
+          8.60235
+        ],
+        [
+          16.24472,
+          1.315,
+          8.71001
+        ],
+        [
+          22.82084,
+          1.315,
+          11.94784
+        ],
+        [
+          22.82084,
+          1.765,
+          11.94784
+        ],
+        [
+          16.24472,
+          1.765,
+          8.71001
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 1",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-01",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 1",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          16.24472,
+          -0.185,
+          8.71001
+        ],
+        [
+          16.72021,
+          -0.185,
+          8.94412
+        ],
+        [
+          16.72021,
+          1.765,
+          8.94412
+        ],
+        [
+          16.24472,
+          1.765,
+          8.71001
+        ],
+        [
+          16.1873,
+          -0.185,
+          8.82664
+        ],
+        [
+          16.66279,
+          -0.185,
+          9.06075
+        ],
+        [
+          16.66279,
+          1.765,
+          9.06075
+        ],
+        [
+          16.1873,
+          1.765,
+          8.82664
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 2",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-02",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 2",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          16.79932,
+          -0.185,
+          8.98307
+        ],
+        [
+          17.27481,
+          -0.185,
+          9.21719
+        ],
+        [
+          17.27481,
+          1.765,
+          9.21719
+        ],
+        [
+          16.79932,
+          1.765,
+          8.98307
+        ],
+        [
+          16.7419,
+          -0.185,
+          9.0997
+        ],
+        [
+          17.21739,
+          -0.185,
+          9.33382
+        ],
+        [
+          17.21739,
+          1.765,
+          9.33382
+        ],
+        [
+          16.7419,
+          1.765,
+          9.0997
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 3",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-03",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 3",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          17.35393,
+          -0.185,
+          9.25614
+        ],
+        [
+          17.82942,
+          -0.185,
+          9.49025
+        ],
+        [
+          17.82942,
+          1.765,
+          9.49025
+        ],
+        [
+          17.35393,
+          1.765,
+          9.25614
+        ],
+        [
+          17.2965,
+          -0.185,
+          9.37277
+        ],
+        [
+          17.77199,
+          -0.185,
+          9.60688
+        ],
+        [
+          17.77199,
+          1.765,
+          9.60688
+        ],
+        [
+          17.2965,
+          1.765,
+          9.37277
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 4",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-04",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 4",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          17.90853,
+          -0.185,
+          9.52921
+        ],
+        [
+          18.38402,
+          -0.185,
+          9.76332
+        ],
+        [
+          18.38402,
+          1.765,
+          9.76332
+        ],
+        [
+          17.90853,
+          1.765,
+          9.52921
+        ],
+        [
+          17.8511,
+          -0.185,
+          9.64584
+        ],
+        [
+          18.32659,
+          -0.185,
+          9.87995
+        ],
+        [
+          18.32659,
+          1.765,
+          9.87995
+        ],
+        [
+          17.8511,
+          1.765,
+          9.64584
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 5",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-05",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 5",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          18.46313,
+          -0.185,
+          9.80227
+        ],
+        [
+          18.93862,
+          -0.185,
+          10.03638
+        ],
+        [
+          18.93862,
+          1.765,
+          10.03638
+        ],
+        [
+          18.46313,
+          1.765,
+          9.80227
+        ],
+        [
+          18.40571,
+          -0.185,
+          9.9189
+        ],
+        [
+          18.8812,
+          -0.185,
+          10.15301
+        ],
+        [
+          18.8812,
+          1.765,
+          10.15301
+        ],
+        [
+          18.40571,
+          1.765,
+          9.9189
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 6",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-06",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 6",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          19.01773,
+          -0.185,
+          10.07534
+        ],
+        [
+          19.49322,
+          -0.185,
+          10.30945
+        ],
+        [
+          19.49322,
+          1.765,
+          10.30945
+        ],
+        [
+          19.01773,
+          1.765,
+          10.07534
+        ],
+        [
+          18.96031,
+          -0.185,
+          10.19197
+        ],
+        [
+          19.4358,
+          -0.185,
+          10.42608
+        ],
+        [
+          19.4358,
+          1.765,
+          10.42608
+        ],
+        [
+          18.96031,
+          1.765,
+          10.19197
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 7",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-07",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 7",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          19.57234,
+          -0.185,
+          10.3484
+        ],
+        [
+          20.04783,
+          -0.185,
+          10.58252
+        ],
+        [
+          20.04783,
+          1.765,
+          10.58252
+        ],
+        [
+          19.57234,
+          1.765,
+          10.3484
+        ],
+        [
+          19.51491,
+          -0.185,
+          10.46503
+        ],
+        [
+          19.9904,
+          -0.185,
+          10.69914
+        ],
+        [
+          19.9904,
+          1.765,
+          10.69914
+        ],
+        [
+          19.51491,
+          1.765,
+          10.46503
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 8",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-08",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 8",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          20.12694,
+          -0.185,
+          10.62147
+        ],
+        [
+          20.60243,
+          -0.185,
+          10.85558
+        ],
+        [
+          20.60243,
+          1.765,
+          10.85558
+        ],
+        [
+          20.12694,
+          1.765,
+          10.62147
+        ],
+        [
+          20.06952,
+          -0.185,
+          10.7381
+        ],
+        [
+          20.54501,
+          -0.185,
+          10.97221
+        ],
+        [
+          20.54501,
+          1.765,
+          10.97221
+        ],
+        [
+          20.06952,
+          1.765,
+          10.7381
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 9",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-09",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 9",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          20.68154,
+          -0.185,
+          10.89453
+        ],
+        [
+          21.15703,
+          -0.185,
+          11.12865
+        ],
+        [
+          21.15703,
+          1.765,
+          11.12865
+        ],
+        [
+          20.68154,
+          1.765,
+          10.89453
+        ],
+        [
+          20.62412,
+          -0.185,
+          11.01116
+        ],
+        [
+          21.09961,
+          -0.185,
+          11.24528
+        ],
+        [
+          21.09961,
+          1.765,
+          11.24528
+        ],
+        [
+          20.62412,
+          1.765,
+          11.01116
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 10",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-10",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 10",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          21.23614,
+          -0.185,
+          11.1676
+        ],
+        [
+          21.71163,
+          -0.185,
+          11.40171
+        ],
+        [
+          21.71163,
+          1.765,
+          11.40171
+        ],
+        [
+          21.23614,
+          1.765,
+          11.1676
+        ],
+        [
+          21.17872,
+          -0.185,
+          11.28423
+        ],
+        [
+          21.65421,
+          -0.185,
+          11.51834
+        ],
+        [
+          21.65421,
+          1.765,
+          11.51834
+        ],
+        [
+          21.17872,
+          1.765,
+          11.28423
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 11",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-11",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 11",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          21.79075,
+          -0.185,
+          11.44066
+        ],
+        [
+          22.26624,
+          -0.185,
+          11.67478
+        ],
+        [
+          22.26624,
+          1.765,
+          11.67478
+        ],
+        [
+          21.79075,
+          1.765,
+          11.44066
+        ],
+        [
+          21.73332,
+          -0.185,
+          11.55729
+        ],
+        [
+          22.20881,
+          -0.185,
+          11.79141
+        ],
+        [
+          22.20881,
+          1.765,
+          11.79141
+        ],
+        [
+          21.73332,
+          1.765,
+          11.55729
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        3,
+        7,
+        6,
+        3,
+        6,
+        2,
+        0,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ipotesi di Diego: slitta montacarichi appoggiata sulle banchine della Grande Galleria",
+      "parte": "Traversa lignea 12",
+      "numero": 0,
+      "id": "MECC-GG-PIATTAFORMA-TRAVERSA-12",
+      "tipo": "Ipotesi",
+      "descrizione": "Traversa lignea 12",
+      "filterMetadata": false,
+      "color": "#c09056",
+      "opacity": 1,
+      "vertices": [
+        [
+          22.34535,
+          -0.185,
+          11.71373
+        ],
+        [
+          22.82084,
+          -0.185,
+          11.94784
+        ],
+        [
+          22.82084,
+          1.765,
+          11.94784
+        ],
+        [
+          22.34535,
+          1.765,
+          11.71373
+        ],
+        [
+          22.28793,
+          -0.185,
+          11.83036
+        ],
+        [
+          22.76342,
+          -0.185,
+          12.06447
+        ],
+        [
+          22.76342,
+          1.765,
+          12.06447
+        ],
+        [
+          22.28793,
+          1.765,
+          11.83036
         ]
       ],
       "indices": [
