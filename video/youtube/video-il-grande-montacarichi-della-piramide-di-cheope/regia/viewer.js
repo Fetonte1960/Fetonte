@@ -243,6 +243,8 @@ document.getElementById('rotate').onclick=()=>{controls.autoRotate=!controls.aut
 // Sequenza PROVVISORIA, da sostituire quando sarà approvato il copione.
 const cues=[
  {name:'Ospitata TV City',media:'image',src:'../../video-piramide-di-chefren/regia/04-ospitata-tv-city.jpg'},
+ {name:'Cantiere di Giza e arrivo dei materiali',media:'image',src:'../../video-collasso-lago-tritonide-sollevamento-giza/regia/immagini/giza-costruzione-piramide-via-acqua.jpg'},
+ {name:'Cantiere ipotetico di Cheope con rampa e portale',media:'image',src:'../../video-piramide-di-chefren/regia/05-cheope-cantiere.png'},
  {name:'Contesto',view:'fit',face:true},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
