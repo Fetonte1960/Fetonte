@@ -121,8 +121,7 @@ function fitView() {
   const box = new THREE.Box3().setFromObject(modelGroup);
   if (box.isEmpty()) return;
   updateFloor(box);
-  floor.updateMatrixWorld(true);
-  box.union(new THREE.Box3().setFromObject(floor));
+  // Il piano terreno resta visibile, ma non partecipa all'inquadratura del modello.
 
   const center = new THREE.Vector3();
   const size = new THREE.Vector3();
@@ -131,8 +130,17 @@ function fitView() {
 
   const maxSize = Math.max(size.x, size.y, size.z, 1);
   const fov = THREE.MathUtils.degToRad(camera.fov);
-  const distance = (maxSize / (2 * Math.tan(fov / 2))) * 1.35;
   const direction = new THREE.Vector3(1.2, 0.82, 1.25).normalize();
+  const right = new THREE.Vector3(0,1,0).cross(direction).normalize();
+  const up = direction.clone().cross(right).normalize();
+  const tanV = Math.tan(fov/2), tanH = tanV * Math.max(camera.aspect,0.1);
+  let distance=0;
+  // Adatta il volume degli oggetti a entrambe le dimensioni della finestra.
+  for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){
+    const v=new THREE.Vector3(x,y,z).sub(center);
+    distance=Math.max(distance,v.dot(direction)+1.08*Math.max(Math.abs(v.dot(right))/tanH,Math.abs(v.dot(up))/tanV));
+  }
+  distance=Math.max(distance,1.0);
   const position = center.clone().add(direction.multiplyScalar(distance));
 
   camera.near = Math.max(0.01, distance / 1000);
