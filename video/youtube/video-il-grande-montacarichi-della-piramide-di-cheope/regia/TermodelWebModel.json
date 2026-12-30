@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 104,
+  "primitiveCount": 116,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -88,7 +88,34 @@
         0.79,
         20.83949764760194
       ],
-      "note": "Inviluppo interno nominale, profilo medio. Tratto di ingresso H lasciato aperto, pavimento centrale successivo semplificato, dettagli del raccordo e rientranze da affinare. Il fronte nord/sud, le aperture e gli incavi non sono ancora modellati."
+      "note": "Inviluppo interno nominale, profilo medio. Tratto di ingresso H lasciato aperto, pavimento centrale successivo semplificato, dettagli del raccordo e rientranze da affinare. Il fronte nord/sud, le aperture e gli incavi non sono ancora modellati.",
+      "summitSlots": {
+        "source": "Piazzi Smyth 1867, vol. II pp. 80–81, n.28; Maragioglio–Rinaldi IV p.38",
+        "holes": [
+          {
+            "side": "O",
+            "length": 0.5206999999999999,
+            "width": 0.14731999999999998,
+            "depth": 0.127,
+            "y1": -0.2549999999999999,
+            "y2": -0.10767999999999991,
+            "x1": 41.53728679163226,
+            "x2": 42.05798679163226
+          },
+          {
+            "side": "E",
+            "length": 0.53848,
+            "width": 0.15239999999999998,
+            "depth": 0.1397,
+            "y1": 1.6825999999999999,
+            "y2": 1.835,
+            "x1": 41.51950679163226,
+            "x2": 42.05798679163226
+          }
+        ],
+        "position": "Contro parete sud ai due angoli; fondo orizzontale, facce verticali. Quota semplificata del pianerottolo, non rappresentata la differenza trasversale di 2,5 cm; profondità ovest ~5 pollici.",
+        "note": "Possibili punti di appoggio del rinvio nell’ipotesi di Diego; la resistenza deve essere verificata con sezioni specifiche, non quelle degli incavi sulle banchine."
+      }
     },
     "queenChamber": {
       "source": "Petrie §41; Maragioglio–Rinaldi IV pp.42–44, tav.6",
@@ -2583,48 +2610,6 @@
       ]
     },
     {
-      "kind": "mesh",
-      "source": "Maragioglio–Rinaldi IV tav.6; Petrie §41 e §48",
-      "parte": "Pianerottolo superiore",
-      "numero": 0,
-      "id": "GG-PIANEROTTOLO",
-      "tipo": "Rilievo",
-      "descrizione": "Pianerottolo superiore",
-      "filterMetadata": false,
-      "color": "#c9aa75",
-      "opacity": 1,
-      "vertices": [
-        [
-          40.50097,
-          -0.255,
-          20.8395
-        ],
-        [
-          42.05799,
-          -0.255,
-          20.8395
-        ],
-        [
-          42.05799,
-          1.835,
-          20.8395
-        ],
-        [
-          40.50097,
-          1.835,
-          20.8395
-        ]
-      ],
-      "indices": [
-        0,
-        1,
-        2,
-        0,
-        2,
-        3
-      ]
-    },
-    {
       "kind": "lineSegments",
       "source": "Sezione nominale Grande Galleria",
       "parte": "Profilo trasversale a nord",
@@ -4867,6 +4852,552 @@
           40.32972,
           2.355,
           -0.89624
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Pianerottolo, CENTRALE",
+      "numero": 0,
+      "id": "GG-PIANEROTTOLO-CENTRALE",
+      "tipo": "Rilievo",
+      "descrizione": "Pianerottolo, CENTRALE",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 1,
+      "vertices": [
+        [
+          40.50097,
+          -0.10768,
+          20.8395
+        ],
+        [
+          42.05799,
+          -0.10768,
+          20.8395
+        ],
+        [
+          42.05799,
+          1.6826,
+          20.8395
+        ],
+        [
+          40.50097,
+          1.6826,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Pianerottolo, O",
+      "numero": 0,
+      "id": "GG-PIANEROTTOLO-O",
+      "tipo": "Rilievo",
+      "descrizione": "Pianerottolo, O",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 1,
+      "vertices": [
+        [
+          40.50097,
+          -0.255,
+          20.8395
+        ],
+        [
+          41.53729,
+          -0.255,
+          20.8395
+        ],
+        [
+          41.53729,
+          -0.10768,
+          20.8395
+        ],
+        [
+          40.50097,
+          -0.10768,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Fondo incavo 28 O",
+      "numero": 0,
+      "id": "GG-INCAVO-28-O-FONDO",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo incavo 28 O",
+      "filterMetadata": false,
+      "color": "#62482b",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.53729,
+          -0.255,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.255,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.10768,
+          20.7125
+        ],
+        [
+          41.53729,
+          -0.10768,
+          20.7125
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete nord incavo 28 O",
+      "numero": 0,
+      "id": "GG-INCAVO-28-O-N",
+      "tipo": "Rilievo",
+      "descrizione": "Parete nord incavo 28 O",
+      "filterMetadata": false,
+      "color": "#aa8656",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.53729,
+          -0.255,
+          20.7125
+        ],
+        [
+          41.53729,
+          -0.10768,
+          20.7125
+        ],
+        [
+          41.53729,
+          -0.10768,
+          20.8395
+        ],
+        [
+          41.53729,
+          -0.255,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete sud incavo 28 O",
+      "numero": 0,
+      "id": "GG-INCAVO-28-O-S",
+      "tipo": "Rilievo",
+      "descrizione": "Parete sud incavo 28 O",
+      "filterMetadata": false,
+      "color": "#aa8656",
+      "opacity": 1,
+      "vertices": [
+        [
+          42.05799,
+          -0.255,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.10768,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.10768,
+          20.8395
+        ],
+        [
+          42.05799,
+          -0.255,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete ovest incavo 28 O",
+      "numero": 0,
+      "id": "GG-INCAVO-28-O-O",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest incavo 28 O",
+      "filterMetadata": false,
+      "color": "#b49363",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.53729,
+          -0.255,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.255,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.255,
+          20.8395
+        ],
+        [
+          41.53729,
+          -0.255,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete est incavo 28 O",
+      "numero": 0,
+      "id": "GG-INCAVO-28-O-E",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est incavo 28 O",
+      "filterMetadata": false,
+      "color": "#b49363",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.53729,
+          -0.10768,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.10768,
+          20.7125
+        ],
+        [
+          42.05799,
+          -0.10768,
+          20.8395
+        ],
+        [
+          41.53729,
+          -0.10768,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Pianerottolo, E",
+      "numero": 0,
+      "id": "GG-PIANEROTTOLO-E",
+      "tipo": "Rilievo",
+      "descrizione": "Pianerottolo, E",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 1,
+      "vertices": [
+        [
+          40.50097,
+          1.6826,
+          20.8395
+        ],
+        [
+          41.51951,
+          1.6826,
+          20.8395
+        ],
+        [
+          41.51951,
+          1.835,
+          20.8395
+        ],
+        [
+          40.50097,
+          1.835,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Fondo incavo 28 E",
+      "numero": 0,
+      "id": "GG-INCAVO-28-E-FONDO",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo incavo 28 E",
+      "filterMetadata": false,
+      "color": "#62482b",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.51951,
+          1.6826,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.6826,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.835,
+          20.6998
+        ],
+        [
+          41.51951,
+          1.835,
+          20.6998
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete nord incavo 28 E",
+      "numero": 0,
+      "id": "GG-INCAVO-28-E-N",
+      "tipo": "Rilievo",
+      "descrizione": "Parete nord incavo 28 E",
+      "filterMetadata": false,
+      "color": "#aa8656",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.51951,
+          1.6826,
+          20.6998
+        ],
+        [
+          41.51951,
+          1.835,
+          20.6998
+        ],
+        [
+          41.51951,
+          1.835,
+          20.8395
+        ],
+        [
+          41.51951,
+          1.6826,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete sud incavo 28 E",
+      "numero": 0,
+      "id": "GG-INCAVO-28-E-S",
+      "tipo": "Rilievo",
+      "descrizione": "Parete sud incavo 28 E",
+      "filterMetadata": false,
+      "color": "#aa8656",
+      "opacity": 1,
+      "vertices": [
+        [
+          42.05799,
+          1.6826,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.835,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.835,
+          20.8395
+        ],
+        [
+          42.05799,
+          1.6826,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete ovest incavo 28 E",
+      "numero": 0,
+      "id": "GG-INCAVO-28-E-O",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest incavo 28 E",
+      "filterMetadata": false,
+      "color": "#b49363",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.51951,
+          1.6826,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.6826,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.6826,
+          20.8395
+        ],
+        [
+          41.51951,
+          1.6826,
+          20.8395
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Smyth, Life and Work at the Great Pyramid, II pp.80–81, coppia 28; Maragioglio–Rinaldi IV p.38, tav.6",
+      "parte": "Parete est incavo 28 E",
+      "numero": 0,
+      "id": "GG-INCAVO-28-E-E",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est incavo 28 E",
+      "filterMetadata": false,
+      "color": "#b49363",
+      "opacity": 1,
+      "vertices": [
+        [
+          41.51951,
+          1.835,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.835,
+          20.6998
+        ],
+        [
+          42.05799,
+          1.835,
+          20.8395
+        ],
+        [
+          41.51951,
+          1.835,
+          20.8395
         ]
       ],
       "indices": [
