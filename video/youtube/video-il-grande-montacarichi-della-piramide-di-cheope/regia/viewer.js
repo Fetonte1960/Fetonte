@@ -167,7 +167,7 @@ function renderModelData(data){
   const box=new THREE.Box3().setFromObject(modelGroup),size=new THREE.Vector3();
   box.getSize(size);
   const fmt=n=>n.toFixed(2).replace('.',',');
-  status.textContent=data.metadata?.queenChamber ? 'Camera Regina '+fmt(data.metadata.queenChamber.eastWestM)+' × '+fmt(data.metadata.queenChamber.northSouthM)+' m · H '+fmt(data.metadata.queenChamber.ridgeHeightM)+' m · '+data.primitives.length+' primitive' : data.metadata?.grandGallery ? 'Grande Galleria '+fmt(data.metadata.grandGallery.slopingLengthToStepM)+' m · H '+fmt(data.metadata.grandGallery.meanVerticalHeightM)+' m · 7 aggetti per lato' : data.metadata?.queenPassage ? 'Ascendente '+fmt(data.metadata.lengthReferenceM)+' m · corridoio Regina '+fmt(data.metadata.queenPassage.lengthFromGalleryNorthM)+' m · pendenza −0,285% · gradino −0,50 m' : data.metadata?.lengthReferenceM ? 'Cunicolo ascendente · L '+fmt(data.metadata.lengthReferenceM)+' m · sezione '+fmt(data.metadata.widthM)+' × '+fmt(data.metadata.heightNormalM)+' m · posa provvisoria' : 'JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
+  status.textContent=data.metadata?.grandGallery?.benchSlots ? 'Grande Galleria · 27 coppie sulle banchine + 1 coppia sul pianerottolo · interasse medio 1,72 m' : data.metadata?.queenChamber ? 'Camera Regina '+fmt(data.metadata.queenChamber.eastWestM)+' × '+fmt(data.metadata.queenChamber.northSouthM)+' m · H '+fmt(data.metadata.queenChamber.ridgeHeightM)+' m · '+data.primitives.length+' primitive' : data.metadata?.grandGallery ? 'Grande Galleria '+fmt(data.metadata.grandGallery.slopingLengthToStepM)+' m · H '+fmt(data.metadata.grandGallery.meanVerticalHeightM)+' m · 7 aggetti per lato' : data.metadata?.queenPassage ? 'Ascendente '+fmt(data.metadata.lengthReferenceM)+' m · corridoio Regina '+fmt(data.metadata.queenPassage.lengthFromGalleryNorthM)+' m · pendenza −0,285% · gradino −0,50 m' : data.metadata?.lengthReferenceM ? 'Cunicolo ascendente · L '+fmt(data.metadata.lengthReferenceM)+' m · sezione '+fmt(data.metadata.widthM)+' × '+fmt(data.metadata.heightNormalM)+' m · posa provvisoria' : 'JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
   status.dataset.ready='true';
   document.body.dataset.viewerReady='true';
 }
@@ -176,7 +176,18 @@ function resize(){
   camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);
 }
 new ResizeObserver(resize).observe(stage);resize();
-document.getElementById('fit').onclick=fitView;
+function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;}
+document.getElementById('fit').onclick=()=>{restoreAll();fitView();};
+document.getElementById('slots').onclick=()=>{
+ const g=currentData?.metadata?.grandGallery;if(!g?.benchSlots)return;
+ restoreAll();
+ const hide=/^GG-(PARETE|AGGETTO|CORSO|SOFFITTO|PROFILO)/;
+ for(const group of [modelGroup,edgeGroup])for(const mesh of group.children){const id=mesh.userData.id||mesh.userData.filter?.id||'';if(hide.test(id))mesh.visible=false;}
+ controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
+ const a=g.northFloorCenterXYZ,b=g.stepFloorCenterXYZ;
+ const target=new THREE.Vector3(...fromTermodelPoint(a.map((v,i)=>(v+b[i])/2)));
+ controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-3,48,31)));camera.near=.005;camera.updateProjectionMatrix();controls.update();
+};
 document.getElementById('summit').onclick=()=>{
  const g=currentData?.metadata?.grandGallery;if(!g)return;
  const [x,y,z]=g.landingUpperCenterXYZ;
