@@ -27,4 +27,4 @@ Il 25 settembre 2025, oltre un anno dopo il nostro webinar, è stata pubblicata 
 
 È qui che entra in gioco, nella nostra ipotesi, una nuova interpretazione della struttura nota come Camera della Regina. Proprio la particolare conformazione di questo ambiente ci induce a preferire l’ipotesi dei cassoni riempibili d’acqua a quella dei contrappesi costituiti da blocchi di pietra.
 
-Noi, infatti, attribuiamo alla Camera della Regina una funzione peculiare: rendere possibile il recupero del contrappeso dopo la fase di discesa. Considerando le dimensioni della camera e il sistema di trazione che proponiamo, questa operazione sarebbe praticabile con un cassone svuotato, mentre sarebbe assai più difficile, se non impraticabile, con un contrappeso litico di massa equivalente.
+Attribuiamo infatti alla Camera della Regina una funzione ben precisa: il recupero del contrappeso dopo la sua discesa. Considerando le dimensioni della camera e il sistema di trazione che proponiamo, questa operazione sarebbe praticabile con un cassone svuotato, mentre sarebbe assai più difficile, se non impraticabile, con un contrappeso litico di massa equivalente.
