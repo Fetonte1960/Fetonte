@@ -67,3 +67,7 @@ Pulsante «Travaso e recupero»: panoramica, cassone pieno in discesa con frecci
 Pulsante «Incavo Regina»: panoramica, un unico zoom ravvicinato sulla Camera della Regina, con incavo a gradoni, albero di avvolgimento, leve, operatori e fermo inserito ben visibili; ritorno alla panoramica. Nessun filtro sul contesto. Introduzione e descrizione dell'incavo già approvate. La duplice funzione dell'incavo è registrata nel copione.
 
 **Approvazione di Diego:** mantenere l'unica vista sulla camera anche durante l'illustrazione della sequenza operativa; non aggiungere altre viste.
+
+## Trasmissione della forza (testo approvato, viste in collaudo)
+
+Pulsante «Trasmissione forza»: panoramica, vista laterale della continuità del percorso della fune dal cassone fino alla sommità; dettaglio della carrucola superiore e della sua inversione; zoom sulla slitta e sul monolite con il ritorno della fune; ritorno alla panoramica. Nessun filtro sul contesto. È uno schema cinematico illustrativo del collegamento, non una verifica del rapporto di rinvio o della capacità di sollevamento.
