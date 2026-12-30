@@ -1083,17 +1083,18 @@
       },
       "lock": {
         "id": "MECC-QR-BLOCCO",
-        "angleFromVerticalDeg": 3.8123403689649003,
+        "angleFromVerticalDeg": 9.75046154844288,
         "sectionM": 0.13,
         "shaftInsertionM": 0.25000000000000006,
-        "radialLengthM": 2.6554599272236805,
+        "radialLengthM": 1.632333141936193,
         "positionY": 1.595,
-        "note": "Fermo allungato fino al restringimento superiore della nicchia come richiesto, contrasto sul lato sud. Quattro operatori mettono in tiro, si rimuove il fermo scarico, nuova corsa, reinserimento e riposizionamento leve. La possibilità di estrarlo lateralmente o disimpegnarlo senza urtare il soffitto e la verifica strutturale restano da definire.",
+        "note": "Fermo contrastato sul lato sud al penultimo restringimento; ultimo corso interamente libero e quasi 28 cm ulteriori sotto di esso, rispetto ai 25 cm di inserimento nell'albero. Scaricare la trazione e disimpegnare il contatto laterale prima dell'estrazione; cinematica esecutiva e resistenze da verificare.",
         "topXYZ": [
-          41.31072,
+          41.44147,
           1.595,
-          3.7807600000000003
-        ]
+          2.73626
+        ],
+        "extractionHeadroomM": 0.2789900000000003
       }
     }
   },
@@ -96243,50 +96244,50 @@
       "numero": 0,
       "id": "MECC-QR-BLOCCO",
       "tipo": "Ipotesi",
-      "descrizione": "Fermo amovibile lungo fino alla sommità della nicchia, quasi verticale, in contrasto al restringimento superiore sul lato sud.",
+      "descrizione": "Fermo amovibile lungo fino al penultimo restringimento, lascia l'ultimo tratto libero per estrazione.",
       "filterMetadata": false,
       "color": "#be5940",
       "opacity": 1,
       "vertices": [
         [
-          41.06931,
+          41.10096,
           1.53,
-          1.1355
+          1.13851
         ],
         [
-          41.19902,
+          41.22908,
           1.53,
-          1.12685
+          1.1165
         ],
         [
-          41.06931,
+          41.10096,
           1.66,
-          1.1355
+          1.13851
         ],
         [
-          41.19902,
+          41.22908,
           1.66,
-          1.12685
+          1.1165
         ],
         [
-          41.24586,
+          41.37741,
           1.53,
-          3.78508
+          2.74727
         ],
         [
-          41.37558,
+          41.50553,
           1.53,
-          3.77644
+          2.72525
         ],
         [
-          41.24586,
+          41.37741,
           1.66,
-          3.78508
+          2.74727
         ],
         [
-          41.37558,
+          41.50553,
           1.66,
-          3.77644
+          2.72525
         ]
       ],
       "indices": [
