@@ -166,7 +166,7 @@ function renderModelData(data){
   const box=new THREE.Box3().setFromObject(modelGroup),size=new THREE.Vector3();
   box.getSize(size);
   const fmt=n=>n.toFixed(2).replace('.',',');
-  status.textContent=data.metadata?.lengthReferenceM ? 'Cunicolo ascendente · L '+fmt(data.metadata.lengthReferenceM)+' m · sezione '+fmt(data.metadata.widthM)+' × '+fmt(data.metadata.heightNormalM)+' m · posa provvisoria' : 'JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
+  status.textContent=data.metadata?.queenPassage ? 'Ascendente '+fmt(data.metadata.lengthReferenceM)+' m · corridoio Regina '+fmt(data.metadata.queenPassage.lengthFromGalleryNorthM)+' m · pendenza −0,285% · gradino −0,50 m' : data.metadata?.lengthReferenceM ? 'Cunicolo ascendente · L '+fmt(data.metadata.lengthReferenceM)+' m · sezione '+fmt(data.metadata.widthM)+' × '+fmt(data.metadata.heightNormalM)+' m · posa provvisoria' : 'JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
   status.dataset.ready='true';
   document.body.dataset.viewerReady='true';
 }
