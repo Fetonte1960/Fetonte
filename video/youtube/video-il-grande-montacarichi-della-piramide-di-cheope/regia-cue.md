@@ -52,4 +52,4 @@ Su richiesta di Diego, la scena del cassone pieno mostra una freccia azzurra par
 
 ## Camera della Regina e recupero del contrappeso (testo approvato, viste in collaudo)
 
-Pulsante «Recupero · Regina»: panoramica di riferimento; zoom sulla Camera della Regina senza nascondere il contesto; zoom sul cassone vuoto con la stessa freccia dorata di risalita del capitolo precedente; ritorno alla panoramica. I dettagli dell'argano sono da approfondire nel capitolo seguente.
+Pulsante «Camera Regina»: panoramica di riferimento; zoom sulla Camera della Regina senza nascondere il contesto; zoom sul cassone vuoto con la stessa freccia dorata di risalita del capitolo precedente; ritorno alla panoramica. I dettagli dell'argano sono da approfondire nel capitolo seguente.
