@@ -41,3 +41,7 @@ Pulsante «Scheuring»: panoramica di riferimento; vista laterale dell'allineame
 Fonti: [webinar di Diego Quattrone su TV City](https://www.youtube.com/watch?v=p7NP7fWesuw), data 13 maggio 2024 verificata nei dettagli del video YouTube; Simon Andreas Scheuring, [Construction of the Great Pyramid with pulley-like systems using counter-weights on sliding-ramps](https://doi.org/10.1038/s40494-025-02018-w), *npj Heritage Science* 13, 473, pubblicato 25 settembre 2025. L'autore legge Grande Galleria e ascendente come pista continua di contrappesi; la convergenza riguarda la funzione dell'ascendente, non un'identità dei sistemi o una derivazione tra autori.
 
 **Collaudo approvato da Diego:** entrambe le inquadrature Scheuring e ritorno alla panoramica; conservare la sequenza.
+
+## Cassone ad acqua — differenza rispetto a Scheuring (testo approvato, viste in collaudo)
+
+Pulsante «Cassone ad acqua»: panoramica; dettaglio del cassone pieno (acqua azzurra); stessa inquadratura con il solo volume dell'acqua nascosto, per evidenziare lo svuotamento prima del recupero; ritorno alla panoramica, acqua nuovamente visibile. Non vengono immesse dimensioni o ipotizzate traiettorie nuove. È un confronto visivo fra due stati, non una simulazione idraulica o energetica dell'intero ciclo.

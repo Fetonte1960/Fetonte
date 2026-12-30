@@ -269,6 +269,9 @@ const cues=[
  {name:'Scheuring – Allineamento Grande Galleria e ascendente',onlyPrefix:'AS-',includePrefixes:['GG-'],direction:[.04,.10,1],keepContext:true,face:true},
  {name:'Scheuring – Cunicolo ascendente e contrappeso',onlyPrefix:'AS-',includePrefixes:['MECC-AS-CASSONE-'],direction:[-.32,.38,1],keepContext:true,face:true},
  {name:'Ritorno alla panoramica dopo Scheuring',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
+ {name:'Cassone ad acqua – Pieno',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true},
+ {name:'Cassone ad acqua – Vuoto per recupero',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true,hideIds:['MECC-AS-CASSONE-ACQUA']},
+ {name:'Ritorno alla panoramica dopo il cassone',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
@@ -359,6 +362,7 @@ function applyCue(index){
   camera.up.set(0,1,0);camera.position.set(...cue.pose.position);controls.target.set(...cue.pose.target);
   camera.near=.01;camera.updateProjectionMatrix();controls.update();
  }
+ if(cue.hideIds)for(const group of [modelGroup,edgeGroup])for(const mesh of group.children){const id=mesh.userData.id||mesh.userData.filter?.id||'';if(cue.hideIds.includes(id))mesh.visible=false;}
  if(cue.hideGround&&floor)floor.visible=false;
  if(was3D)startCueTransition(fromPosition,fromTarget,cue.duration||1500);
  // Nessun testo sovrapposto nella registrazione.
