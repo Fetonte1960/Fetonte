@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 492,
+  "primitiveCount": 505,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -905,6 +905,32 @@
         "note": "Altezze intermedie nominali distribuite su sei corsi; da quotare sulla tavola. Ricostruzione della nicchia originaria senza cunicolo posteriore dei violatori."
       },
       "note": "Inviluppo interno e nicchia nominale; pavimento irregolare sostituito da piano equivalente. Pozzi e condotti minori non ancora compresi."
+    },
+    "northFaceCorridor": {
+      "source": "ScanPyramids Nature Communications 2023 doi 10.1038/s41467-023-36351-0 e Elkarmoty et al. 2023 NDT",
+      "lengthM": 9.06,
+      "widthM": 2.1,
+      "ridgeHeightM": 2.3,
+      "eaveHeightM": 1.65,
+      "relativeGroundLevelM": 20,
+      "chevronOffsetM": 0.84,
+      "northFloorCenterXYZ": [
+        -51.165213727851246,
+        0.79,
+        -2.09
+      ],
+      "southFloorCenterXYZ": [
+        -42.10521372785124,
+        0.79,
+        -2.09
+      ],
+      "portalCenterXYZ": [
+        -52.00521372785125,
+        0.79,
+        -2.09
+      ],
+      "placement": "Posizionamento nominale: base nord da Petrie, faccia originale a 51,85°, chevron arretrato indicativamente 7 m (Scheuring 2025); allineamento trasversale col discendente/ascendente. Riferimento da perfezionare col rilievo comune.",
+      "note": "Profilo a falde, colmo 2,30 m da NDT, quota e larghezza arrotondate; altezza d'imposta 1,65 m da affinare. Il portale aperto è una rappresentazione ipotetica distinta in ocra: le pietre oggi chiudono l'accesso, non è un varco aperto osservato. Rimossi dalla rappresentazione soltanto i detriti superficiali. Il fondo meridionale è lasciato chiuso, come rilevato; nessun raccordo ipotetico alla Grande Galleria aggiunto."
     }
   },
   "primitives": [
@@ -21955,6 +21981,860 @@
           39.75809,
           -0.255,
           20.15335
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "ScanPyramids, Nature Communications 14:1144 (2023), doi 10.1038/s41467-023-36351-0; Elkarmoty et al. NDT 2023 doi paper S0963869523000245",
+      "parte": "Pavimento del nuovo cunicolo, sgombro",
+      "numero": 0,
+      "id": "NFC-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento del nuovo cunicolo, sgombro",
+      "filterMetadata": false,
+      "color": "#a4b9d1",
+      "opacity": 1,
+      "vertices": [
+        [
+          -51.16521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -42.10521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -42.10521,
+          1.84,
+          -2.09
+        ],
+        [
+          -51.16521,
+          1.84,
+          -2.09
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "ScanPyramids, Nature Communications 14:1144 (2023), doi 10.1038/s41467-023-36351-0; Elkarmoty et al. NDT 2023 doi paper S0963869523000245",
+      "parte": "Parete ovest NFC",
+      "numero": 0,
+      "id": "NFC-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest NFC",
+      "filterMetadata": false,
+      "color": "#a7bed5",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          -51.16521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -42.10521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -42.10521,
+          -0.26,
+          -0.44
+        ],
+        [
+          -51.16521,
+          -0.26,
+          -0.44
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "ScanPyramids, Nature Communications 14:1144 (2023), doi 10.1038/s41467-023-36351-0; Elkarmoty et al. NDT 2023 doi paper S0963869523000245",
+      "parte": "Parete est NFC",
+      "numero": 0,
+      "id": "NFC-EST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est NFC",
+      "filterMetadata": false,
+      "color": "#a7bed5",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          -51.16521,
+          1.84,
+          -2.09
+        ],
+        [
+          -42.10521,
+          1.84,
+          -2.09
+        ],
+        [
+          -42.10521,
+          1.84,
+          -0.44
+        ],
+        [
+          -51.16521,
+          1.84,
+          -0.44
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "ScanPyramids, Nature Communications 14:1144 (2023), doi 10.1038/s41467-023-36351-0; Elkarmoty et al. NDT 2023 doi paper S0963869523000245",
+      "parte": "Tetto a chevron ovest",
+      "numero": 0,
+      "id": "NFC-TETTO-O",
+      "tipo": "Rilievo",
+      "descrizione": "Tetto a chevron ovest",
+      "filterMetadata": false,
+      "color": "#c0d0e3",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          -51.16521,
+          -0.26,
+          -0.44
+        ],
+        [
+          -42.10521,
+          -0.26,
+          -0.44
+        ],
+        [
+          -42.10521,
+          0.79,
+          0.21
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.21
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "ScanPyramids, Nature Communications 14:1144 (2023), doi 10.1038/s41467-023-36351-0; Elkarmoty et al. NDT 2023 doi paper S0963869523000245",
+      "parte": "Tetto a chevron est",
+      "numero": 0,
+      "id": "NFC-TETTO-E",
+      "tipo": "Rilievo",
+      "descrizione": "Tetto a chevron est",
+      "filterMetadata": false,
+      "color": "#c0d0e3",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          -51.16521,
+          1.84,
+          -0.44
+        ],
+        [
+          -42.10521,
+          1.84,
+          -0.44
+        ],
+        [
+          -42.10521,
+          0.79,
+          0.21
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.21
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "ScanPyramids, Nature Communications 14:1144 (2023), doi 10.1038/s41467-023-36351-0; Elkarmoty et al. NDT 2023 doi paper S0963869523000245",
+      "parte": "Fondo sud chiuso",
+      "numero": 0,
+      "id": "NFC-FONDO",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo sud chiuso",
+      "filterMetadata": false,
+      "color": "#8da5ba",
+      "opacity": 0.78,
+      "vertices": [
+        [
+          -42.10521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -42.10521,
+          1.84,
+          -2.09
+        ],
+        [
+          -42.10521,
+          1.84,
+          -0.44
+        ],
+        [
+          -42.10521,
+          0.79,
+          0.21
+        ],
+        [
+          -42.10521,
+          -0.26,
+          -0.44
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3,
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ricostruzione ipotetica del portale a partire dai chevron osservati, da affinare sui rilievi",
+      "parte": "Stipite occidentale ricostruito",
+      "numero": 0,
+      "id": "NFC-PORTALE-STIP-O",
+      "tipo": "Ipotesi",
+      "descrizione": "Stipite occidentale ricostruito",
+      "filterMetadata": false,
+      "color": "#d6b788",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -52.00521,
+          -0.86,
+          -2.09
+        ],
+        [
+          -52.00521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -52.00521,
+          -0.26,
+          -0.44
+        ],
+        [
+          -52.00521,
+          -0.86,
+          -0.44
+        ],
+        [
+          -51.16521,
+          -0.86,
+          -2.09
+        ],
+        [
+          -51.16521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -51.16521,
+          -0.26,
+          -0.44
+        ],
+        [
+          -51.16521,
+          -0.86,
+          -0.44
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        5,
+        0,
+        2,
+        3,
+        4,
+        7,
+        6,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        3,
+        0,
+        4,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ricostruzione ipotetica del portale a partire dai chevron osservati, da affinare sui rilievi",
+      "parte": "Stipite orientale ricostruito",
+      "numero": 0,
+      "id": "NFC-PORTALE-STIP-E",
+      "tipo": "Ipotesi",
+      "descrizione": "Stipite orientale ricostruito",
+      "filterMetadata": false,
+      "color": "#d6b788",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -52.00521,
+          1.84,
+          -2.09
+        ],
+        [
+          -52.00521,
+          2.44,
+          -2.09
+        ],
+        [
+          -52.00521,
+          2.44,
+          -0.44
+        ],
+        [
+          -52.00521,
+          1.84,
+          -0.44
+        ],
+        [
+          -51.16521,
+          1.84,
+          -2.09
+        ],
+        [
+          -51.16521,
+          2.44,
+          -2.09
+        ],
+        [
+          -51.16521,
+          2.44,
+          -0.44
+        ],
+        [
+          -51.16521,
+          1.84,
+          -0.44
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        5,
+        0,
+        2,
+        3,
+        4,
+        7,
+        6,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        3,
+        0,
+        4,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ricostruzione ipotetica del portale a partire dai chevron osservati, da affinare sui rilievi",
+      "parte": "Chevron ovest ricostruito 1",
+      "numero": 0,
+      "id": "NFC-PORTALE-CHEVRON-O-0",
+      "tipo": "Ipotesi",
+      "descrizione": "Chevron ovest ricostruito 1",
+      "filterMetadata": false,
+      "color": "#d6b788",
+      "opacity": 0.87,
+      "vertices": [
+        [
+          -52.00521,
+          -0.86,
+          -0.44
+        ],
+        [
+          -52.00521,
+          0.79,
+          0.21
+        ],
+        [
+          -52.00521,
+          0.79,
+          0.87
+        ],
+        [
+          -52.00521,
+          -0.86,
+          0.22
+        ],
+        [
+          -51.16521,
+          -0.86,
+          -0.44
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.21
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.87
+        ],
+        [
+          -51.16521,
+          -0.86,
+          0.22
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        5,
+        0,
+        2,
+        3,
+        4,
+        7,
+        6,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        3,
+        0,
+        4,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ricostruzione ipotetica del portale a partire dai chevron osservati, da affinare sui rilievi",
+      "parte": "Chevron est ricostruito 1",
+      "numero": 0,
+      "id": "NFC-PORTALE-CHEVRON-E-0",
+      "tipo": "Ipotesi",
+      "descrizione": "Chevron est ricostruito 1",
+      "filterMetadata": false,
+      "color": "#d6b788",
+      "opacity": 0.87,
+      "vertices": [
+        [
+          -52.00521,
+          0.79,
+          0.21
+        ],
+        [
+          -52.00521,
+          2.44,
+          -0.44
+        ],
+        [
+          -52.00521,
+          2.44,
+          0.22
+        ],
+        [
+          -52.00521,
+          0.79,
+          0.87
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.21
+        ],
+        [
+          -51.16521,
+          2.44,
+          -0.44
+        ],
+        [
+          -51.16521,
+          2.44,
+          0.22
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.87
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        5,
+        0,
+        2,
+        3,
+        4,
+        7,
+        6,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        3,
+        0,
+        4,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ricostruzione ipotetica del portale a partire dai chevron osservati, da affinare sui rilievi",
+      "parte": "Chevron ovest ricostruito 2",
+      "numero": 0,
+      "id": "NFC-PORTALE-CHEVRON-O-1",
+      "tipo": "Ipotesi",
+      "descrizione": "Chevron ovest ricostruito 2",
+      "filterMetadata": false,
+      "color": "#bea273",
+      "opacity": 0.87,
+      "vertices": [
+        [
+          -52.00521,
+          -0.86,
+          0.22
+        ],
+        [
+          -52.00521,
+          0.79,
+          0.87
+        ],
+        [
+          -52.00521,
+          0.79,
+          1.53
+        ],
+        [
+          -52.00521,
+          -0.86,
+          0.88
+        ],
+        [
+          -51.16521,
+          -0.86,
+          0.22
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.87
+        ],
+        [
+          -51.16521,
+          0.79,
+          1.53
+        ],
+        [
+          -51.16521,
+          -0.86,
+          0.88
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        5,
+        0,
+        2,
+        3,
+        4,
+        7,
+        6,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        3,
+        0,
+        4,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ricostruzione ipotetica del portale a partire dai chevron osservati, da affinare sui rilievi",
+      "parte": "Chevron est ricostruito 2",
+      "numero": 0,
+      "id": "NFC-PORTALE-CHEVRON-E-1",
+      "tipo": "Ipotesi",
+      "descrizione": "Chevron est ricostruito 2",
+      "filterMetadata": false,
+      "color": "#bea273",
+      "opacity": 0.87,
+      "vertices": [
+        [
+          -52.00521,
+          0.79,
+          0.87
+        ],
+        [
+          -52.00521,
+          2.44,
+          0.22
+        ],
+        [
+          -52.00521,
+          2.44,
+          0.88
+        ],
+        [
+          -52.00521,
+          0.79,
+          1.53
+        ],
+        [
+          -51.16521,
+          0.79,
+          0.87
+        ],
+        [
+          -51.16521,
+          2.44,
+          0.22
+        ],
+        [
+          -51.16521,
+          2.44,
+          0.88
+        ],
+        [
+          -51.16521,
+          0.79,
+          1.53
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        5,
+        0,
+        2,
+        3,
+        4,
+        7,
+        6,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        3,
+        0,
+        4,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Ricostruzione ipotetica del portale a partire dai chevron osservati, da affinare sui rilievi",
+      "parte": "Soglia di raccordo ipotetico",
+      "numero": 0,
+      "id": "NFC-PORTALE-SOGLIA",
+      "tipo": "Ipotesi",
+      "descrizione": "Soglia di raccordo ipotetico",
+      "filterMetadata": false,
+      "color": "#d6b788",
+      "opacity": 1,
+      "vertices": [
+        [
+          -52.00521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -51.16521,
+          -0.26,
+          -2.09
+        ],
+        [
+          -51.16521,
+          1.84,
+          -2.09
+        ],
+        [
+          -52.00521,
+          1.84,
+          -2.09
         ]
       ],
       "indices": [
