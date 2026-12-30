@@ -8,7 +8,7 @@
     "units": "m",
     "axis": "X sud, Y est, Z alto",
     "origin": "Centro dello sbocco superiore del pozzo di servizio",
-    "groundZ": -50,
+    "groundZ": -22.09,
     "source": "Maragioglio e Rinaldi IV tav.5; Petrie §38",
     "lengthReferenceM": 39.28,
     "widthM": 1.05,
@@ -25,7 +25,8 @@
       -17.68002
     ],
     "placement": "Prima registrazione relativa schematica, da affinare sul rilievo quotato; estremità inferiore teorica, tappo e restringimenti non rappresentati",
-    "phase": "Cunicolo vuoto prima dei tappi, involucro nominale, non rilievo esecutivo"
+    "phase": "Cunicolo vuoto prima dei tappi, involucro nominale, non rilievo esecutivo",
+    "groundReference": "Petrie §38: pavimento al termine superiore ascendente +852.6 in = 21.65604 m sopra il pavimento di base; aggiunta provvisoria di 0.43 m per origine locale. Piano base di rilievo, non misura della pavimentazione esterna moderna variabile."
   },
   "primitives": [
     {
