@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 505,
+  "primitiveCount": 506,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -930,7 +930,13 @@
         -2.09
       ],
       "placement": "Posizionamento nominale: base nord da Petrie, faccia originale a 51,85°, chevron arretrato indicativamente 7 m (Scheuring 2025); allineamento trasversale col discendente/ascendente. Riferimento da perfezionare col rilievo comune.",
-      "note": "Profilo a falde, colmo 2,30 m da NDT, quota e larghezza arrotondate; altezza d'imposta 1,65 m da affinare. Il portale aperto è una rappresentazione ipotetica distinta in ocra: le pietre oggi chiudono l'accesso, non è un varco aperto osservato. Rimossi dalla rappresentazione soltanto i detriti superficiali. Il fondo meridionale è lasciato chiuso, come rilevato; nessun raccordo ipotetico alla Grande Galleria aggiunto."
+      "note": "Profilo a falde, colmo 2,30 m da NDT, quota e larghezza arrotondate; altezza d'imposta 1,65 m da affinare. Il portale aperto è una rappresentazione ipotetica distinta in ocra: le pietre oggi chiudono l'accesso, non è un varco aperto osservato. Rimossi dalla rappresentazione soltanto i detriti superficiali. Il fondo meridionale è lasciato chiuso, come rilevato; nessun raccordo ipotetico alla Grande Galleria aggiunto.",
+      "hypotheticalEnvelope": {
+        "widthM": 3.3,
+        "ridgeHeightM": 2.96,
+        "eaveHeightM": 1.65,
+        "role": "Sagoma di confronto a grandezza del portale nominale modellato, da verificare sui rilievi e fotografie; non misura ScanPyramids."
+      }
     }
   },
   "primitives": [
@@ -22844,6 +22850,102 @@
         0,
         2,
         3
+      ]
+    },
+    {
+      "kind": "lineSegments",
+      "source": "Ipotesi di Diego: inviluppo più ampio da confrontare con il volume libero rilevato",
+      "parte": "Inviluppo ipotetico allargato",
+      "numero": 0,
+      "id": "NFC-INVOLUCRO-IPOTESI",
+      "tipo": "Ipotesi",
+      "descrizione": "Solo sagoma di lavoro: larghezza 3,30 m e colmo 2,96 m, valori non misurati",
+      "filterMetadata": false,
+      "color": "#f5ae42",
+      "opacity": 1,
+      "vertices": [
+        [
+          -52.00521,
+          -0.86,
+          -2.09
+        ],
+        [
+          -52.00521,
+          2.44,
+          -2.09
+        ],
+        [
+          -52.00521,
+          2.44,
+          -0.44
+        ],
+        [
+          -52.00521,
+          0.79,
+          0.87
+        ],
+        [
+          -52.00521,
+          -0.86,
+          -0.44
+        ],
+        [
+          -42.10521,
+          -0.86,
+          -2.09
+        ],
+        [
+          -42.10521,
+          2.44,
+          -2.09
+        ],
+        [
+          -42.10521,
+          2.44,
+          -0.44
+        ],
+        [
+          -42.10521,
+          0.79,
+          0.87
+        ],
+        [
+          -42.10521,
+          -0.86,
+          -0.44
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        5,
+        6,
+        0,
+        5,
+        1,
+        2,
+        6,
+        7,
+        1,
+        6,
+        2,
+        3,
+        7,
+        8,
+        2,
+        7,
+        3,
+        4,
+        8,
+        9,
+        3,
+        8,
+        4,
+        0,
+        9,
+        5,
+        4,
+        9
       ]
     }
   ]
