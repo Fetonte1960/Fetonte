@@ -113,7 +113,7 @@ function updateFloor(box) {
   );
   floor.rotation.x = -Math.PI / 2;
   // Coordinate Termodel: Z=quota verticale; Three.js usa Y verticale.
-  floor.position.y = -50;
+  floor.position.y = -22.09; // 852.6 in sopra il pavimento di base (Petrie), più 0.43 m di raccordo al nostro zero provvisorio.
   scene.add(floor);
 }
 
