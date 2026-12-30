@@ -211,7 +211,7 @@ document.getElementById('junction').onclick=()=>{
  controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-4.5,4.2,5.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();
 };
 document.getElementById('passages').onclick=()=>{
- restoreAll();stopOrbit();setFace(false);fitCueObjects([.10,.18,1],'DC-',['AS-','GG-']);if(floor)floor.visible=false;
+ restoreAll();stopOrbit();fitCueObjects([.10,.18,1],'DC-',['AS-','GG-'],[],true);if(floor)floor.visible=false;
 };
 document.getElementById('queen').onclick=()=>{
  const q=currentData?.metadata?.queenChamber;if(!q)return;
@@ -259,8 +259,8 @@ const cues=[
  {name:'Arrivo all’ingresso della Grande Galleria',onlyPrefix:'NFC-',includePrefixes:['MECC-NFC-GG-PIANO','MECC-NFC-GG-MONOLITO-62T','GG-','MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],excludeIds:['NFC-FONDO'],direction:[-1,.2,.5],face:false,envelope:false,pose:{position:[-5,1.15,-.79],target:[15,8.7,-.79]},duration:2800},
  {name:'Arrivo in cima alla Grande Galleria',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-1,.2,.5],face:false,pose:{position:[38.6,21.22,-.79],target:[42.05,22.1,-.79]},duration:3500},
  {name:'Ritorno alla panoramica dopo il percorso del monolite',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
- {name:'Cunicoli discendente e ascendente',onlyPrefix:'DC-',includePrefixes:['AS-','GG-'],direction:[.10,.18,1],face:false,hideGround:true},
- {name:'Cunicolo ascendente',onlyPrefix:'AS-',direction:[.15,.20,1],face:false,hideGround:true},
+ {name:'Cunicoli discendente e ascendente',onlyPrefix:'DC-',includePrefixes:['AS-','GG-'],direction:[.10,.18,1],keepContext:true,face:true,hideGround:true},
+ {name:'Cunicolo ascendente',onlyPrefix:'AS-',direction:[.15,.20,1],keepContext:true,face:true,hideGround:true},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
@@ -284,12 +284,13 @@ function setMedia(cue){
   const video=document.createElement('video');video.src=cue.src;video.playsInline=true;video.muted=cue.muted!==false;video.loop=!!cue.loop;video.autoplay=true;video.controls=false;mediaStage.append(video);video.play().catch(()=>{});
  }
 }
-function fitCueObjects(direction,prefix,includePrefixes=[],excludeIds=[]){
+function fitCueObjects(direction,prefix,includePrefixes=[],excludeIds=[],keepContext=false){
  const box=new THREE.Box3();
  for(const group of [modelGroup,edgeGroup])for(const obj of group.children){
   const id=obj.userData.id||obj.userData.filter?.id||'';
-  obj.visible=(id.startsWith(prefix)||includePrefixes.some(p=>id.startsWith(p)))&&!excludeIds.includes(id);
-  if(group===modelGroup&&obj.visible)box.union(new THREE.Box3().setFromObject(obj));
+  const selected=(id.startsWith(prefix)||includePrefixes.some(p=>id.startsWith(p)))&&!excludeIds.includes(id);
+  if(!keepContext)obj.visible=selected;
+  if(group===modelGroup&&selected)box.union(new THREE.Box3().setFromObject(obj));
  }
  if(box.isEmpty())return;
  const target=box.getCenter(new THREE.Vector3()),D=new THREE.Vector3(...direction).normalize(),right=new THREE.Vector3(0,1,0).cross(D).normalize(),up=D.clone().cross(right).normalize();
@@ -341,7 +342,7 @@ function applyCue(index){
  setMedia(null);restoreAll();
  if(typeof cue.face==='boolean')setFace(cue.face);
  if(typeof cue.lock==='boolean')setLock(cue.lock);
- if(cue.onlyPrefix)fitCueObjects(cue.direction,cue.onlyPrefix,cue.includePrefixes,cue.excludeIds);
+ if(cue.onlyPrefix)fitCueObjects(cue.direction,cue.onlyPrefix,cue.includePrefixes,cue.excludeIds,cue.keepContext);
  else if(cue.view)document.getElementById(cue.view)?.click();
  if(typeof cue.envelope==='boolean')setEnvelope(cue.envelope);
  if(typeof cue.face==='boolean')setFace(cue.face);
