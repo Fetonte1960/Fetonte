@@ -162,12 +162,13 @@ function renderModelData(data){
     if(primitive.kind==='mesh')createMeshPrimitive(primitive);
     else if(primitive.kind==='lineSegments')createLinePrimitive(primitive);
   }
+  setEnvelope(false);
   fitView();
   if(!modelGroup.children.length)throw new Error('Nessuna geometria visualizzabile');
   const box=new THREE.Box3().setFromObject(modelGroup),size=new THREE.Vector3();
   box.getSize(size);
   const fmt=n=>n.toFixed(2).replace('.',',');
-  status.textContent=data.metadata?.grandGallery?.benchSlots ? 'Grande Galleria · 27 coppie sulle banchine + 1 coppia sul pianerottolo · interasse medio 1,72 m' : data.metadata?.queenChamber ? 'Camera Regina '+fmt(data.metadata.queenChamber.eastWestM)+' × '+fmt(data.metadata.queenChamber.northSouthM)+' m · H '+fmt(data.metadata.queenChamber.ridgeHeightM)+' m · '+data.primitives.length+' primitive' : data.metadata?.grandGallery ? 'Grande Galleria '+fmt(data.metadata.grandGallery.slopingLengthToStepM)+' m · H '+fmt(data.metadata.grandGallery.meanVerticalHeightM)+' m · 7 aggetti per lato' : data.metadata?.queenPassage ? 'Ascendente '+fmt(data.metadata.lengthReferenceM)+' m · corridoio Regina '+fmt(data.metadata.queenPassage.lengthFromGalleryNorthM)+' m · pendenza −0,285% · gradino −0,50 m' : data.metadata?.lengthReferenceM ? 'Cunicolo ascendente · L '+fmt(data.metadata.lengthReferenceM)+' m · sezione '+fmt(data.metadata.widthM)+' × '+fmt(data.metadata.heightNormalM)+' m · posa provvisoria' : 'JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
+  status.textContent=data.metadata?.northFaceCorridor ? 'NFC: vano rilevato 9,06 × 2,10 m · ocra: portale ricostruito · linea ambra: sagoma ipotetica' : data.metadata?.grandGallery?.benchSlots ? 'Grande Galleria · 27 coppie sulle banchine + 1 coppia sul pianerottolo · interasse medio 1,72 m' : data.metadata?.queenChamber ? 'Camera Regina '+fmt(data.metadata.queenChamber.eastWestM)+' × '+fmt(data.metadata.queenChamber.northSouthM)+' m · H '+fmt(data.metadata.queenChamber.ridgeHeightM)+' m · '+data.primitives.length+' primitive' : data.metadata?.grandGallery ? 'Grande Galleria '+fmt(data.metadata.grandGallery.slopingLengthToStepM)+' m · H '+fmt(data.metadata.grandGallery.meanVerticalHeightM)+' m · 7 aggetti per lato' : data.metadata?.queenPassage ? 'Ascendente '+fmt(data.metadata.lengthReferenceM)+' m · corridoio Regina '+fmt(data.metadata.queenPassage.lengthFromGalleryNorthM)+' m · pendenza −0,285% · gradino −0,50 m' : data.metadata?.lengthReferenceM ? 'Cunicolo ascendente · L '+fmt(data.metadata.lengthReferenceM)+' m · sezione '+fmt(data.metadata.widthM)+' × '+fmt(data.metadata.heightNormalM)+' m · posa provvisoria' : 'JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
   status.dataset.ready='true';
   document.body.dataset.viewerReady='true';
 }
@@ -176,7 +177,11 @@ function resize(){
   camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);
 }
 new ResizeObserver(resize).observe(stage);resize();
-function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;}
+let envelopeVisible=false;
+function setEnvelope(value){envelopeVisible=value;for(const mesh of modelGroup.children){if((mesh.userData.id||mesh.userData.filter?.id)==='NFC-INVOLUCRO-IPOTESI')mesh.visible=value;}document.getElementById('envelope')?.setAttribute('aria-pressed',String(value));}
+function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setEnvelope(false);}
+document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
+document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
 document.getElementById('fit').onclick=()=>{restoreAll();fitView();};
 document.getElementById('slots').onclick=()=>{
  const g=currentData?.metadata?.grandGallery;if(!g?.benchSlots)return;
