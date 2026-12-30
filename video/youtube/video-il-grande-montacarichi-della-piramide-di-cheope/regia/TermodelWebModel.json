@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 638,
+  "primitiveCount": 644,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1333,6 +1333,34 @@
       "note": "Schema cinematico 1:1: fune dal cassone nel canale centrale, inversione 180° sopra carrucola, ritorno alla testata superiore della piattaforma. Ipotesi di telaio sulle banchine e due tiranti verso incavi sommitale reali, con pali nominali. Forze, appoggi, legature e resistenza alla trazione totale da verificare. Il contrappeso ad acqua modellato non è sufficiente al monolite da 62 t con questo rapporto; servono diverso rapporto, massa o schema di trazione, non inferire fattibilità dai soli allineamenti. Avvicinata la carrucola a 0,42 m prima del gradino, luce indicativa alla guancia di circa 4,5 cm; margine da verificare in relazione alla geometria effettiva del bordo. Telaio rialzato di 0,40 m sul lato tiranti; le funi passano geometricamente sopra lo spigolo del gradino, non contro di esso, mantenendo asse e quote di tangenza. Verificare momento ribaltante sul telaio e carico degli incastri.",
       "distanceAxisToStepAlongSlopeM": 0.42,
       "anchorFrameRaisedM": 0.4
+    },
+    "descendingPassage": {
+      "source": "Maragioglio e Rinaldi, Parte IV pp.26–29, tav.2/4; Edgar 105,34 m e pendenza 26°18′10″; Petrie 26°31′23″",
+      "lengthM": 105.34,
+      "widthM": 1.05,
+      "heightNormalM": 1.2,
+      "inclinationDeg": 26.302777777777777,
+      "junctionFromEntranceM": 28.21,
+      "entranceFloorXYZ": [
+        -61.44887,
+        0.79,
+        -5.17976
+      ],
+      "junctionFloorXYZ": [
+        -36.15959,
+        0.79,
+        -17.68002
+      ],
+      "lowerFloorXYZ": [
+        32.98475,
+        0.79,
+        -51.85745
+      ],
+      "roofOpeningNominalM": [
+        27.616850669798392,
+        29.135700975544946
+      ],
+      "note": "Inviluppo rettangolare nominale, raccordato alla intersezione teorica delle quote già usate per l'ascendente. La parte iniziale del corridoio originale è oggi mancante/danneggiata. Non rappresentati passaggio orizzontale inferiore, camera sotterranea, pozzo o dettagli murari; funzione meccanica non introdotta."
     }
   },
   "primitives": [
@@ -136476,6 +136504,258 @@
         33,
         31,
         16
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV pp.26–29 tavv.2/4, lunghezza Edgar e giunto a 28,21 m",
+      "parte": "Pavimento INIZIO-RICOSTRUITO",
+      "numero": 0,
+      "id": "DC-INIZIO-RICOSTRUITO",
+      "tipo": "Riferimento",
+      "descrizione": "Pavimento INIZIO-RICOSTRUITO",
+      "filterMetadata": false,
+      "color": "#ad9e88",
+      "opacity": 0.9,
+      "vertices": [
+        [
+          -61.44887,
+          0.265,
+          -5.17976
+        ],
+        [
+          -58.625,
+          0.265,
+          -6.57557
+        ],
+        [
+          -58.625,
+          1.315,
+          -6.57557
+        ],
+        [
+          -61.44887,
+          1.315,
+          -5.17976
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV pp.26–29 tavv.2/4, lunghezza Edgar e giunto a 28,21 m",
+      "parte": "Pavimento PAVIMENTO",
+      "numero": 0,
+      "id": "DC-PAVIMENTO",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento PAVIMENTO",
+      "filterMetadata": false,
+      "color": "#ad9e88",
+      "opacity": 0.9,
+      "vertices": [
+        [
+          -58.625,
+          0.265,
+          -6.57557
+        ],
+        [
+          32.98475,
+          0.265,
+          -51.85745
+        ],
+        [
+          32.98475,
+          1.315,
+          -51.85745
+        ],
+        [
+          -58.625,
+          1.315,
+          -6.57557
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV pp.26–29 tavv.2/4, lunghezza Edgar e giunto a 28,21 m",
+      "parte": "Parete OVEST",
+      "numero": 0,
+      "id": "DC-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete OVEST",
+      "filterMetadata": false,
+      "color": "#bdb29c",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          -61.44887,
+          0.265,
+          -5.17976
+        ],
+        [
+          32.98475,
+          0.265,
+          -51.85745
+        ],
+        [
+          33.51649,
+          0.265,
+          -50.7817
+        ],
+        [
+          -60.91713,
+          0.265,
+          -4.104
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV pp.26–29 tavv.2/4, lunghezza Edgar e giunto a 28,21 m",
+      "parte": "Parete EST",
+      "numero": 0,
+      "id": "DC-EST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete EST",
+      "filterMetadata": false,
+      "color": "#bdb29c",
+      "opacity": 0.48,
+      "vertices": [
+        [
+          -61.44887,
+          1.315,
+          -5.17976
+        ],
+        [
+          32.98475,
+          1.315,
+          -51.85745
+        ],
+        [
+          33.51649,
+          1.315,
+          -50.7817
+        ],
+        [
+          -60.91713,
+          1.315,
+          -4.104
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV pp.26–29 tavv.2/4, lunghezza Edgar e giunto a 28,21 m",
+      "parte": "Soffitto del discendente, tratto NORD",
+      "numero": 0,
+      "id": "DC-TETTO-NORD",
+      "tipo": "Rilievo",
+      "descrizione": "Soffitto del discendente, tratto NORD",
+      "filterMetadata": false,
+      "color": "#d0c3a9",
+      "opacity": 0.18,
+      "vertices": [
+        [
+          -60.91713,
+          0.265,
+          -4.104
+        ],
+        [
+          -60.91713,
+          1.315,
+          -4.104
+        ],
+        [
+          -36.15959,
+          1.315,
+          -16.34143
+        ],
+        [
+          -36.15959,
+          0.265,
+          -16.34143
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV pp.26–29 tavv.2/4, lunghezza Edgar e giunto a 28,21 m",
+      "parte": "Soffitto del discendente, tratto SUD",
+      "numero": 0,
+      "id": "DC-TETTO-SUD",
+      "tipo": "Rilievo",
+      "descrizione": "Soffitto del discendente, tratto SUD",
+      "filterMetadata": false,
+      "color": "#d0c3a9",
+      "opacity": 0.18,
+      "vertices": [
+        [
+          -34.79799,
+          0.265,
+          -17.01445
+        ],
+        [
+          -34.79799,
+          1.315,
+          -17.01445
+        ],
+        [
+          33.51649,
+          1.315,
+          -50.7817
+        ],
+        [
+          33.51649,
+          0.265,
+          -50.7817
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
       ]
     }
   ]

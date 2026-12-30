@@ -202,13 +202,16 @@ function setFace(value){
  document.getElementById('face')?.setAttribute('aria-pressed',String(value));
 }
 document.getElementById('face').onclick=()=>setFace(!faceVisible);
-function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setEnvelope(false);setLock(lockVisible);setFace(faceVisible);}
+function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setEnvelope(false);setLock(lockVisible);setFace(faceVisible);if(floor)floor.visible=true;}
 document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
 document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
 document.getElementById('junction').onclick=()=>{
  controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
  const target=new THREE.Vector3(...fromTermodelPoint([-.20,.65,.25]));
  controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-4.5,4.2,5.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();
+};
+document.getElementById('passages').onclick=()=>{
+ restoreAll();stopOrbit();setFace(false);fitCueObjects([.10,.18,1],'DC-',['AS-','GG-']);if(floor)floor.visible=false;
 };
 document.getElementById('queen').onclick=()=>{
  const q=currentData?.metadata?.queenChamber;if(!q)return;
@@ -256,6 +259,8 @@ const cues=[
  {name:'Arrivo all’ingresso della Grande Galleria',onlyPrefix:'NFC-',includePrefixes:['MECC-NFC-GG-PIANO','MECC-NFC-GG-MONOLITO-62T','GG-','MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],excludeIds:['NFC-FONDO'],direction:[-1,.2,.5],face:false,envelope:false,pose:{position:[-5,1.15,-.79],target:[15,8.7,-.79]},duration:2800},
  {name:'Arrivo in cima alla Grande Galleria',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-1,.2,.5],face:false,pose:{position:[38.6,21.22,-.79],target:[42.05,22.1,-.79]},duration:3500},
  {name:'Ritorno alla panoramica dopo il percorso del monolite',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
+ {name:'Cunicoli discendente e ascendente',onlyPrefix:'DC-',includePrefixes:['AS-','GG-'],direction:[.10,.18,1],face:false,hideGround:true},
+ {name:'Cunicolo ascendente',onlyPrefix:'AS-',direction:[.15,.20,1],face:false,hideGround:true},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
@@ -345,6 +350,7 @@ function applyCue(index){
   camera.up.set(0,1,0);camera.position.set(...cue.pose.position);controls.target.set(...cue.pose.target);
   camera.near=.01;camera.updateProjectionMatrix();controls.update();
  }
+ if(cue.hideGround&&floor)floor.visible=false;
  if(was3D)startCueTransition(fromPosition,fromTarget,cue.duration||1500);
  // Nessun testo sovrapposto nella registrazione.
  document.body.dataset.cue=String(index+1);

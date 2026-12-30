@@ -90,3 +90,6 @@ La [regia](https://fetonte.it/video/youtube/video-il-grande-montacarichi-della-p
 
 - [Copione approvato, introduzione fino a Houdin](copione.md), 30 dicembre 2026: non modificare senza accordo.
 - [Regia e cue, separati dal testo recitato](regia-cue.md). Regola editoriale: transizioni 3D fluide, controllo manuale del ritmo, immagini introduttive e poi modello navigabile nella stessa pagina. Vista generale approvata da screenshot, tre viste Houdin e ritorno al complessivo. Prossimi capitoli da scrivere insieme.
+
+
+**Aggiunta geometrica del discendente:** Maragioglio–Rinaldi IV pp.26–29, tavv.2/4: 105,34 m (Edgar), pendenza 26°18′10″, raccordo teorico con ascendente a 28,21 m dall'ingresso originario, sezione nominale 1,05×1,20 m. Il modello ora include l'inviluppo del cunicolo discendente, senza attribuzione meccanica né modellazione della camera sotterranea. Tasto «Cunicoli» e cue dedicato nascondono temporaneamente il terreno per mostrare anche la parte sotterranea. La parte di copione su ascendente/discendente è ancora da approvare.
