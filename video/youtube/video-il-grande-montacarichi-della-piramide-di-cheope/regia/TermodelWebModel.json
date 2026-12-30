@@ -1083,12 +1083,17 @@
       },
       "lock": {
         "id": "MECC-QR-BLOCCO",
-        "angleFromVerticalDeg": 30,
+        "angleFromVerticalDeg": 3.8123403689649003,
         "sectionM": 0.13,
         "shaftInsertionM": 0.25000000000000006,
-        "radialLengthM": 0.6334166975080231,
+        "radialLengthM": 2.6554599272236805,
         "positionY": 1.595,
-        "note": "Fermo amovibile, rappresentazione di principio; sotto la trazione della fune in ingresso dal nord il lato superiore tende a spostarsi verso sud, dove il fermo incontra la nicchia. Quattro operatori mettono in tiro, si rimuove il fermo scarico, nuova corsa, reinserimento del fermo e riposizionamento leve. Foro, appoggio e verifica strutturale non ancora modellati."
+        "note": "Fermo allungato fino al restringimento superiore della nicchia come richiesto, contrasto sul lato sud. Quattro operatori mettono in tiro, si rimuove il fermo scarico, nuova corsa, reinserimento e riposizionamento leve. La possibilità di estrarlo lateralmente o disimpegnarlo senza urtare il soffitto e la verifica strutturale restano da definire.",
+        "topXYZ": [
+          41.31072,
+          1.595,
+          3.7807600000000003
+        ]
       }
     }
   },
@@ -96238,50 +96243,50 @@
       "numero": 0,
       "id": "MECC-QR-BLOCCO",
       "tipo": "Ipotesi",
-      "descrizione": "Fermo radiale amovibile, inserito nell'albero e contrastato dalla parete sud della nicchia al secondo restringimento; foro e resistenze da verificare",
+      "descrizione": "Fermo amovibile lungo fino alla sommità della nicchia, quasi verticale, in contrasto al restringimento superiore sul lato sud.",
       "filterMetadata": false,
       "color": "#be5940",
       "opacity": 1,
       "vertices": [
         [
-          41.20792,
+          41.06931,
           1.53,
-          1.12415
+          1.1355
         ],
         [
-          41.32051,
+          41.19902,
           1.53,
-          1.05915
+          1.12685
         ],
         [
-          41.20792,
+          41.06931,
           1.66,
-          1.12415
+          1.1355
         ],
         [
-          41.32051,
+          41.19902,
           1.66,
-          1.05915
+          1.12685
         ],
         [
-          41.52463,
+          41.24586,
           1.53,
-          1.6727
+          3.78508
         ],
         [
-          41.63721,
+          41.37558,
           1.53,
-          1.6077
+          3.77644
         ],
         [
-          41.52463,
+          41.24586,
           1.66,
-          1.6727
+          3.78508
         ],
         [
-          41.63721,
+          41.37558,
           1.66,
-          1.6077
+          3.77644
         ]
       ],
       "indices": [
