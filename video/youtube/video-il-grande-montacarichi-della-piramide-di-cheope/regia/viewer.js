@@ -245,6 +245,8 @@ const cues=[
  {name:'Ospitata TV City',media:'image',src:'../../video-piramide-di-chefren/regia/04-ospitata-tv-city.jpg'},
  {name:'Cantiere ipotetico di Cheope con rampa e portale',media:'image',src:'../../video-piramide-di-chefren/regia/05-cheope-cantiere.png'},
  {name:'Prima vista generale approvata',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
+ {name:'Houdin – Grande Galleria, vista laterale',onlyPrefix:'GG-',direction:[.15,.20,1],face:false},
+ {name:'Houdin – Grande Galleria, prospettiva in salita',onlyPrefix:'GG-',direction:[-.85,.42,.80],face:false},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
  {name:'Flusso dei monoliti',view:'fit',face:false},
@@ -271,6 +273,22 @@ function setMedia(cue){
   const video=document.createElement('video');video.src=cue.src;video.playsInline=true;video.muted=cue.muted!==false;video.loop=!!cue.loop;video.autoplay=true;video.controls=false;mediaStage.append(video);video.play().catch(()=>{});
  }
 }
+function fitCueObjects(direction,prefix){
+ const box=new THREE.Box3();
+ for(const group of [modelGroup,edgeGroup])for(const obj of group.children){
+  const id=obj.userData.id||obj.userData.filter?.id||'';
+  obj.visible=id.startsWith(prefix);
+  if(group===modelGroup&&obj.visible)box.union(new THREE.Box3().setFromObject(obj));
+ }
+ if(box.isEmpty())return;
+ const target=box.getCenter(new THREE.Vector3()),D=new THREE.Vector3(...direction).normalize(),right=new THREE.Vector3(0,1,0).cross(D).normalize(),up=D.clone().cross(right).normalize();
+ const tanV=Math.tan(THREE.MathUtils.degToRad(camera.fov)/2),tanH=tanV*Math.max(camera.aspect,.1);let distance=0;
+ for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){
+  const v=new THREE.Vector3(x,y,z).sub(target);
+  distance=Math.max(distance,v.dot(D)+1.08*Math.max(Math.abs(v.dot(right))/tanH,Math.abs(v.dot(up))/tanV));
+ }
+ camera.up.set(0,1,0);controls.target.copy(target);camera.position.copy(target.clone().add(D.multiplyScalar(Math.max(distance,1))));camera.near=.01;camera.updateProjectionMatrix();controls.update();
+}
 function applyCue(index){
  if(index<0||index>=cues.length)return;
  cueIndex=index;
@@ -282,7 +300,8 @@ function applyCue(index){
  setMedia(null);restoreAll();
  if(typeof cue.face==='boolean')setFace(cue.face);
  if(typeof cue.lock==='boolean')setLock(cue.lock);
- document.getElementById(cue.view)?.click();
+ if(cue.onlyPrefix)fitCueObjects(cue.direction,cue.onlyPrefix);
+ else if(cue.view)document.getElementById(cue.view)?.click();
  if(typeof cue.envelope==='boolean')setEnvelope(cue.envelope);
  if(typeof cue.face==='boolean')setFace(cue.face);
  if(typeof cue.lock==='boolean')setLock(cue.lock);
