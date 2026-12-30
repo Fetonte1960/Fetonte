@@ -269,8 +269,8 @@ const cues=[
  {name:'Scheuring – Allineamento Grande Galleria e ascendente',onlyPrefix:'AS-',includePrefixes:['GG-'],direction:[.04,.10,1],keepContext:true,face:true},
  {name:'Scheuring – Cunicolo ascendente e contrappeso',onlyPrefix:'AS-',includePrefixes:['MECC-AS-CASSONE-'],direction:[-.32,.38,1],keepContext:true,face:true},
  {name:'Ritorno alla panoramica dopo Scheuring',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
- {name:'Cassone ad acqua – Pieno',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true},
- {name:'Cassone ad acqua – Vuoto per recupero',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true,hideIds:['MECC-AS-CASSONE-ACQUA']},
+ {name:'Cassone ad acqua – Pieno',cycleArrow:'down',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true},
+ {name:'Cassone ad acqua – Vuoto per recupero',cycleArrow:'up',onlyPrefix:'MECC-AS-CASSONE-',direction:[-.1,.28,1],keepContext:true,face:true,hideIds:['MECC-AS-CASSONE-ACQUA']},
  {name:'Ritorno alla panoramica dopo il cassone',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
@@ -281,6 +281,26 @@ const cues=[
  {name:'Vista generale finale',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}}
 ];
 let presentationMode=false,cueIndex=-1,chapterStartIndex=null,chapterWaiting=false;
+
+// Indicatori temporanei del senso di corsa: non fanno parte del modello archeologico.
+const cycleArrows=new THREE.Group();
+scene.add(cycleArrows);
+function makeCycleArrow(fromTermodel,toTermodel,color){
+ const from=new THREE.Vector3(...fromTermodelPoint(fromTermodel)),to=new THREE.Vector3(...fromTermodelPoint(toTermodel));
+ const delta=to.clone().sub(from),length=delta.length(),dir=delta.normalize();
+ const arrow=new THREE.Group(),headLength=.85,shaftLength=length-headLength;
+ const mat=new THREE.MeshBasicMaterial({color,depthTest:false,depthWrite:false});
+ const q=new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0,1,0),dir);
+ const shaft=new THREE.Mesh(new THREE.CylinderGeometry(.085,.085,shaftLength,12),mat);
+ shaft.position.copy(from.clone().addScaledVector(dir,shaftLength/2));shaft.quaternion.copy(q);shaft.renderOrder=200;
+ const head=new THREE.Mesh(new THREE.ConeGeometry(.32,headLength,16),mat);
+ head.position.copy(to.clone().addScaledVector(dir,-headLength/2));head.quaternion.copy(q);head.renderOrder=201;
+ arrow.add(shaft,head);arrow.visible=false;cycleArrows.add(arrow);return arrow;
+}
+const cycleTop=[-4.77,-.65,-.92],cycleBottom=[-12.86,-.65,-4.87];
+const arrowDown=makeCycleArrow(cycleTop,cycleBottom,0x39c8ff),arrowUp=makeCycleArrow(cycleBottom,cycleTop,0xffc15c);
+function setCycleArrow(value){arrowDown.visible=value==='down';arrowUp.visible=value==='up';}
+
 const main=document.querySelector('main');
 function stopOrbit(){
  controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
@@ -346,6 +366,7 @@ function applyCue(index){
  cancelCueTransition();
  cueIndex=index;
  const cue=cues[index];
+ setCycleArrow(cue.cycleArrow);
  stopOrbit();
  document.body.dataset.cue=String(index+1);
  document.body.dataset.cueName=cue.name;
@@ -372,7 +393,7 @@ function applyCue(index){
 function setPresentation(value,startIndex=0){
  chapterStartIndex=null;chapterWaiting=false;cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
- else{setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
+ else{setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }
 document.getElementById('presentation').onclick=()=>setPresentation(true);
 const referenceCueIndex=cues.findIndex(cue=>cue.name==='Presentazione del modello 3D');

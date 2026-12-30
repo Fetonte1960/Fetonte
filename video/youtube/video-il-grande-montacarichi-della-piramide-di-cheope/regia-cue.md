@@ -45,3 +45,5 @@ Fonti: [webinar di Diego Quattrone su TV City](https://www.youtube.com/watch?v=p
 ## Cassone ad acqua — differenza rispetto a Scheuring (testo approvato, viste in collaudo)
 
 Pulsante «Cassone ad acqua»: panoramica; dettaglio del cassone pieno (acqua azzurra); stessa inquadratura con il solo volume dell'acqua nascosto, per evidenziare lo svuotamento prima del recupero; ritorno alla panoramica, acqua nuovamente visibile. Non vengono immesse dimensioni o ipotizzate traiettorie nuove. È un confronto visivo fra due stati, non una simulazione idraulica o energetica dell'intero ciclo.
+
+Su richiesta di Diego, la scena del cassone pieno mostra una freccia azzurra parallela alla discesa lungo il cunicolo; la scena vuota mostra una freccia dorata in senso opposto, per il recupero. Le frecce sono temporanee, spariscono al ritorno alla panoramica o con Esc.
