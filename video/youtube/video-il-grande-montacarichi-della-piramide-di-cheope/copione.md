@@ -16,3 +16,7 @@ Secondo la nostra interpretazione, questo cunicolo avrebbe fatto parte di una vi
 Un percorso che avrebbe consentito di proseguire contemporaneamente due attività costruttive differenti: all’esterno, il completamento della piramide con blocchi di calcare di dimensioni molto più contenute; all’interno, il trasporto e la posa dei grandi elementi megalitici.
 
 Ed è qui che entriamo nel cuore della nostra ipotesi, che completa questo quadro tentando di interpretare i due cunicoli noti come cunicolo discendente e cunicolo ascendente. Sono due lunghi passaggi inclinati, con sezione rettangolare molto più contenuta di quella della Grande Galleria. L’ascendente raggiunge la base della Grande Galleria; il discendente procede dall’ingresso originario verso la camera sotterranea. Nel modello li mostriamo entrambi; per ora concentriamo l’analisi sull’ascendente, lasciando la possibile funzione del discendente a un approfondimento successivo.
+
+La nostra ipotesi si differenzia da quella di Houdin per un aspetto fondamentale. Houdin immaginava la Grande Galleria come sede di un grande contrappeso che, attraverso un sistema di funi, assisteva le squadre di operai impegnate nel sollevamento dei monoliti all’esterno.
+
+Noi ipotizziamo invece che i monoliti risalissero direttamente all’interno della Grande Galleria e che la forza di trazione fosse esercitata da un contrappeso in discesa lungo il cunicolo ascendente, attraverso un sistema di funi e carrucole.
