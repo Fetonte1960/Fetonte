@@ -1,0 +1,100 @@
+{
+  "format": "TermodelWebModel",
+  "version": 3,
+  "coordinateSystem": "Z-up",
+  "primitiveCount": 1,
+  "primitives": [
+    {
+      "kind": "mesh",
+      "source": "Prova geometrica Fetonte",
+      "parte": "Cubo di prova",
+      "numero": 1,
+      "id": "CUBO-001",
+      "tipo": "Cubo",
+      "descrizione": "Cubo di lato 1 m",
+      "filterMetadata": false,
+      "color": "#D4AA65",
+      "opacity": 1,
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "indices": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        0,
+        1,
+        5,
+        0,
+        5,
+        4,
+        1,
+        2,
+        6,
+        1,
+        6,
+        5,
+        2,
+        3,
+        7,
+        2,
+        7,
+        6,
+        3,
+        0,
+        4,
+        3,
+        4,
+        7
+      ]
+    }
+  ]
+}
