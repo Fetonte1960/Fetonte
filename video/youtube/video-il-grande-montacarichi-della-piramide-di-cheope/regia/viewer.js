@@ -242,6 +242,7 @@ document.getElementById('rotate').onclick=()=>{controls.autoRotate=!controls.aut
 // Regia manuale a cue: il conduttore controlla il tempo con la barra spaziatrice.
 // Sequenza PROVVISORIA, da sostituire quando sarà approvato il copione.
 const cues=[
+ {name:'Ospitata TV City',media:'image',src:'../../video-piramide-di-chefren/regia/04-ospitata-tv-city.jpg'},
  {name:'Contesto',view:'fit',face:true},
  {name:'Portale rilevato',view:'portal',face:true,envelope:false},
  {name:'Portale ricostruito',view:'portal',face:true,envelope:true},
@@ -259,11 +260,25 @@ const main=document.querySelector('main');
 function stopOrbit(){
  controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
 }
+const mediaStage=document.getElementById('mediaStage');
+function setMedia(cue){
+ for(const video of mediaStage.querySelectorAll('video')){video.pause();video.removeAttribute('src');video.load();}
+ mediaStage.replaceChildren();mediaStage.hidden=!cue;mediaStage.setAttribute('aria-hidden',String(!cue));
+ if(!cue)return;
+ if(cue.media==='image'){const img=document.createElement('img');img.src=cue.src;img.alt=cue.name||'';mediaStage.append(img);}
+ else if(cue.media==='video'){
+  const video=document.createElement('video');video.src=cue.src;video.playsInline=true;video.muted=cue.muted!==false;video.loop=!!cue.loop;video.autoplay=true;video.controls=false;mediaStage.append(video);video.play().catch(()=>{});
+ }
+}
 function applyCue(index){
  if(index<0||index>=cues.length)return;
  cueIndex=index;
  const cue=cues[index];
- stopOrbit();restoreAll();
+ stopOrbit();
+ document.body.dataset.cue=String(index+1);
+ document.body.dataset.cueName=cue.name;
+ if(cue.media){setMedia(cue);return;}
+ setMedia(null);restoreAll();
  if(typeof cue.face==='boolean')setFace(cue.face);
  if(typeof cue.lock==='boolean')setLock(cue.lock);
  document.getElementById(cue.view)?.click();
@@ -277,7 +292,7 @@ function applyCue(index){
 function setPresentation(value){
  presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(0);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
- else{document.getElementById('presentation')?.focus({preventScroll:true});}
+ else{setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }
 document.getElementById('presentation').onclick=()=>setPresentation(true);
 window.addEventListener('keydown',event=>{

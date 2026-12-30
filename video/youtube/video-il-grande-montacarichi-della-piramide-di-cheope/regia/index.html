@@ -10,10 +10,11 @@ h1{font-size:clamp(12px,1.3vw,16px);margin:0;font-weight:650}small,#status{color
 nav{display:flex;gap:4px;flex-wrap:wrap}button{background:#242d37;color:inherit;border:1px solid #53606d;border-radius:4px;padding:3px 7px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#4b4534;border-color:#cfaa65}button:focus-visible{outline:2px solid #d5ad68;outline-offset:2px}a{color:#e8c98d}
 @media(max-width:600px){header,footer{flex-wrap:wrap;gap:3px}button{font-size:11px;padding:3px 6px}}
 main.presentation{grid-template-rows:minmax(0,1fr)}main.presentation>header,main.presentation>footer{display:none}
+#mediaStage{position:absolute;inset:0;z-index:10;background:#111;display:grid;place-items:center;overflow:hidden}#mediaStage[hidden]{display:none!important}#mediaStage img,#mediaStage video{width:100%;height:100%;object-fit:contain;display:block}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/"}}</script>
 </head><body><main>
 <header><h1>Il grande montacarichi della piramide di Cheope</h1><small>Camera della Regina · ipotesi argano</small></header>
-<section id="viewer" aria-label="Modello tridimensionale Termodel: ruota trascinando e ingrandisci con la rotella"></section>
+<section id="viewer" aria-label="Modello tridimensionale Termodel: ruota trascinando e ingrandisci con la rotella"><div id="mediaStage" hidden aria-hidden="true"></div></section>
 <footer><span id="status" role="status">Caricamento del modello JSON…</span><nav aria-label="Controlli 3D"><button id="presentation" type="button" title="Spazio: avanzamento · Esc: strumenti">Nascondi strumenti</button><button id="fit" type="button">Inquadra</button><button id="queen" type="button">Regina</button><button id="junction" type="button">Raccordo</button><button id="lock" type="button" aria-pressed="true">Blocco</button><button id="portal" type="button">Portale</button><button id="face" type="button" aria-pressed="true">Faccia</button><button id="envelope" type="button" aria-pressed="false">Involucro</button><button id="slots" type="button">Incavi</button><button id="summit" type="button">Sommità</button><button id="edges" type="button" aria-pressed="true">Spigoli</button><button id="rotate" type="button" aria-pressed="false">Rotazione</button></nav><small>Viewer derivato da <a href="https://www.termodel.it/" target="_blank" rel="noopener">termodel.it</a></small></footer>
-</main><script type="module" src="viewer.js?v=17"></script></body></html>
+</main><script type="module" src="viewer.js?v=18"></script></body></html>
