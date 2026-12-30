@@ -22,7 +22,7 @@ light.position.set(4,7,5);
 scene.add(light);
 const modelGroup=new THREE.Group(),edgeGroup=new THREE.Group();
 scene.add(modelGroup,edgeGroup);
-let floor=null,homeView=null;
+let floor=null,homeView=null,currentData=null;
 function primitiveFilterData(primitive){return {id:primitive.id||'',tipo:primitive.tipo||''};}
 function fromTermodelPoint(vertex) {
   // Termodel/Helix usa Z-up. Three.js usa Y-up.
@@ -141,7 +141,7 @@ function fitView() {
   camera.updateProjectionMatrix();
 
   controls.target.copy(center);
-  controls.minDistance = Math.max(maxSize * 0.04, 0.3);
+  controls.minDistance = 0.12;
   controls.maxDistance = Math.max(maxSize * 12, 30);
   controls.update();
 
@@ -156,6 +156,7 @@ function disposeObject(group) {
 }
 function renderModelData(data){
   if(data.format!=='TermodelWebModel'||data.version!==3||!Array.isArray(data.primitives)) throw new Error('Formato TermodelWebModel v3 non valido');
+  currentData=data;
   disposeObject(modelGroup);disposeObject(edgeGroup);
   for(const primitive of data.primitives){
     if(primitive.kind==='mesh')createMeshPrimitive(primitive);
@@ -176,6 +177,13 @@ function resize(){
 }
 new ResizeObserver(resize).observe(stage);resize();
 document.getElementById('fit').onclick=fitView;
+document.getElementById('summit').onclick=()=>{
+ const g=currentData?.metadata?.grandGallery;if(!g)return;
+ const [x,y,z]=g.landingUpperCenterXYZ;
+ controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
+ const target=new THREE.Vector3(...fromTermodelPoint([x+g.landingHorizontalLengthM*0.55,y,z]));
+ controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-3.2,3.8,2.4)));camera.near=.005;camera.updateProjectionMatrix();controls.update();
+};
 document.getElementById('edges').onclick=()=>{edgeGroup.visible=!edgeGroup.visible;document.getElementById('edges').setAttribute('aria-pressed',String(edgeGroup.visible));};
 document.getElementById('rotate').onclick=()=>{controls.autoRotate=!controls.autoRotate;document.getElementById('rotate').setAttribute('aria-pressed',String(controls.autoRotate));};
 controls.autoRotateSpeed=1.6;
