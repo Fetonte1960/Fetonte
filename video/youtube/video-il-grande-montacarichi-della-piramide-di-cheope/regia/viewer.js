@@ -290,8 +290,38 @@ function fitCueObjects(direction,prefix){
  }
  camera.up.set(0,1,0);controls.target.copy(target);camera.position.copy(target.clone().add(D.multiplyScalar(Math.max(distance,1))));camera.near=.01;camera.updateProjectionMatrix();controls.update();
 }
+// Regola editoriale: i cambi di inquadratura 3D sono fluidi, non scatti.
+let cueTransition=null;
+function cancelCueTransition(){
+ if(!cueTransition)return;
+ controls.enabled=true;controls.enableDamping=true;cueTransition=null;
+}
+function startCueTransition(fromPosition,fromTarget){
+ const toPosition=camera.position.clone(),toTarget=controls.target.clone();
+ const a=fromPosition.clone().sub(fromTarget),b=toPosition.clone().sub(toTarget);
+ const aLength=a.length(),bLength=b.length();
+ if(aLength<.01||bLength<.01)return;
+ if(fromPosition.distanceTo(toPosition)<.001&&fromTarget.distanceTo(toTarget)<.001)return;
+ const direction=a.normalize(),rotation=new THREE.Quaternion().setFromUnitVectors(direction,b.normalize());
+ cueTransition={start:performance.now(),duration:1500,fromTarget,toTarget,direction,rotation,aLength,bLength,toPosition};
+ controls.enableDamping=false;controls.enabled=false;
+ controls.target.copy(fromTarget);camera.position.copy(fromPosition);controls.update();
+}
+function updateCueTransition(){
+ if(!cueTransition)return;
+ const tr=cueTransition,u=Math.min(1,(performance.now()-tr.start)/tr.duration),s=u*u*(3-2*u);
+ controls.target.lerpVectors(tr.fromTarget,tr.toTarget,s);
+ const rot=new THREE.Quaternion().slerp(tr.rotation,s);
+ const direction=tr.direction.clone().applyQuaternion(rot);
+ const length=Math.exp(THREE.MathUtils.lerp(Math.log(tr.aLength),Math.log(tr.bLength),s));
+ camera.position.copy(controls.target).addScaledVector(direction,length);
+ if(u>=1){controls.target.copy(tr.toTarget);camera.position.copy(tr.toPosition);cancelCueTransition();}
+}
 function applyCue(index){
  if(index<0||index>=cues.length)return;
+ const was3D=cueIndex>=0&&!cues[cueIndex].media&&mediaStage.hidden&&presentationMode;
+ const fromPosition=camera.position.clone(),fromTarget=controls.target.clone();
+ cancelCueTransition();
  cueIndex=index;
  const cue=cues[index];
  stopOrbit();
@@ -310,12 +340,13 @@ function applyCue(index){
   camera.up.set(0,1,0);camera.position.set(...cue.pose.position);controls.target.set(...cue.pose.target);
   camera.near=.01;camera.updateProjectionMatrix();controls.update();
  }
+ if(was3D)startCueTransition(fromPosition,fromTarget);
  // Nessun testo sovrapposto nella registrazione.
  document.body.dataset.cue=String(index+1);
  document.body.dataset.cueName=cue.name;
 }
 function setPresentation(value){
- presentationMode=value;main.classList.toggle('presentation',value);resize();
+ cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(0);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
  else{setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }
@@ -332,7 +363,7 @@ window.addEventListener('keydown',event=>{
 },true);
 
 controls.autoRotateSpeed=1.6;
-renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,camera);});
+renderer.setAnimationLoop(()=>{updateCueTransition();controls.update();renderer.render(scene,camera);});
 try {
   const response=await fetch('./TermodelWebModel.json',{cache:'no-store'});
   if(!response.ok)throw new Error('HTTP '+response.status);
