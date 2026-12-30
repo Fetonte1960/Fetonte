@@ -2,18 +2,282 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 1,
+  "primitiveCount": 6,
+  "description": "Cunicolo ascendente, inviluppo nominale rettangolare; posizionamento assoluto provvisorio",
+  "metadata": {
+    "units": "m",
+    "axis": "X sud, Y est, Z alto",
+    "origin": "Centro dello sbocco superiore del pozzo di servizio",
+    "groundZ": -50,
+    "source": "Maragioglio e Rinaldi IV tav.5; Petrie §38",
+    "lengthReferenceM": 39.28,
+    "widthM": 1.05,
+    "heightNormalM": 1.2,
+    "inclinationDeg": 26.05,
+    "upperFloorCenterXYZ": [
+      -0.87,
+      0.79,
+      -0.43
+    ],
+    "lowerFloorCenterXYZ": [
+      -36.15959,
+      0.79,
+      -17.68002
+    ],
+    "placement": "Prima registrazione relativa schematica, da affinare sul rilievo quotato; estremità inferiore teorica, tappo e restringimenti non rappresentati",
+    "phase": "Cunicolo vuoto prima dei tappi, involucro nominale, non rilievo esecutivo"
+  },
   "primitives": [
     {
       "kind": "mesh",
-      "source": "Prova geometrica Fetonte",
-      "parte": "Cubo di prova",
-      "numero": 1,
-      "id": "CUBO-001",
-      "tipo": "Cubo",
-      "descrizione": "Cubo di lato 1 m",
+      "source": "Maragioglio–Rinaldi IV, tav. 5; inviluppo nominale",
+      "parte": "Pavimento inclinato",
+      "numero": 0,
+      "id": "AS-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento inclinato",
       "filterMetadata": false,
-      "color": "#D4AA65",
+      "color": "#c9ac75",
+      "opacity": 1,
+      "vertices": [
+        [
+          -36.15959,
+          0.265,
+          -17.68002
+        ],
+        [
+          -0.87,
+          0.265,
+          -0.43
+        ],
+        [
+          -0.87,
+          1.315,
+          -0.43
+        ],
+        [
+          -36.15959,
+          1.315,
+          -17.68002
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV, tav. 5; inviluppo nominale",
+      "parte": "Parete ovest",
+      "numero": 0,
+      "id": "AS-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest",
+      "filterMetadata": false,
+      "color": "#d4b68a",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          -36.15959,
+          0.265,
+          -17.68002
+        ],
+        [
+          -36.68658,
+          0.265,
+          -16.60193
+        ],
+        [
+          -1.39699,
+          0.265,
+          0.64809
+        ],
+        [
+          -0.87,
+          0.265,
+          -0.43
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV, tav. 5; inviluppo nominale",
+      "parte": "Parete est",
+      "numero": 0,
+      "id": "AS-EST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est",
+      "filterMetadata": false,
+      "color": "#d4b68a",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          -36.15959,
+          1.315,
+          -17.68002
+        ],
+        [
+          -0.87,
+          1.315,
+          -0.43
+        ],
+        [
+          -1.39699,
+          1.315,
+          0.64809
+        ],
+        [
+          -36.68658,
+          1.315,
+          -16.60193
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV, tav. 5; inviluppo nominale",
+      "parte": "Soffitto",
+      "numero": 0,
+      "id": "AS-SOFF",
+      "tipo": "Rilievo",
+      "descrizione": "Soffitto",
+      "filterMetadata": false,
+      "color": "#e5d6b7",
+      "opacity": 0.18,
+      "vertices": [
+        [
+          -36.68658,
+          0.265,
+          -16.60193
+        ],
+        [
+          -36.68658,
+          1.315,
+          -16.60193
+        ],
+        [
+          -1.39699,
+          1.315,
+          0.64809
+        ],
+        [
+          -1.39699,
+          0.265,
+          0.64809
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "lineSegments",
+      "source": "Riferimento geometrico provvisorio",
+      "parte": "Contorni delle due estremità",
+      "numero": 0,
+      "id": "AS-IMBOCCHI",
+      "tipo": "Riferimento",
+      "descrizione": "Contorni delle due estremità",
+      "filterMetadata": false,
+      "color": "#e5d6b7",
+      "opacity": 1,
+      "vertices": [
+        [
+          -36.15959,
+          0.265,
+          -17.68002
+        ],
+        [
+          -36.15959,
+          1.315,
+          -17.68002
+        ],
+        [
+          -36.68658,
+          1.315,
+          -16.60193
+        ],
+        [
+          -36.68658,
+          0.265,
+          -16.60193
+        ],
+        [
+          -0.87,
+          0.265,
+          -0.43
+        ],
+        [
+          -0.87,
+          1.315,
+          -0.43
+        ],
+        [
+          -1.39699,
+          1.315,
+          0.64809
+        ],
+        [
+          -1.39699,
+          0.265,
+          0.64809
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        0,
+        4,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7,
+        4
+      ]
+    },
+    {
+      "kind": "lineSegments",
+      "source": "Riferimento geometrico provvisorio",
+      "parte": "Zero di riferimento (assi X, Y, Z)",
+      "numero": 0,
+      "id": "ORIGINE-XYZ",
+      "tipo": "Riferimento",
+      "descrizione": "Zero di riferimento (assi X, Y, Z)",
+      "filterMetadata": false,
+      "color": "#f9b944",
       "opacity": 1,
       "vertices": [
         [
@@ -22,78 +286,28 @@
           0
         ],
         [
-          1,
+          2,
           0,
           0
         ],
         [
-          1,
-          1,
-          0
-        ],
-        [
           0,
-          1,
+          2,
           0
         ],
         [
           0,
           0,
-          1
-        ],
-        [
-          1,
-          0,
-          1
-        ],
-        [
-          1,
-          1,
-          1
-        ],
-        [
-          0,
-          1,
-          1
+          2
         ]
       ],
       "indices": [
         0,
-        2,
         1,
         0,
-        3,
         2,
-        4,
-        5,
-        6,
-        4,
-        6,
-        7,
         0,
-        1,
-        5,
-        0,
-        5,
-        4,
-        1,
-        2,
-        6,
-        1,
-        6,
-        5,
-        2,
-        3,
-        7,
-        2,
-        7,
-        6,
-        3,
-        0,
-        4,
-        3,
-        4,
-        7
+        3
       ]
     }
   ]
