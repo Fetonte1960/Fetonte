@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 624,
+  "primitiveCount": 625,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1217,6 +1217,23 @@
       "lyingWidthM": 2.4097977713257386,
       "galleryBaseWidthM": 2.09,
       "note": "Massa 62 t e lunghezza 7,33 m assunte da Houdin (The Big Void, p.32, nota 187). Larghezza di 1,30 m scelta per un prisma equivalente, altezza calcolata dalla massa e densità. La reale altezza/larghezza della trave non è stata misurata: l'impossibilità di metterla coricata è condizionata alla sezione scelta. Verificare anche aggetti, legature e appoggi."
+    },
+    "northFaceReference": {
+      "baseSideM": 230.3,
+      "angleDeg": 51.85,
+      "baseX": -68.81513443905041,
+      "baseZ": -22.09,
+      "apexXYZ": [
+        46.33486556094959,
+        -6.5,
+        124.502601020318
+      ],
+      "portalIntersectionXYZ": [
+        -52.00521372785125,
+        0.79,
+        -0.69
+      ],
+      "note": "Piano schematico parallelo alla faccia ideale, traslato per passare alla quota media del portale. Il vero rivestimento originario sarebbe più a nord, con arretramenti attuali non modellati. Unica faccia contestuale, esclusa da Inquadra per non rimpicciolire il modello della macchina."
     }
   },
   "primitives": [
@@ -123772,6 +123789,118 @@
         1,
         6,
         5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Sagoma contestuale della faccia nord, inclinazione nominale originale e piano traslato al portale osservato; geometria semplificata",
+      "parte": "Faccia nord della piramide",
+      "numero": 0,
+      "id": "REF-PIRAMIDE-FACCIA-NORD",
+      "tipo": "Riferimento",
+      "descrizione": "Unica faccia semitrasparente a pendenza 51,85°, con apertura indicativa in corrispondenza del portale; non ricostruzione esatta del rivestimento",
+      "filterMetadata": false,
+      "color": "#cdb587",
+      "opacity": 0.18,
+      "vertices": [
+        [
+          -68.81513,
+          -121.65,
+          -22.09
+        ],
+        [
+          -68.81513,
+          108.65,
+          -22.09
+        ],
+        [
+          -53.19919,
+          93.03405,
+          -2.21
+        ],
+        [
+          -53.19919,
+          -106.03405,
+          -2.21
+        ],
+        [
+          -53.19919,
+          -106.03405,
+          -2.21
+        ],
+        [
+          -53.19919,
+          -1.31,
+          -2.21
+        ],
+        [
+          -50.43419,
+          -1.31,
+          1.31
+        ],
+        [
+          -50.43419,
+          -103.26906,
+          1.31
+        ],
+        [
+          -53.19919,
+          2.89,
+          -2.21
+        ],
+        [
+          -53.19919,
+          93.03405,
+          -2.21
+        ],
+        [
+          -50.43419,
+          90.26906,
+          1.31
+        ],
+        [
+          -50.43419,
+          2.89,
+          1.31
+        ],
+        [
+          -50.43419,
+          -103.26906,
+          1.31
+        ],
+        [
+          -50.43419,
+          90.26906,
+          1.31
+        ],
+        [
+          46.33487,
+          -6.5,
+          124.5026
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
       ]
     }
   ]
