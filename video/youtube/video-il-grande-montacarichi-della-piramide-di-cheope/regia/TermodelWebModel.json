@@ -2,8 +2,8 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 60,
-  "description": "Ascendente, corridoio Regina e Grande Galleria",
+  "primitiveCount": 104,
+  "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
     "axis": "X sud, Y est, Z alto",
@@ -89,6 +89,30 @@
         20.83949764760194
       ],
       "note": "Inviluppo interno nominale, profilo medio. Tratto di ingresso H lasciato aperto, pavimento centrale successivo semplificato, dettagli del raccordo e rientranze da affinare. Il fronte nord/sud, le aperture e gli incavi non sono ancora modellati."
+    },
+    "queenChamber": {
+      "source": "Petrie §41; Maragioglio–Rinaldi IV pp.42–44, tav.6",
+      "northSouthM": 5.22859,
+      "eastWestM": 5.752338,
+      "wallHeightM": 4.685538,
+      "ridgeHeightM": 6.22554,
+      "roofRidge": "est-ovest",
+      "floorZ": -0.8962400000000024,
+      "northEastXYZ": [
+        37.85992,
+        1.315,
+        -0.8962400000000024
+      ],
+      "door": "angolo nord-est",
+      "niche": {
+        "offsetSouthOfCenterM": 0.64,
+        "widthBaseM": 1.569,
+        "heightM": 4.707,
+        "depthM": 1.04,
+        "corbels": 4,
+        "note": "Altezze intermedie nominali distribuite su sei corsi; da quotare sulla tavola. Ricostruzione della nicchia originaria senza cunicolo posteriore dei violatori."
+      },
+      "note": "Inviluppo interno e nicchia nominale; pavimento irregolare sostituito da piano equivalente. Pozzi e condotti minori non ancora compresi."
     }
   },
   "primitives": [
@@ -3020,6 +3044,1838 @@
         65,
         66,
         67
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Pavimento Camera della Regina",
+      "numero": 0,
+      "id": "QR-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento Camera della Regina",
+      "filterMetadata": false,
+      "color": "#91a8a4",
+      "opacity": 1,
+      "vertices": [
+        [
+          37.85992,
+          -4.43734,
+          -0.89624
+        ],
+        [
+          43.08851,
+          -4.43734,
+          -0.89624
+        ],
+        [
+          43.08851,
+          1.315,
+          -0.89624
+        ],
+        [
+          37.85992,
+          1.315,
+          -0.89624
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete nord, a ovest della porta",
+      "numero": 0,
+      "id": "QR-NORD",
+      "tipo": "Rilievo",
+      "descrizione": "Parete nord, a ovest della porta",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          37.85992,
+          -4.43734,
+          -0.89624
+        ],
+        [
+          37.85992,
+          0.265,
+          -0.89624
+        ],
+        [
+          37.85992,
+          0.265,
+          3.7893
+        ],
+        [
+          37.85992,
+          -4.43734,
+          3.7893
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete nord sopra la porta",
+      "numero": 0,
+      "id": "QR-NORD-ARCH",
+      "tipo": "Rilievo",
+      "descrizione": "Parete nord sopra la porta",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          37.85992,
+          0.265,
+          0.78684
+        ],
+        [
+          37.85992,
+          1.315,
+          0.78684
+        ],
+        [
+          37.85992,
+          1.315,
+          3.7893
+        ],
+        [
+          37.85992,
+          0.265,
+          3.7893
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete sud",
+      "numero": 0,
+      "id": "QR-SUD",
+      "tipo": "Rilievo",
+      "descrizione": "Parete sud",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.45,
+      "vertices": [
+        [
+          43.08851,
+          -4.43734,
+          -0.89624
+        ],
+        [
+          43.08851,
+          1.315,
+          -0.89624
+        ],
+        [
+          43.08851,
+          1.315,
+          3.7893
+        ],
+        [
+          43.08851,
+          -4.43734,
+          3.7893
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete ovest",
+      "numero": 0,
+      "id": "QR-OVEST",
+      "tipo": "Rilievo",
+      "descrizione": "Parete ovest",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          37.85992,
+          -4.43734,
+          -0.89624
+        ],
+        [
+          43.08851,
+          -4.43734,
+          -0.89624
+        ],
+        [
+          43.08851,
+          -4.43734,
+          3.7893
+        ],
+        [
+          37.85992,
+          -4.43734,
+          3.7893
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Timpano O",
+      "numero": 0,
+      "id": "QR-TIMPANO-O",
+      "tipo": "Rilievo",
+      "descrizione": "Timpano O",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          37.85992,
+          -4.43734,
+          3.7893
+        ],
+        [
+          43.08851,
+          -4.43734,
+          3.7893
+        ],
+        [
+          40.47422,
+          -4.43734,
+          5.3293
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Timpano E",
+      "numero": 0,
+      "id": "QR-TIMPANO-E",
+      "tipo": "Rilievo",
+      "descrizione": "Timpano E",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          37.85992,
+          1.315,
+          3.7893
+        ],
+        [
+          43.08851,
+          1.315,
+          3.7893
+        ],
+        [
+          40.47422,
+          1.315,
+          5.3293
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Faldata nord",
+      "numero": 0,
+      "id": "QR-TETTO-N",
+      "tipo": "Rilievo",
+      "descrizione": "Faldata nord",
+      "filterMetadata": false,
+      "color": "#c3d6d1",
+      "opacity": 0.18,
+      "vertices": [
+        [
+          37.85992,
+          -4.43734,
+          3.7893
+        ],
+        [
+          37.85992,
+          1.315,
+          3.7893
+        ],
+        [
+          40.47422,
+          1.315,
+          5.3293
+        ],
+        [
+          40.47422,
+          -4.43734,
+          5.3293
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Faldata sud",
+      "numero": 0,
+      "id": "QR-TETTO-S",
+      "tipo": "Rilievo",
+      "descrizione": "Faldata sud",
+      "filterMetadata": false,
+      "color": "#c3d6d1",
+      "opacity": 0.22,
+      "vertices": [
+        [
+          43.08851,
+          -4.43734,
+          3.7893
+        ],
+        [
+          43.08851,
+          1.315,
+          3.7893
+        ],
+        [
+          40.47422,
+          1.315,
+          5.3293
+        ],
+        [
+          40.47422,
+          -4.43734,
+          5.3293
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-N-0",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          37.85992,
+          1.315,
+          -0.89624
+        ],
+        [
+          40.32972,
+          1.315,
+          -0.89624
+        ],
+        [
+          40.32972,
+          1.315,
+          0.67276
+        ],
+        [
+          37.85992,
+          1.315,
+          0.67276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-S-0",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          41.89872,
+          1.315,
+          -0.89624
+        ],
+        [
+          43.08851,
+          1.315,
+          -0.89624
+        ],
+        [
+          43.08851,
+          1.315,
+          0.67276
+        ],
+        [
+          41.89872,
+          1.315,
+          0.67276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fondo nominale della nicchia",
+      "numero": 0,
+      "id": "QR-NICCHIA-FONDO-0",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo nominale della nicchia",
+      "filterMetadata": false,
+      "color": "#86a5a1",
+      "opacity": 0.66,
+      "vertices": [
+        [
+          40.32972,
+          2.355,
+          -0.89624
+        ],
+        [
+          41.89872,
+          2.355,
+          -0.89624
+        ],
+        [
+          41.89872,
+          2.355,
+          0.67276
+        ],
+        [
+          40.32972,
+          2.355,
+          0.67276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-N-0",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia N",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          40.32972,
+          1.315,
+          -0.89624
+        ],
+        [
+          40.32972,
+          2.355,
+          -0.89624
+        ],
+        [
+          40.32972,
+          2.355,
+          0.67276
+        ],
+        [
+          40.32972,
+          1.315,
+          0.67276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-S-0",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia S",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          41.89872,
+          1.315,
+          -0.89624
+        ],
+        [
+          41.89872,
+          2.355,
+          -0.89624
+        ],
+        [
+          41.89872,
+          2.355,
+          0.67276
+        ],
+        [
+          41.89872,
+          1.315,
+          0.67276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-N-0",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia N",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          40.32972,
+          1.315,
+          0.67276
+        ],
+        [
+          40.46047,
+          1.315,
+          0.67276
+        ],
+        [
+          40.46047,
+          2.355,
+          0.67276
+        ],
+        [
+          40.32972,
+          2.355,
+          0.67276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-S-0",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia S",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          41.76797,
+          1.315,
+          0.67276
+        ],
+        [
+          41.89872,
+          1.315,
+          0.67276
+        ],
+        [
+          41.89872,
+          2.355,
+          0.67276
+        ],
+        [
+          41.76797,
+          2.355,
+          0.67276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-N-1",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          37.85992,
+          1.315,
+          0.67276
+        ],
+        [
+          40.46047,
+          1.315,
+          0.67276
+        ],
+        [
+          40.46047,
+          1.315,
+          1.45726
+        ],
+        [
+          37.85992,
+          1.315,
+          1.45726
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-S-1",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          41.76797,
+          1.315,
+          0.67276
+        ],
+        [
+          43.08851,
+          1.315,
+          0.67276
+        ],
+        [
+          43.08851,
+          1.315,
+          1.45726
+        ],
+        [
+          41.76797,
+          1.315,
+          1.45726
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fondo nominale della nicchia",
+      "numero": 0,
+      "id": "QR-NICCHIA-FONDO-1",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo nominale della nicchia",
+      "filterMetadata": false,
+      "color": "#86a5a1",
+      "opacity": 0.66,
+      "vertices": [
+        [
+          40.46047,
+          2.355,
+          0.67276
+        ],
+        [
+          41.76797,
+          2.355,
+          0.67276
+        ],
+        [
+          41.76797,
+          2.355,
+          1.45726
+        ],
+        [
+          40.46047,
+          2.355,
+          1.45726
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-N-1",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia N",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          40.46047,
+          1.315,
+          0.67276
+        ],
+        [
+          40.46047,
+          2.355,
+          0.67276
+        ],
+        [
+          40.46047,
+          2.355,
+          1.45726
+        ],
+        [
+          40.46047,
+          1.315,
+          1.45726
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-S-1",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia S",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          41.76797,
+          1.315,
+          0.67276
+        ],
+        [
+          41.76797,
+          2.355,
+          0.67276
+        ],
+        [
+          41.76797,
+          2.355,
+          1.45726
+        ],
+        [
+          41.76797,
+          1.315,
+          1.45726
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-N-1",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia N",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          40.46047,
+          1.315,
+          1.45726
+        ],
+        [
+          40.59122,
+          1.315,
+          1.45726
+        ],
+        [
+          40.59122,
+          2.355,
+          1.45726
+        ],
+        [
+          40.46047,
+          2.355,
+          1.45726
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-S-1",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia S",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          41.63722,
+          1.315,
+          1.45726
+        ],
+        [
+          41.76797,
+          1.315,
+          1.45726
+        ],
+        [
+          41.76797,
+          2.355,
+          1.45726
+        ],
+        [
+          41.63722,
+          2.355,
+          1.45726
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-N-2",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          37.85992,
+          1.315,
+          1.45726
+        ],
+        [
+          40.59122,
+          1.315,
+          1.45726
+        ],
+        [
+          40.59122,
+          1.315,
+          2.24176
+        ],
+        [
+          37.85992,
+          1.315,
+          2.24176
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-S-2",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          41.63722,
+          1.315,
+          1.45726
+        ],
+        [
+          43.08851,
+          1.315,
+          1.45726
+        ],
+        [
+          43.08851,
+          1.315,
+          2.24176
+        ],
+        [
+          41.63722,
+          1.315,
+          2.24176
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fondo nominale della nicchia",
+      "numero": 0,
+      "id": "QR-NICCHIA-FONDO-2",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo nominale della nicchia",
+      "filterMetadata": false,
+      "color": "#86a5a1",
+      "opacity": 0.66,
+      "vertices": [
+        [
+          40.59122,
+          2.355,
+          1.45726
+        ],
+        [
+          41.63722,
+          2.355,
+          1.45726
+        ],
+        [
+          41.63722,
+          2.355,
+          2.24176
+        ],
+        [
+          40.59122,
+          2.355,
+          2.24176
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-N-2",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia N",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          40.59122,
+          1.315,
+          1.45726
+        ],
+        [
+          40.59122,
+          2.355,
+          1.45726
+        ],
+        [
+          40.59122,
+          2.355,
+          2.24176
+        ],
+        [
+          40.59122,
+          1.315,
+          2.24176
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-S-2",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia S",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          41.63722,
+          1.315,
+          1.45726
+        ],
+        [
+          41.63722,
+          2.355,
+          1.45726
+        ],
+        [
+          41.63722,
+          2.355,
+          2.24176
+        ],
+        [
+          41.63722,
+          1.315,
+          2.24176
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-N-2",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia N",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          40.59122,
+          1.315,
+          2.24176
+        ],
+        [
+          40.72197,
+          1.315,
+          2.24176
+        ],
+        [
+          40.72197,
+          2.355,
+          2.24176
+        ],
+        [
+          40.59122,
+          2.355,
+          2.24176
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-S-2",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia S",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          41.50647,
+          1.315,
+          2.24176
+        ],
+        [
+          41.63722,
+          1.315,
+          2.24176
+        ],
+        [
+          41.63722,
+          2.355,
+          2.24176
+        ],
+        [
+          41.50647,
+          2.355,
+          2.24176
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-N-3",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          37.85992,
+          1.315,
+          2.24176
+        ],
+        [
+          40.72197,
+          1.315,
+          2.24176
+        ],
+        [
+          40.72197,
+          1.315,
+          3.02626
+        ],
+        [
+          37.85992,
+          1.315,
+          3.02626
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-S-3",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          41.50647,
+          1.315,
+          2.24176
+        ],
+        [
+          43.08851,
+          1.315,
+          2.24176
+        ],
+        [
+          43.08851,
+          1.315,
+          3.02626
+        ],
+        [
+          41.50647,
+          1.315,
+          3.02626
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fondo nominale della nicchia",
+      "numero": 0,
+      "id": "QR-NICCHIA-FONDO-3",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo nominale della nicchia",
+      "filterMetadata": false,
+      "color": "#86a5a1",
+      "opacity": 0.66,
+      "vertices": [
+        [
+          40.72197,
+          2.355,
+          2.24176
+        ],
+        [
+          41.50647,
+          2.355,
+          2.24176
+        ],
+        [
+          41.50647,
+          2.355,
+          3.02626
+        ],
+        [
+          40.72197,
+          2.355,
+          3.02626
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-N-3",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia N",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          40.72197,
+          1.315,
+          2.24176
+        ],
+        [
+          40.72197,
+          2.355,
+          2.24176
+        ],
+        [
+          40.72197,
+          2.355,
+          3.02626
+        ],
+        [
+          40.72197,
+          1.315,
+          3.02626
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-S-3",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia S",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          41.50647,
+          1.315,
+          2.24176
+        ],
+        [
+          41.50647,
+          2.355,
+          2.24176
+        ],
+        [
+          41.50647,
+          2.355,
+          3.02626
+        ],
+        [
+          41.50647,
+          1.315,
+          3.02626
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-N-3",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia N",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          40.72197,
+          1.315,
+          3.02626
+        ],
+        [
+          40.85272,
+          1.315,
+          3.02626
+        ],
+        [
+          40.85272,
+          2.355,
+          3.02626
+        ],
+        [
+          40.72197,
+          2.355,
+          3.02626
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Aggetto nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-AGG-S-3",
+      "tipo": "Rilievo",
+      "descrizione": "Aggetto nicchia S",
+      "filterMetadata": false,
+      "color": "#a6bfba",
+      "opacity": 0.74,
+      "vertices": [
+        [
+          41.37572,
+          1.315,
+          3.02626
+        ],
+        [
+          41.50647,
+          1.315,
+          3.02626
+        ],
+        [
+          41.50647,
+          2.355,
+          3.02626
+        ],
+        [
+          41.37572,
+          2.355,
+          3.02626
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-N-4",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          37.85992,
+          1.315,
+          3.02626
+        ],
+        [
+          40.85272,
+          1.315,
+          3.02626
+        ],
+        [
+          40.85272,
+          1.315,
+          3.81076
+        ],
+        [
+          37.85992,
+          1.315,
+          3.81076
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Parete est presso nicchia",
+      "numero": 0,
+      "id": "QR-EST-S-4",
+      "tipo": "Rilievo",
+      "descrizione": "Parete est presso nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.56,
+      "vertices": [
+        [
+          41.37572,
+          1.315,
+          3.02626
+        ],
+        [
+          43.08851,
+          1.315,
+          3.02626
+        ],
+        [
+          43.08851,
+          1.315,
+          3.81076
+        ],
+        [
+          41.37572,
+          1.315,
+          3.81076
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fondo nominale della nicchia",
+      "numero": 0,
+      "id": "QR-NICCHIA-FONDO-4",
+      "tipo": "Rilievo",
+      "descrizione": "Fondo nominale della nicchia",
+      "filterMetadata": false,
+      "color": "#86a5a1",
+      "opacity": 0.66,
+      "vertices": [
+        [
+          40.85272,
+          2.355,
+          3.02626
+        ],
+        [
+          41.37572,
+          2.355,
+          3.02626
+        ],
+        [
+          41.37572,
+          2.355,
+          3.81076
+        ],
+        [
+          40.85272,
+          2.355,
+          3.81076
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia N",
+      "numero": 0,
+      "id": "QR-NICCHIA-N-4",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia N",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          40.85272,
+          1.315,
+          3.02626
+        ],
+        [
+          40.85272,
+          2.355,
+          3.02626
+        ],
+        [
+          40.85272,
+          2.355,
+          3.81076
+        ],
+        [
+          40.85272,
+          1.315,
+          3.81076
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Fianco nicchia S",
+      "numero": 0,
+      "id": "QR-NICCHIA-S-4",
+      "tipo": "Rilievo",
+      "descrizione": "Fianco nicchia S",
+      "filterMetadata": false,
+      "color": "#91aaa5",
+      "opacity": 0.65,
+      "vertices": [
+        [
+          41.37572,
+          1.315,
+          3.02626
+        ],
+        [
+          41.37572,
+          2.355,
+          3.02626
+        ],
+        [
+          41.37572,
+          2.355,
+          3.81076
+        ],
+        [
+          41.37572,
+          1.315,
+          3.81076
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Soffitto nicchia",
+      "numero": 0,
+      "id": "QR-NICCHIA-SOFF",
+      "tipo": "Rilievo",
+      "descrizione": "Soffitto nicchia",
+      "filterMetadata": false,
+      "color": "#a8bfbb",
+      "opacity": 0.62,
+      "vertices": [
+        [
+          40.85272,
+          1.315,
+          3.81076
+        ],
+        [
+          41.37572,
+          1.315,
+          3.81076
+        ],
+        [
+          41.37572,
+          2.355,
+          3.81076
+        ],
+        [
+          40.85272,
+          2.355,
+          3.81076
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio–Rinaldi IV tav.6, pp.42–44; Petrie §41",
+      "parte": "Pavimento nicchia",
+      "numero": 0,
+      "id": "QR-NICCHIA-PAV",
+      "tipo": "Rilievo",
+      "descrizione": "Pavimento nicchia",
+      "filterMetadata": false,
+      "color": "#91a8a4",
+      "opacity": 1,
+      "vertices": [
+        [
+          40.32972,
+          1.315,
+          -0.89624
+        ],
+        [
+          41.89872,
+          1.315,
+          -0.89624
+        ],
+        [
+          41.89872,
+          2.355,
+          -0.89624
+        ],
+        [
+          40.32972,
+          2.355,
+          -0.89624
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
       ]
     }
   ]
