@@ -14,3 +14,5 @@ In una fase preliminare del nostro lavoro abbiamo preso in esame il cunicolo sco
 Secondo la nostra interpretazione, questo cunicolo avrebbe fatto parte di una via di transito riservata ai grandi monoliti destinati alla costruzione della Camera del Re e delle strutture sovrastanti.
 
 Un percorso che avrebbe consentito di proseguire contemporaneamente due attività costruttive differenti: all’esterno, il completamento della piramide con blocchi di calcare di dimensioni molto più contenute; all’interno, il trasporto e la posa dei grandi elementi megalitici.
+
+Ed è qui che entriamo nel cuore della nostra ipotesi, che completa questo quadro tentando di interpretare i due cunicoli noti come cunicolo discendente e cunicolo ascendente.
