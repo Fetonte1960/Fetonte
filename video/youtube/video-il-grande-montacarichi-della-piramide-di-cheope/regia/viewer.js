@@ -189,6 +189,11 @@ document.getElementById('lock').onclick=()=>setLock(!lockVisible);
 function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setEnvelope(false);setLock(lockVisible);}
 document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
 document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
+document.getElementById('junction').onclick=()=>{
+ controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
+ const target=new THREE.Vector3(...fromTermodelPoint([-.20,.65,.25]));
+ controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-4.5,4.2,5.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();
+};
 document.getElementById('queen').onclick=()=>{
  const q=currentData?.metadata?.queenChamber;if(!q)return;
  // Solo inquadratura: non altera i filtri né la visibilità del contesto.
