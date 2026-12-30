@@ -112,13 +112,17 @@ function updateFloor(box) {
     new THREE.MeshStandardMaterial({ color: 0xd3d3d3, roughness: 1 })
   );
   floor.rotation.x = -Math.PI / 2;
-  floor.position.y = box.min.y - 0.03;
+  // Coordinate Termodel: Z=quota verticale; Three.js usa Y verticale.
+  floor.position.y = -50;
   scene.add(floor);
 }
 
 function fitView() {
   const box = new THREE.Box3().setFromObject(modelGroup);
   if (box.isEmpty()) return;
+  updateFloor(box);
+  floor.updateMatrixWorld(true);
+  box.union(new THREE.Box3().setFromObject(floor));
 
   const center = new THREE.Vector3();
   const size = new THREE.Vector3();
@@ -142,7 +146,6 @@ function fitView() {
   controls.update();
 
   homeView = { position: position.clone(), target: center.clone() };
-  updateFloor(box);
 }
 
 function disposeObject(group) {
