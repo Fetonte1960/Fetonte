@@ -23,3 +23,5 @@ Dopo la panoramica: vista dei due cunicoli con raccordo, poi zoom sull’ascende
 ## Accesso rapido ai capitoli per il collaudo
 
 I pulsanti dei capitoli sostituiscono il riepilogo NFC nel piè di pagina. Ogni pulsante nasconde gli strumenti e mostra la panoramica di riferimento; la prima pressione di Spazio avvia il capitolo scelto, le successive proseguono la sequenza. Esc ripristina gli strumenti. Il pulsante «Nascondi strumenti» conserva il suo comportamento originale (riparte dalla locandina).
+
+**Collaudo approvato da Diego, 30 dicembre 2026:** sequenza dall'introduzione fino al ritorno alla panoramica dopo i cunicoli ascendente e discendente; accesso rapido per capitoli con partenza dalla panoramica di riferimento. Conservare queste inquadrature e il comportamento approvato; le scene successive sono ancora da definire con il copione.
