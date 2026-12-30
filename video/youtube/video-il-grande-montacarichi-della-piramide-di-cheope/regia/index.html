@@ -2,17 +2,17 @@
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Il grande montacarichi della piramide di Cheope · Regia, prova 3D</title>
 <style>
-*{box-sizing:border-box}html,body{height:100%;margin:0;color:#f4ead6;background:#171d24;font:16px system-ui,sans-serif}
+*{box-sizing:border-box}html,body{height:100%;margin:0;color:#f4ead6;background:#171d24;font:12px system-ui,sans-serif}
 main{width:100%;height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
-header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(10px,2vw,28px);background:#10151b}
-h1{font-size:clamp(16px,2vw,24px);margin:0;font-weight:650}small,#status{color:#c7cbd0;font-size:clamp(12px,1.3vw,15px)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 10px;background:#10151b}
+h1{font-size:clamp(12px,1.3vw,16px);margin:0;font-weight:650}small,#status{color:#c7cbd0;font-size:11px}
 #viewer{min-height:0;position:relative;touch-action:none}canvas{display:block;width:100%;height:100%;outline:none}
-nav{display:flex;gap:6px;flex-wrap:wrap}button{background:#242d37;color:inherit;border:1px solid #53606d;border-radius:6px;padding:8px 12px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#4b4534;border-color:#cfaa65}button:focus-visible{outline:2px solid #d5ad68;outline-offset:2px}a{color:#e8c98d}
-@media(max-width:600px){header,footer{flex-wrap:wrap;gap:6px}button{font-size:13px;padding:7px 9px}}
+nav{display:flex;gap:4px;flex-wrap:wrap}button{background:#242d37;color:inherit;border:1px solid #53606d;border-radius:4px;padding:3px 7px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#4b4534;border-color:#cfaa65}button:focus-visible{outline:2px solid #d5ad68;outline-offset:2px}a{color:#e8c98d}
+@media(max-width:600px){header,footer{flex-wrap:wrap;gap:3px}button{font-size:11px;padding:3px 6px}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/"}}</script>
 </head><body><main>
-<header><h1>Il grande montacarichi della piramide di Cheope</h1><small>Prova tecnica 3D · cubo 1 m</small></header>
+<header><h1>Il grande montacarichi della piramide di Cheope</h1><small>Prova tecnica 3D · terreno Z = −50 m</small></header>
 <section id="viewer" aria-label="Modello tridimensionale Termodel: ruota trascinando e ingrandisci con la rotella"></section>
 <footer><span id="status" role="status">Caricamento del modello JSON…</span><nav aria-label="Controlli 3D"><button id="fit" type="button">Inquadra</button><button id="edges" type="button" aria-pressed="true">Spigoli</button><button id="rotate" type="button" aria-pressed="false">Rotazione</button></nav><small>Viewer derivato da <a href="https://www.termodel.it/" target="_blank" rel="noopener">termodel.it</a></small></footer>
-</main><script type="module" src="viewer.js"></script></body></html>
+</main><script type="module" src="viewer.js?v=2"></script></body></html>
