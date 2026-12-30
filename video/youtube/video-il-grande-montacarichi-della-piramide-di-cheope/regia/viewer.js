@@ -179,6 +179,7 @@ function renderModelData(data){
   const fmt=n=>n.toFixed(2).replace('.',',');
   status.textContent=data.metadata?.northFaceCorridor ? 'NFC: vano rilevato 9,06 × 2,10 m · ocra: portale ricostruito · linea ambra: sagoma ipotetica' : data.metadata?.grandGallery?.benchSlots ? 'Grande Galleria · 27 coppie sulle banchine + 1 coppia sul pianerottolo · interasse medio 1,72 m' : data.metadata?.queenChamber ? 'Camera Regina '+fmt(data.metadata.queenChamber.eastWestM)+' × '+fmt(data.metadata.queenChamber.northSouthM)+' m · H '+fmt(data.metadata.queenChamber.ridgeHeightM)+' m · '+data.primitives.length+' primitive' : data.metadata?.grandGallery ? 'Grande Galleria '+fmt(data.metadata.grandGallery.slopingLengthToStepM)+' m · H '+fmt(data.metadata.grandGallery.meanVerticalHeightM)+' m · 7 aggetti per lato' : data.metadata?.queenPassage ? 'Ascendente '+fmt(data.metadata.lengthReferenceM)+' m · corridoio Regina '+fmt(data.metadata.queenPassage.lengthFromGalleryNorthM)+' m · pendenza −0,285% · gradino −0,50 m' : data.metadata?.lengthReferenceM ? 'Cunicolo ascendente · L '+fmt(data.metadata.lengthReferenceM)+' m · sezione '+fmt(data.metadata.widthM)+' × '+fmt(data.metadata.heightNormalM)+' m · posa provvisoria' : 'JSON v3 · '+data.primitives.length+' primitiva/e · '+fmt(size.x)+' × '+fmt(size.z)+' × '+fmt(size.y)+' m';
   status.dataset.ready='true';
+  for(const button of document.querySelectorAll('#chapters button[data-chapter]'))button.disabled=!cues.some(cue=>cue.name===button.dataset.chapter);
   document.body.dataset.viewerReady='true';
 }
 function resize(){
@@ -270,7 +271,7 @@ const cues=[
  {name:'Rinvio superiore',view:'summit',face:false},
  {name:'Vista generale finale',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}}
 ];
-let presentationMode=false,cueIndex=-1;
+let presentationMode=false,cueIndex=-1,chapterStartIndex=null,chapterWaiting=false;
 const main=document.querySelector('main');
 function stopOrbit(){
  controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
@@ -358,20 +359,30 @@ function applyCue(index){
  document.body.dataset.cue=String(index+1);
  document.body.dataset.cueName=cue.name;
 }
-function setPresentation(value){
- cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
- if(value){document.activeElement?.blur();applyCue(0);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
+function setPresentation(value,startIndex=0){
+ chapterStartIndex=null;chapterWaiting=false;cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
+ if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
  else{setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }
 document.getElementById('presentation').onclick=()=>setPresentation(true);
+const referenceCueIndex=cues.findIndex(cue=>cue.name==='Presentazione del modello 3D');
+for(const button of document.querySelectorAll('#chapters button[data-chapter]')){
+ const index=cues.findIndex(cue=>cue.name===button.dataset.chapter);
+ button.onclick=()=>{
+  if(index<0||referenceCueIndex<0||status.dataset.ready!=='true')return;
+  setPresentation(true,referenceCueIndex);
+  chapterStartIndex=index;chapterWaiting=true;
+ };
+ if(index<0||referenceCueIndex<0)console.error('Capitolo non disponibile:',button.dataset.chapter);
+}
 window.addEventListener('keydown',event=>{
  if(!presentationMode)return;
  if(event.key==='Escape'){event.preventDefault();event.stopPropagation();setPresentation(false);return;}
  if(event.code==='Space'||event.key==='ArrowRight'){
-  event.preventDefault();event.stopPropagation();if(!event.repeat)applyCue(cueIndex+1);return;
+  event.preventDefault();event.stopPropagation();if(!event.repeat){if(chapterWaiting){chapterWaiting=false;applyCue(chapterStartIndex);}else applyCue(cueIndex+1);}return;
  }
  if(event.key==='ArrowLeft'||event.key==='Backspace'){
-  event.preventDefault();event.stopPropagation();if(!event.repeat)applyCue(cueIndex-1);
+  event.preventDefault();event.stopPropagation();if(!event.repeat){if(chapterWaiting)return;if(chapterStartIndex!==null&&cueIndex===chapterStartIndex){applyCue(referenceCueIndex);chapterWaiting=true;}else applyCue(cueIndex-1);}
  }
 },true);
 

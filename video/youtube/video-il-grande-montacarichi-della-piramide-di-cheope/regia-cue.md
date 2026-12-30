@@ -19,3 +19,7 @@ Dopo il ritorno alla panoramica al termine di Houdin: 8) nuovo cunicolo rilevato
 ## Cunicoli ascendente e discendente
 
 Dopo la panoramica: vista dei due cunicoli con raccordo, poi zoom sull’ascendente, mantenendo visibile tutto il contesto; il terreno è temporaneamente nascosto per mostrare il tratto sotterraneo. Il cue successivo ripristina esattamente la panoramica di riferimento, terreno compreso, prima del capitolo seguente.
+
+## Accesso rapido ai capitoli per il collaudo
+
+I pulsanti dei capitoli sostituiscono il riepilogo NFC nel piè di pagina. Ogni pulsante nasconde gli strumenti e mostra la panoramica di riferimento; la prima pressione di Spazio avvia il capitolo scelto, le successive proseguono la sequenza. Esc ripristina gli strumenti. Il pulsante «Nascondi strumenti» conserva il suo comportamento originale (riparte dalla locandina).
