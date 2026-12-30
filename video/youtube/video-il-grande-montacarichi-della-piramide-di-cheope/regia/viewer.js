@@ -184,12 +184,7 @@ document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
 document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
 document.getElementById('queen').onclick=()=>{
  const q=currentData?.metadata?.queenChamber;if(!q)return;
- restoreAll();
- // Sezione aperta verso l'osservatore: conserva nicchia orientale, pavimento, gradino e ultimo tratto del cunicolo.
- for(const group of [modelGroup,edgeGroup])for(const mesh of group.children){
-   const id=mesh.userData.id||mesh.userData.filter?.id||'';
-   mesh.visible=/^(QR-|MECC-QR-|H-GRADINO|H-FINALE-)/.test(id)&&!/^QR-(TETTO|TIMPANO-O|OVEST)/.test(id)&&id!=='H-FINALE-SOFF';
- }
+ // Solo inquadratura: non altera i filtri né la visibilità del contesto.
  controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
  const [x,y,z]=q.northEastXYZ;
  const target=new THREE.Vector3(...fromTermodelPoint([x+0.9,y-2.0,z+1.6]));
