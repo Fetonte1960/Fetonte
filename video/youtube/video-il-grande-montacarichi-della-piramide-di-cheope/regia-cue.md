@@ -25,3 +25,9 @@ Dopo la panoramica: vista dei due cunicoli con raccordo, poi zoom sull’ascende
 I pulsanti dei capitoli sostituiscono il riepilogo NFC nel piè di pagina. Ogni pulsante nasconde gli strumenti e mostra la panoramica di riferimento; la prima pressione di Spazio avvia il capitolo scelto, le successive proseguono la sequenza. Esc ripristina gli strumenti. Il pulsante «Nascondi strumenti» conserva il suo comportamento originale (riparte dalla locandina).
 
 **Collaudo approvato da Diego, 30 dicembre 2026:** sequenza dall'introduzione fino al ritorno alla panoramica dopo i cunicoli ascendente e discendente; accesso rapido per capitoli con partenza dalla panoramica di riferimento. Conservare queste inquadrature e il comportamento approvato; le scene successive sono ancora da definire con il copione.
+
+## Confronto con Houdin e contrappeso nell'ascendente (in collaudo)
+
+Pulsante «Contrappeso»: panoramica di riferimento; prima vista della sola Grande Galleria, per illustrare il ruolo attribuitole da Houdin senza spacciare il nostro monolite per il suo contrappeso; vista del monolite sulla nostra piattaforma; zoom sul cassone nell'ascendente mantenendo il contesto; vista della fune dal cassone fino alla slitta; primo piano del rinvio superiore; ritorno esatto alla panoramica di riferimento. Transizioni fluide.
+
+Fonte di confronto: Jean-Pierre Houdin, [The Big Void](https://rolandkeller.org/download/the_big_void_en_v2.pdf), pp. 11–18: il contrappeso principale di Houdin scorre nella Grande Galleria, mentre i monoliti sono trasportati su rampe esterne e la forza umana integra la trazione. Il nostro monolite nella Galleria non è una rappresentazione del carrello di Houdin.
