@@ -255,6 +255,7 @@ const cues=[
  {name:'Monolite sul percorso di trasferimento',onlyPrefix:'NFC-',includePrefixes:['MECC-NFC-GG-PIANO','MECC-NFC-GG-MONOLITO-62T','GG-','MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],excludeIds:['NFC-FONDO'],direction:[-1,.2,.5],face:false,envelope:false,pose:{position:[-28,.95,-.79],target:[-11,1.15,-.79]},duration:2600},
  {name:'Arrivo all’ingresso della Grande Galleria',onlyPrefix:'NFC-',includePrefixes:['MECC-NFC-GG-PIANO','MECC-NFC-GG-MONOLITO-62T','GG-','MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],excludeIds:['NFC-FONDO'],direction:[-1,.2,.5],face:false,envelope:false,pose:{position:[-5,1.15,-.79],target:[15,8.7,-.79]},duration:2800},
  {name:'Arrivo in cima alla Grande Galleria',onlyPrefix:'GG-',includePrefixes:['MECC-GG-PIATTAFORMA-','MECC-GG-MONOLITO-62T'],direction:[-1,.2,.5],face:false,pose:{position:[38.6,21.22,-.79],target:[42.05,22.1,-.79]},duration:3500},
+ {name:'Ritorno alla panoramica dopo il percorso del monolite',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}},
  {name:'Grande Galleria e incavi',view:'slots',face:false},
  {name:'Raccordo',view:'junction',face:false},
  {name:'Argano della Regina',view:'queen',face:false,lock:true},
