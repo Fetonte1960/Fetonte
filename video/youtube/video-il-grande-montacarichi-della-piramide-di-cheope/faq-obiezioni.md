@@ -8,8 +8,20 @@
 
 **Dato da rispettare:** Maragioglio e Rinaldi, Parte IV pp.30–31, tav.4, lo descrivono con pareti abbastanza rifinite, angoli netti, soffitto irregolare e più alto del corridoio; altezza media 1,12 m; fessura naturale NW–SE di circa 5 cm nel soffitto. Petrie, cap. II, posiziona l'accesso tra 88 e 15 pollici a nord dell'asse (in sviluppo ~1,85 m), profondità circa 1,78 m. Il recesso è rappresentato nel modello.
 
+**Risposta di Diego:** tutti gli scavi a partire dal Grotto verso i livelli inferiori, compreso il recesso K, sarebbero tentativi successivi di intercettare l'acqua nel modo più semplice possibile, poi falliti a causa dell'abbassamento relativo della falda. Il recesso non sarebbe quindi un locale di transito, ma una traccia dell'inseguimento della risorsa.
+
+**Riscontro da verificare:** il recesso è presso una fessura naturale, descritta da M&R; esaminare se la fessura, le superfici e l'ordine delle lavorazioni siano compatibili con la ricerca d'acqua e con una fase di scavo interrotta. La presenza della fessura è distinta dalla funzione proposta.
+
+**Stato:** risposta funzionale formulata; verifica ancora aperta.
+
+Fonti: [Maragioglio–Rinaldi IV](https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/maragioglio_piramidi.pdf), [Petrie, cap. II](https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/petrie_gizeh.pdf).
+
+## 02. I tre blocchi di granito nell'imbocco dell'ascendente
+
+**Obiezione:** se il cunicolo ascendente doveva permettere lo scorrimento del cassone, quale funzione avevano i tre grandi blocchi di granito che oggi ne ostruiscono l'imbocco? Erano un dispositivo della macchina, o furono collocati soltanto dopo il suo abbandono? Come si spiega la loro collocazione e la differenza rispetto ai blocchi di calcare?
+
+**Dato:** M&R IV pp.31–34 descrivono i tre blocchi di granito, lunghezza complessiva superstite circa 4,54 m. Il vano dell'ascendente è la sede ipotizzata del cassone; i blocchi non possono occuparne contemporaneamente la zona di corsa.
+
 **Risposta di Diego:** da raccogliere.
 
 **Stato:** aperta.
-
-Fonti: [Maragioglio–Rinaldi IV](https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/maragioglio_piramidi.pdf), [Petrie, cap. II](https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/petrie_gizeh.pdf).
