@@ -24,6 +24,21 @@ const modelGroup=new THREE.Group(),edgeGroup=new THREE.Group();
 scene.add(modelGroup,edgeGroup);
 let floor=null,homeView=null,currentData=null;
 const axisStudyGroup=new THREE.Group();scene.add(axisStudyGroup);axisStudyGroup.visible=false;
+const kingStudyGroup=new THREE.Group();scene.add(kingStudyGroup);kingStudyGroup.visible=false;
+function setKingStudy(show){kingStudyGroup.visible=!!show;document.getElementById('kingStudy')?.setAttribute('aria-pressed',String(!!show));}
+function buildKingStudy(data){
+ const m=data.metadata?.kingChamberStudy;if(!m)return;
+ function slab(p,color,opacity){
+  const thickness=.12,geometry=new THREE.BoxGeometry(p.southX-p.northX,thickness,p.eastY-p.westY);
+  const mesh=new THREE.Mesh(geometry,new THREE.MeshStandardMaterial({color,opacity,transparent:true,side:THREE.DoubleSide,roughness:.8}));
+  const center=fromTermodelPoint([(p.northX+p.southX)/2,(p.westY+p.eastY)/2,p.z-thickness/2]);mesh.position.set(...center);kingStudyGroup.add(mesh);
+  const edge=new THREE.LineSegments(new THREE.EdgesGeometry(geometry),new THREE.LineBasicMaterial({color,depthTest:false,depthWrite:false}));edge.position.copy(mesh.position);edge.renderOrder=205;kingStudyGroup.add(edge);
+ }
+ slab(m.interiorFloor,0xb36f60,.78);slab(m.connectionStudy,0xe5b25e,.45);
+ setKingStudy(false);
+}
+document.getElementById('kingStudy').onclick=()=>setKingStudy(!kingStudyGroup.visible);
+
 function setAxisStudy(show){axisStudyGroup.visible=!!show;document.getElementById('axisStudy')?.setAttribute('aria-pressed',String(!!show));}
 function buildAxisStudy(data){
  const m=data.metadata?.pyramidAxisStudy;if(!m)return;
@@ -186,6 +201,7 @@ function renderModelData(data){
     else if(primitive.kind==='lineSegments')createLinePrimitive(primitive);
   }
   buildAxisStudy(data);
+  buildKingStudy(data);
   setTransferDemo(false);
   setEnvelope(false);
   fitView();
@@ -429,7 +445,7 @@ function applyCue(index){
  document.body.dataset.cueName=cue.name;
 }
 function setPresentation(value,startIndex=0){
- chapterStartIndex=null;chapterWaiting=false;setAxisStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
+ chapterStartIndex=null;chapterWaiting=false;setAxisStudy(false);setKingStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
  else{if(cues[cueIndex]?.transferDemo)restoreAll();setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }

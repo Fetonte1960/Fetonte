@@ -1405,6 +1405,25 @@
       "offsetNSM": 0.050246791632261534,
       "offsetEWM": 7.2898,
       "note": "Asse ricavato dal rilievo originario, non dall'apice della precedente faccia nord schematica arretrata. Il grande gradino è quasi nel piano mediano E-O della piramide, ma il corridoio è spostato verso est. Visualizzazione di studio separata, non entra nella regia approvata."
+    },
+    "kingChamberStudy": {
+      "source": "Petrie, The Pyramids and Temples of Gizeh, §55, https://gizapyramids.org/pdf_library/petrie_gizeh.pdf#page=42",
+      "interiorFloor": {
+        "northX": 48.84796,
+        "southX": 54.09052,
+        "westY": -9.23538,
+        "eastY": 1.249740000000001,
+        "z": 20.900770000000005
+      },
+      "connectionStudy": {
+        "northX": 40.50096679163226,
+        "southX": 48.84796,
+        "westY": -9.23538,
+        "eastY": 1.249740000000001,
+        "z": 20.83949764760194,
+        "note": "Piano provvisorio di cantiere esteso dal grande gradino al perimetro interno della Camera del Re, non corrisponde al corridoio reale attuale; spessori murari non ricostruiti."
+      },
+      "floorDeltaFromLandingM": 0.06127235239806339
     }
   },
   "primitives": [

@@ -77,3 +77,5 @@ Pulsante «Trasmissione forza»: panoramica, vista laterale della continuità de
 ## Studio separato: asse reale della piramide
 
 Il pulsante manuale «Asse piramide» mostra una linea gialla verticale dall'originaria base alla sommità; il tratteggio individua lo scarto in pianta dal grande gradino. Asse registrato con Petrie §39, 1626,8 pollici a nord dell'asse e 287 pollici a est per il termine dell'ascendente. Nel modello il gradino risulta circa 0.05 m a sud del piano mediano E-O e 7.29 m a est dell'asse verticale. Non usare l'apice della faccia nord arretrata schematica come riferimento metrico. Overlay escluso dall'inquadratura automatica e disattivato in regia: nessun cambiamento ai cue approvati.
+
+Il pulsante «Base Camera Re» mostra in rosso il pavimento interno della Camera del Re secondo Petrie §55 (circa 10,49 × 5,24 m, quota 42.99 m sulla base) e in ocra il piano di raccordo ipotetico a tutta larghezza fino al grande gradino; dislivello nominale tra i piani 0.06 m. Non rappresenta l'anticamera reale o gli spessori delle pareti. Overlay disattivato nella regia approvata; nessun cambiamento ai cue.
