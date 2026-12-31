@@ -86,10 +86,41 @@ function buildConstructionPhase3(data){
  function connect(a,b,r,color){const from=new THREE.Vector3(...fromTermodelPoint(a)),to=new THREE.Vector3(...fromTermodelPoint(b)),delta=to.clone().sub(from),len=delta.length();const mesh=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,10),new THREE.MeshBasicMaterial({color,depthTest:false,depthWrite:false}));mesh.position.copy(from.clone().lerp(to,.5));mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),delta.normalize());mesh.renderOrder=212;constructionPhase3Group.add(mesh);}
  const corners=[[o.northX,o.westY,z],[o.southX,o.westY,z],[o.southX,o.eastY,z],[o.northX,o.eastY,z]];
  for(let i=0;i<4;i++){connect(corners[i],corners[(i+1)%4],.13,0xffbc40);connect([corners[i][0],corners[i][1],k.connectionStudy.z],corners[i],.065,0xffbc40);}
+ // Prosecuzione ipotetica del vano verso la sommità: piramidion di studio, non rilievo.
+ const apex=data.metadata?.pyramidAxisStudy?.apexXYZ;
+ if(apex){
+  const capSide=5, topOpeningSide=3, capZ=apex[2]-capSide*m.originalHeightM/m.baseSideM;
+  const [cx,cy]=apex, h=capSide/2, q=topOpeningSide/2;
+  const crown=[[cx-q,cy-q,capZ],[cx+q,cy-q,capZ],[cx+q,cy+q,capZ],[cx-q,cy+q,capZ]];
+  const cap=[[cx-h,cy-h,capZ],[cx+h,cy-h,capZ],[cx+h,cy+h,capZ],[cx-h,cy+h,capZ]];
+  for(let i=0;i<4;i++){
+   connect(corners[i],crown[i],.065,0xffbc40);
+   connect(crown[i],crown[(i+1)%4],.10,0xffbc40);
+   connect(cap[i],cap[(i+1)%4],.075,0x71d4ee);
+   connect(cap[i],apex,.06,0x71d4ee);
+  }
+  panel(cx-h,cx-q,cy-h,cy+h,material,capZ);
+  panel(cx+q,cx+h,cy-h,cy+h,material,capZ);
+  panel(cx-q,cx+q,cy-h,cy-q,material,capZ);
+  panel(cx-q,cx+q,cy+q,cy+h,material,capZ);
+ }
  const outer=[[x-half,y-half,z],[x+half,y-half,z],[x+half,y+half,z],[x-half,y+half,z],[x-half,y-half,z]].map(v=>new THREE.Vector3(...fromTermodelPoint(v)));
  const outline=new THREE.Line(new THREE.BufferGeometry().setFromPoints(outer),new THREE.LineBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));outline.renderOrder=206;constructionPhase3Group.add(outline);
 }
-document.getElementById('constructionStudy').onclick=()=>{if(constructionPhase===0)setConstructionStudy(true,2);else if(constructionPhase===2)setConstructionStudy(true,3);else setConstructionStudy(false);};
+function frameUpperConstruction(){
+ const m=currentData?.metadata?.provisionalConstructionSection,a=currentData?.metadata?.pyramidAxisStudy?.apexXYZ;if(!m?.phase3||!a)return;
+ const o=m.phase3.opening,low=currentData.metadata.kingChamberStudy.connectionStudy.z;
+ const box=new THREE.Box3();
+ for(const x of [Math.min(o.northX,a[0]-2.5),Math.max(o.southX,a[0]+2.5)])for(const y of [Math.min(o.westY,a[1]-2.5),Math.max(o.eastY,a[1]+2.5)])for(const z of [low,a[2]])box.expandByPoint(new THREE.Vector3(...fromTermodelPoint([x,y,z])));
+ const target=box.getCenter(new THREE.Vector3()),D=new THREE.Vector3(1.2,.30,1.25).normalize(),right=new THREE.Vector3(0,1,0).cross(D).normalize(),up=D.clone().cross(right).normalize();
+ const tanV=Math.tan(THREE.MathUtils.degToRad(camera.fov)/2),tanH=tanV*Math.max(camera.aspect,.1);let distance=0;
+ for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){
+  const v=new THREE.Vector3(x,y,z).sub(target);distance=Math.max(distance,v.dot(D)+1.08*Math.max(Math.abs(v.dot(right))/tanH,Math.abs(v.dot(up))/tanV));
+ }
+ controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
+ controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().addScaledVector(D,distance));camera.updateProjectionMatrix();controls.update();
+}
+document.getElementById('constructionStudy').onclick=()=>{if(constructionPhase===0)setConstructionStudy(true,2);else if(constructionPhase===2){setConstructionStudy(true,3);frameUpperConstruction();}else setConstructionStudy(false);};
 
 function setKingStudy(show){kingStudyGroup.visible=!!show;document.getElementById('kingStudy')?.setAttribute('aria-pressed',String(!!show));}
 function buildKingStudy(data){
