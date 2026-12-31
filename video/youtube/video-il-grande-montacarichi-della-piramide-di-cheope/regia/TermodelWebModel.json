@@ -1436,7 +1436,16 @@
       "sideM": 132.76930895695477,
       "baseSideM": 230.3,
       "originalHeightM": 146.59,
-      "note": "Piano geometrico della sezione ideale originaria, non superficie archeologicamente rilevata né ricostruzione delle murature. Quota provvisoria di studio all'appoggio dei lastroni inclinati."
+      "note": "Piano geometrico della sezione ideale originaria, non superficie archeologicamente rilevata né ricostruzione delle murature. Quota provvisoria di studio all'appoggio dei lastroni inclinati.",
+      "opening": {
+        "northX": 40.50096679163226,
+        "southX": 54.09052,
+        "westY": -9.23538,
+        "eastY": 1.249740000000001,
+        "lengthNSM": 13.58955320836774,
+        "widthEWM": 10.48512,
+        "note": "Foro ipotetico in proiezione verticale esatta dell'unione dei due pavimenti di studio, per indicazione di Diego; inclusi vano laterale e spazio di raccordo, non una cavità rilevata."
+      }
     }
   },
   "primitives": [

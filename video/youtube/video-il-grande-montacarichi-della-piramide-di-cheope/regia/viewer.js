@@ -30,9 +30,22 @@ function setConstructionStudy(show){setAxisStudy(show);setKingStudy(show);constr
 function buildConstructionSection(data){
  const m=data.metadata?.provisionalConstructionSection;if(!m)return;
  const [x,y]=m.centerXY,z=m.localZ,half=m.sideM/2;
- const g=new THREE.PlaneGeometry(m.sideM,m.sideM);
- const slab=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:0x82c4d6,transparent:true,opacity:.11,side:THREE.DoubleSide,depthWrite:false}));
- slab.rotation.x=-Math.PI/2;slab.position.set(...fromTermodelPoint([x,y,z]));constructionSectionGroup.add(slab);
+ const mat=new THREE.MeshBasicMaterial({color:0x82c4d6,transparent:true,opacity:.11,side:THREE.DoubleSide,depthWrite:false});
+ function panel(x0,x1,y0,y1){
+  if(x1<=x0||y1<=y0)return;
+  const slab=new THREE.Mesh(new THREE.PlaneGeometry(x1-x0,y1-y0),mat);
+  slab.rotation.x=-Math.PI/2;slab.position.set(...fromTermodelPoint([(x0+x1)/2,(y0+y1)/2,z]));constructionSectionGroup.add(slab);
+ }
+ const o=m.opening;
+ if(o){
+  panel(x-half,o.northX,y-half,y+half);panel(o.southX,x+half,y-half,y+half);
+  panel(o.northX,o.southX,y-half,o.westY);panel(o.northX,o.southX,o.eastY,y+half);
+  const corners=[[o.northX,o.westY,z],[o.southX,o.westY,z],[o.southX,o.eastY,z],[o.northX,o.eastY,z]].map(p=>new THREE.Vector3(...fromTermodelPoint(p)));
+  const rimMat=new THREE.MeshBasicMaterial({color:0xffbc40,depthTest:false,depthWrite:false});
+  for(let i=0;i<4;i++){const a=corners[i],b=corners[(i+1)%4],dir=b.clone().sub(a);const length=dir.length();
+   const edge=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,length,12),rimMat);edge.position.copy(a.clone().lerp(b,.5));edge.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir.normalize());edge.renderOrder=212;constructionSectionGroup.add(edge);
+  }
+ }else panel(x-half,x+half,y-half,y+half);
  const outlinePoints=[[x-half,y-half,z],[x+half,y-half,z],[x+half,y+half,z],[x-half,y+half,z],[x-half,y-half,z]].map(p=>new THREE.Vector3(...fromTermodelPoint(p)));
  const outline=new THREE.Line(new THREE.BufferGeometry().setFromPoints(outlinePoints),new THREE.LineBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));outline.renderOrder=206;constructionSectionGroup.add(outline);
  const marker=new THREE.Mesh(new THREE.SphereGeometry(.35,16,10),new THREE.MeshBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));marker.position.set(...fromTermodelPoint([x,y,z]));marker.renderOrder=212;constructionSectionGroup.add(marker);
