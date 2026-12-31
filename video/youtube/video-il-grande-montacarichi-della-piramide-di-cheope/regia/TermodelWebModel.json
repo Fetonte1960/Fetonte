@@ -1652,6 +1652,62 @@
         },
         "note": "Fase ipotetica dopo la costruzione/chiusura dello Zed. La porzione sopra Camera del Re è chiusa, il deposito rappresentativo è rimosso; resta libero il solo vano corrispondente al piano di raccordo. Non viene modellata la struttura interna dello Zed."
       }
+    },
+    "subterraneanStudy": {
+      "source": "Petrie, The Pyramids and Temples of Gizeh, Chapter II, subterranean chambers (table and summary): https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/petrie_gizeh.pdf#page=31 ; Maragioglio-Rinaldi IV pp. 30–31, tav.4; Edgar 1910 p.163.",
+      "chamber": {
+        "northX": 41.466719999999995,
+        "southX": 49.747119999999995,
+        "westYN": -12.86504,
+        "westYS": -12.964099999999998,
+        "eastYN": 1.19386,
+        "eastYS": 1.1100400000000006,
+        "roofZ": -48.9124,
+        "eastFloorZ": -52.468399999999995,
+        "deepFloorZ": -53.941599999999994,
+        "maxWestRockZ": -49.166399999999996,
+        "note": "Perimetro e quote principali rilevate; profilo irregolare del pavimento illustrativo, non scansione. Dislivelli e rilievo occidentale da Petrie."
+      },
+      "northPassage": {
+        "startXYZ": [
+          32.98475,
+          0.79,
+          -51.85745
+        ],
+        "endX": 41.466719999999995,
+        "widthM": 0.83,
+        "roofZ": -51.0968,
+        "floorZ": -52.0068,
+        "measuredLengthM": 8.7884,
+        "modelLengthM": 8.481969999999997,
+        "note": "Raccordo con discendente nominale esistente: la lunghezza in pianta risulta circa 0,31 m minore della misura di Petrie; breve transizione di quota, senza spostare il discendente approvato."
+      },
+      "sideRecess": {
+        "northX": 38.21552,
+        "southX": 40.06972,
+        "depthM": 1.778,
+        "heightM": 1.12,
+        "note": "Recesso occidentale K del corridoio inferiore."
+      },
+      "blindPassage": {
+        "startX": 49.747119999999995,
+        "endX": 66.15552,
+        "widthM": 0.75,
+        "roofZ": -52.2652,
+        "floorZ": -53.0252,
+        "endRoofZ": -52.1636,
+        "endCenterY": 0.5385400000000011,
+        "note": "Lunghezza 646 in ~16,41 m; restringimento da 29,5 a 26,0 in e lieve doppio gomito, fondo cieco. Profilo minore schematico."
+      },
+      "ancientPit": {
+        "centerX": 46.020939999999996,
+        "centerY": -2.40614,
+        "upperSideM": 1.9812,
+        "upperDepthM": 2.1336,
+        "lowerSideM": 1.3716000000000002,
+        "lowerDepthM": 1.0668,
+        "note": "Edgar 1910 p.163: pozzo quadrato ruotato quasi 45°, stadio minore decentrato verso nord; posizione in pianta schematica nel settore orientale, da affinare su tav.4. Non modellato lo scavo moderno di Perring/Vyse."
+      }
     }
   },
   "primitives": [

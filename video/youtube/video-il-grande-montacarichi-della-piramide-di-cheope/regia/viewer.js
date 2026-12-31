@@ -23,6 +23,7 @@ scene.add(light);
 const modelGroup=new THREE.Group(),edgeGroup=new THREE.Group();
 scene.add(modelGroup,edgeGroup);
 let floor=null,homeView=null,currentData=null;
+const subterraneanGroup=new THREE.Group();scene.add(subterraneanGroup);subterraneanGroup.visible=false;
 const axisStudyGroup=new THREE.Group();scene.add(axisStudyGroup);axisStudyGroup.visible=false;
 const kingStudyGroup=new THREE.Group();scene.add(kingStudyGroup);kingStudyGroup.visible=false;
 const constructionSectionGroup=new THREE.Group(),constructionPhase3Group=new THREE.Group(),constructionPhase1Group=new THREE.Group();scene.add(constructionSectionGroup,constructionPhase3Group,constructionPhase1Group);constructionSectionGroup.visible=false;constructionPhase3Group.visible=false;constructionPhase1Group.visible=false;
@@ -261,6 +262,81 @@ function buildAxisStudy(data){
 }
 
 
+function setSubterranean(show){subterraneanGroup.visible=!!show;document.getElementById('subterranean')?.setAttribute('aria-pressed',String(!!show));}
+function buildSubterranean(data){
+ const m=data.metadata?.subterraneanStudy;if(!m)return;
+ const c=m.chamber,p=m.northPassage,b=m.blindPassage,k=m.sideRecess,q=m.ancientPit;
+ const wall=new THREE.MeshStandardMaterial({color:0xc5ad84,side:THREE.DoubleSide,transparent:true,opacity:.38,roughness:1,depthWrite:false});
+ const stone=new THREE.MeshStandardMaterial({color:0xb6a184,side:THREE.DoubleSide,roughness:1});
+ const lid=new THREE.MeshStandardMaterial({color:0xc5ad84,side:THREE.DoubleSide,transparent:true,opacity:.13,roughness:1,depthWrite:false});
+ const edge=new THREE.LineBasicMaterial({color:0xd8c3a0,transparent:true,opacity:.6});
+ function surface(v,mat,outline=true){
+  const g=new THREE.BufferGeometry(),xyz=v.flatMap(a=>fromTermodelPoint(a));g.setAttribute('position',new THREE.Float32BufferAttribute(xyz,3));
+  const ind=[];for(let i=1;i<v.length-1;i++)ind.push(0,i,i+1);g.setIndex(ind);g.computeVertexNormals();subterraneanGroup.add(new THREE.Mesh(g,mat));
+  if(outline)subterraneanGroup.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(v.map(a=>new THREE.Vector3(...fromTermodelPoint(a)))),edge));
+ }
+ const x0=c.northX,x1=c.southX,ye0=c.eastYN,ye1=c.eastYS,yw0=c.westYN,yw1=c.westYS,r=c.roofZ,f=c.eastFloorZ;
+ const northDoor=[ye0-p.widthM,ye0],southDoor=[ye1-b.widthM,ye1];
+ // Pareti con aperture reali nelle relative posizioni; tetto trasparente.
+ surface([[x0,yw0,f],[x0,northDoor[0],f],[x0,northDoor[0],r],[x0,yw0,r]],wall);
+ surface([[x0,northDoor[0],p.roofZ],[x0,ye0,p.roofZ],[x0,ye0,r],[x0,northDoor[0],r]],wall);
+ surface([[x0,northDoor[0],f],[x0,ye0,f],[x0,ye0,p.floorZ],[x0,northDoor[0],p.floorZ]],wall);
+ surface([[x1,yw1,b.floorZ],[x1,southDoor[0],b.floorZ],[x1,southDoor[0],r],[x1,yw1,r]],wall);
+ surface([[x1,southDoor[0],b.roofZ],[x1,ye1,b.roofZ],[x1,ye1,r],[x1,southDoor[0],r]],wall);
+ surface([[x0,ye0,f],[x1,ye1,b.floorZ],[x1,ye1,r],[x0,ye0,r]],wall);
+ surface([[x0,yw0,f],[x1,yw1,f],[x1,yw1,r],[x0,yw0,r]],wall);
+ surface([[x0,yw0,r],[x1,yw1,r],[x1,ye1,r],[x0,ye0,r]],lid);
+ // Pavimento orientale e pozzo: foro a losanga sulla parte bassa, profilo occidentale a rocce residue.
+ const split=(Math.min(ye0,ye1)+Math.max(yw0,yw1))/2;
+ const diamond=(cx,cy,side,z)=>{const a=side/Math.sqrt(2);return [[cx-a,cy,z],[cx,cy-a,z],[cx+a,cy,z],[cx,cy+a,z]];};
+ const pitTop=diamond(q.centerX,q.centerY,q.upperSideM,f),pitBottom=diamond(q.centerX,q.centerY,q.upperSideM,f-q.upperDepthM);
+ const eastContour=[[x0,split,f],[x1,split,f],[x1,ye1,f],[x0,ye0,f]];
+ function polygonHole(outer,hole,z,mat){
+  const O=outer.map(v=>new THREE.Vector2(v[0],v[1])),H=hole.map(v=>new THREE.Vector2(v[0],v[1])),idx=THREE.ShapeUtils.triangulateShape(O,[H]),v=[...outer,...hole];
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v.flatMap(a=>fromTermodelPoint([a[0],a[1],z])),3));g.setIndex(idx.flat());g.computeVertexNormals();subterraneanGroup.add(new THREE.Mesh(g,mat));
+ }
+ polygonHole(eastContour,pitTop,f,stone);
+ const lowerX=q.centerX-(q.upperSideM-q.lowerSideM)/Math.sqrt(2),deep=f-q.upperDepthM-q.lowerDepthM;
+ const pitSmall=diamond(lowerX,q.centerY,q.lowerSideM,f-q.upperDepthM),pitDeep=diamond(lowerX,q.centerY,q.lowerSideM,deep);
+ for(let i=0;i<4;i++){const j=(i+1)%4;surface([pitTop[i],pitTop[j],pitBottom[j],pitBottom[i]],wall);surface([pitSmall[i],pitSmall[j],pitDeep[j],pitDeep[i]],wall);}
+ // Due lati della sezione minore coincidono con quelli originari: la risega occupa soltanto il lato sud.
+ surface([pitBottom[1],pitBottom[2],pitSmall[2],pitSmall[1]],stone);
+ surface([pitBottom[2],pitBottom[3],pitSmall[3],pitSmall[2]],stone);surface(pitDeep,stone);
+ const rows=7,cols=8;const grid=[];
+ for(let i=0;i<=rows;i++){const u=i/rows,x=x0+(x1-x0)*u,ww=yw0+(yw1-yw0)*u;
+  const row=[];for(let j=0;j<=cols;j++){const t=j/cols,y=split+(ww-split)*t;const ridge=t===0?0:(r-f-.25)*Math.pow(t,.8)*(.47+.53*Math.abs(Math.sin(2.9*i+1.3*j)));row.push([x,y,f+ridge]);}grid.push(row);}
+ for(let i=0;i<rows;i++)for(let j=0;j<cols;j++){surface([grid[i][j],grid[i+1][j],grid[i+1][j+1]],stone,false);surface([grid[i][j],grid[i+1][j+1],grid[i][j+1]],stone,false);}
+ // Corridoio orizzontale inferiore e rientranza K.
+ const start=p.startXYZ[0],yHi=ye0,yLo=yHi-p.widthM;
+ const qN=p.startXYZ[2],join=Math.min(start+.53,k.northX);
+ surface([[start,yLo,qN],[start,yHi,qN],[join,yHi,p.floorZ],[join,yLo,p.floorZ]],stone);
+ surface([[join,yLo,p.floorZ],[join,yHi,p.floorZ],[x0,yHi,p.floorZ],[x0,yLo,p.floorZ]],stone);
+ surface([[start,yHi,qN],[x0,yHi,p.floorZ],[x0,yHi,p.roofZ],[join,yHi,p.roofZ]],wall);
+ surface([[start,yLo,qN],[k.northX,yLo,p.floorZ],[k.northX,yLo,p.roofZ],[join,yLo,p.roofZ]],wall);
+ surface([[k.southX,yLo,p.floorZ],[x0,yLo,p.floorZ],[x0,yLo,p.roofZ],[k.southX,yLo,p.roofZ]],wall);
+ surface([[join,yLo,p.roofZ],[join,yHi,p.roofZ],[x0,yHi,p.roofZ],[x0,yLo,p.roofZ]],lid);
+ const kr=p.floorZ+k.heightM,kw=yLo-k.depthM;
+ surface([[k.northX,yLo,p.floorZ],[k.southX,yLo,p.floorZ],[k.southX,kw,p.floorZ],[k.northX,kw,p.floorZ]],stone);
+ surface([[k.northX,yLo,p.floorZ],[k.northX,kw,p.floorZ],[k.northX,kw,kr],[k.northX,yLo,kr]],wall);
+ surface([[k.southX,yLo,p.floorZ],[k.southX,kw,p.floorZ],[k.southX,kw,kr],[k.southX,yLo,kr]],wall);
+ surface([[k.northX,kw,p.floorZ],[k.southX,kw,p.floorZ],[k.southX,kw,kr],[k.northX,kw,kr]],wall);
+ surface([[k.northX,yLo,kr],[k.southX,yLo,kr],[k.southX,kw,kr],[k.northX,kw,kr]],lid);
+ // Cunicolo meridionale cieco: sezione progressivamente irregolare, piccolo doppio gomito.
+ const bc0=ye1-b.widthM/2,bl=b.endX-b.startX;
+ const section=(x,y,w,z)=>[[x,y-w/2,z-.76],[x,y+w/2,z-.76],[x,y+w/2,z],[x,y-w/2,z]];
+ const sections=[section(b.startX,bc0,b.widthM,b.roofZ),section(b.startX+bl*.55,bc0,.74,b.roofZ+.025),section(b.startX+bl*.65,b.endCenterY,.72,b.roofZ+.06),section(b.endX,b.endCenterY,.66,b.endRoofZ)];
+ for(let i=0;i<sections.length-1;i++)for(let j=0;j<4;j++){const n=(j+1)%4;surface([sections[i][j],sections[i][n],sections[i+1][n],sections[i+1][j]],j===0?stone:j===2?lid:wall);}
+ surface(sections.at(-1),stone);
+ setSubterranean(false);
+}
+document.getElementById('subterranean').onclick=()=>{
+ if(subterraneanGroup.visible){setSubterranean(false);if(floor)floor.visible=true;return;}
+ restoreAll();setConstructionStudy(false);setSubterranean(true);if(floor)floor.visible=false;stopOrbit();
+ const m=currentData?.metadata?.subterraneanStudy;if(!m)return;
+ const c=m.chamber,p=m.northPassage,b=m.blindPassage;
+ const target=new THREE.Vector3(...fromTermodelPoint([(p.startXYZ[0]+b.endX)/2,(c.westYN+c.eastYN)/2,c.eastFloorZ]));
+ controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-23,29,39)));camera.updateProjectionMatrix();controls.update();
+};
 function primitiveFilterData(primitive){return {id:primitive.id||'',tipo:primitive.tipo||''};}
 function fromTermodelPoint(vertex) {
   // Termodel/Helix usa Z-up. Three.js usa Y-up.
@@ -412,6 +488,7 @@ function renderModelData(data){
   buildAxisStudy(data);
   buildKingStudy(data);
   buildConstructionSection(data);
+  buildSubterranean(data);
   setTransferDemo(false);
   setEnvelope(false);
   fitView();
@@ -452,7 +529,7 @@ function setTransferDemo(value){
   else if(value&&(id.startsWith('MECC-AS-CASSONE-')||id==='MECC-GG-FUNE-TRAZIONE'||id==='MECC-AS-FUNE-RECUPERO'))mesh.visible=false;
  }
 }
-function restoreAll(){for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setTransferDemo(false);setEnvelope(false);setLock(lockVisible);setFace(faceVisible);if(floor)floor.visible=true;}
+function restoreAll(){setSubterranean(false);for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setTransferDemo(false);setEnvelope(false);setLock(lockVisible);setFace(faceVisible);if(floor)floor.visible=true;}
 document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
 document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
 document.getElementById('junction').onclick=()=>{
@@ -655,7 +732,7 @@ function applyCue(index){
  document.body.dataset.cueName=cue.name;
 }
 function setPresentation(value,startIndex=0){
- chapterStartIndex=null;chapterWaiting=false;setConstructionStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
+ chapterStartIndex=null;chapterWaiting=false;setSubterranean(false);setConstructionStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
  else{if(cues[cueIndex]?.transferDemo)restoreAll();setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }
