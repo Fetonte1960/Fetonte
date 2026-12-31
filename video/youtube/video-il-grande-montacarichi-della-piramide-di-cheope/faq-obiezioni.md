@@ -26,7 +26,9 @@ Fonti: [Maragioglio–Rinaldi IV](https://gizamedia.rc.fas.harvard.edu/images/MF
 
 **Riscontro da verificare:** modalità di posa tardiva dei tre blocchi, passaggio dalla Grande Galleria verso l'ascendente, posizione degli arresti e successione delle chiusure. Perché granito invece di calcare resta una questione accessoria da approfondire.
 
-**Stato:** funzione finale di chiusura proposta; verifica di sequenza aperta.
+**Elemento critico riconosciuto da Diego:** la presenza fisica di tre blocchi di granito, di dimensioni compatibili con l'ascendente, offre un possibile indizio favorevole alla soluzione dei contrappesi litici rispetto a quella dei cassoni riempibili d'acqua. Non escludere un uso precedente dei blocchi come masse mobili poi destinate alla chiusura. In Houdin ([The Big Void, p.70 e nota 306](https://rolandkeller.org/download/the_big_void_en_v2.pdf#page=72)) le tre masse sono effettivamente considerate parte della configurazione del contrappeso. Distinguere però questi tappi dalle altre lastre di granito forate rinvenute nel discendente e presso la piramide, che [Scheuring 2025](https://doi.org/10.1038/s40494-025-02018-w) propone esplicitamente come contrappesi. Confrontare tracce di usura, geometria e modalità di movimentazione/recupero, senza attribuire automaticamente ai tappi la funzione delle lastre forate. La chiusura post-cantiere comune alle due letture non decide da sola il materiale della zavorra.
+
+**Stato:** obiezione critica aperta; possibile vantaggio documentale del modello litico da vagliare.
 
 ## 03. Gradino nel corridoio della Camera della Regina
 
