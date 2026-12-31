@@ -25,11 +25,11 @@ scene.add(modelGroup,edgeGroup);
 let floor=null,homeView=null,currentData=null;
 const axisStudyGroup=new THREE.Group();scene.add(axisStudyGroup);axisStudyGroup.visible=false;
 const kingStudyGroup=new THREE.Group();scene.add(kingStudyGroup);kingStudyGroup.visible=false;
-const constructionSectionGroup=new THREE.Group(),constructionPhase3Group=new THREE.Group();scene.add(constructionSectionGroup,constructionPhase3Group);constructionSectionGroup.visible=false;constructionPhase3Group.visible=false;
-let constructionPhase=0;
+const constructionSectionGroup=new THREE.Group(),constructionPhase3Group=new THREE.Group(),constructionPhase1Group=new THREE.Group();scene.add(constructionSectionGroup,constructionPhase3Group,constructionPhase1Group);constructionSectionGroup.visible=false;constructionPhase3Group.visible=false;constructionPhase1Group.visible=false;
+let constructionPhase=0,constructionStartPose=null;
 function setConstructionStudy(show,phase=2){
  constructionPhase=show?phase:0;setAxisStudy(show);setKingStudy(show);
- constructionSectionGroup.visible=constructionPhase===2;constructionPhase3Group.visible=constructionPhase===3;
+ constructionSectionGroup.visible=constructionPhase===2;constructionPhase3Group.visible=constructionPhase===3;constructionPhase1Group.visible=constructionPhase===1;
  const bt=document.getElementById('constructionStudy');if(bt){bt.setAttribute('aria-pressed',String(!!show));bt.textContent=show?'Cantiere provvisorio · Fase '+phase:'Cantiere provvisorio';}
 }
 function buildConstructionSection(data){
@@ -72,8 +72,32 @@ function buildConstructionSection(data){
   const edges=new THREE.LineSegments(new THREE.EdgesGeometry(geometry),new THREE.LineBasicMaterial({color:0x49332b}));edges.position.copy(beam.position);constructionSectionGroup.add(edges);
  }
 
+ buildConstructionPhase1(data);
  buildConstructionPhase3(data);
  setConstructionStudy(false);
+}
+function buildConstructionPhase1(data){
+ const p=data.metadata?.kingChamberStudy?.interiorFloor;if(!p)return;
+ const x0=p.northX,x1=p.southX,y0=p.westY,y1=p.eastY,z=p.z;
+ // Ingombro interno noto; spessore grafico soltanto. Altezza nominale agli imbocchi dei condotti.
+ const h=1.10,t=.12,water=.85;
+ const stone=new THREE.MeshStandardMaterial({color:0xb36f60,transparent:true,opacity:.75,roughness:.82});
+ const edgeMat=new THREE.LineBasicMaterial({color:0xd9a095,depthTest:false,depthWrite:false,transparent:true,opacity:.65});
+ function wall(xa,xb,ya,yb){
+  const geometry=new THREE.BoxGeometry(xb-xa,h,yb-ya);
+  const mesh=new THREE.Mesh(geometry,stone);mesh.position.set(...fromTermodelPoint([(xa+xb)/2,(ya+yb)/2,z+h/2]));constructionPhase1Group.add(mesh);
+  const edge=new THREE.LineSegments(new THREE.EdgesGeometry(geometry),edgeMat);edge.position.copy(mesh.position);edge.renderOrder=206;constructionPhase1Group.add(edge);
+ }
+ wall(x0-t,x0,y0-t,y1+t);wall(x1,x1+t,y0-t,y1+t);wall(x0,x1,y0-t,y0);wall(x0,x1,y1,y1+t);
+ const fluid=new THREE.Mesh(new THREE.BoxGeometry(x1-x0,water,y1-y0),new THREE.MeshBasicMaterial({color:0x26b8ed,transparent:true,opacity:.34,depthWrite:false}));fluid.position.set(...fromTermodelPoint([(x0+x1)/2,(y0+y1)/2,z+water/2]));constructionPhase1Group.add(fluid);
+ const surface=new THREE.Mesh(new THREE.PlaneGeometry(x1-x0,y1-y0),new THREE.MeshBasicMaterial({color:0x49c7f5,transparent:true,opacity:.62,side:THREE.DoubleSide,depthWrite:false}));surface.rotation.x=-Math.PI/2;surface.position.set(...fromTermodelPoint([(x0+x1)/2,(y0+y1)/2,z+water]));surface.renderOrder=204;constructionPhase1Group.add(surface);
+}
+function frameKingBasin(){
+ const p=currentData?.metadata?.kingChamberStudy?.interiorFloor;if(!p)return;
+ constructionStartPose={position:camera.position.clone(),target:controls.target.clone()};
+ const target=new THREE.Vector3(...fromTermodelPoint([(p.northX+p.southX)/2-2,(p.westY+p.eastY)/2,p.z-1]));
+ controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
+ controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-15,13,18)));camera.updateProjectionMatrix();controls.update();
 }
 function buildConstructionPhase3(data){
  const m=data.metadata?.provisionalConstructionSection,p=m?.phase3,k=data.metadata?.kingChamberStudy;if(!p||!k)return;
@@ -120,7 +144,12 @@ function frameUpperConstruction(){
  controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
  controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().addScaledVector(D,distance));camera.updateProjectionMatrix();controls.update();
 }
-document.getElementById('constructionStudy').onclick=()=>{if(constructionPhase===0)setConstructionStudy(true,2);else if(constructionPhase===2){setConstructionStudy(true,3);frameUpperConstruction();}else setConstructionStudy(false);};
+document.getElementById('constructionStudy').onclick=()=>{
+ if(constructionPhase===0){setConstructionStudy(true,1);frameKingBasin();}
+ else if(constructionPhase===1){setConstructionStudy(true,2);if(constructionStartPose){camera.position.copy(constructionStartPose.position);controls.target.copy(constructionStartPose.target);controls.update();constructionStartPose=null;}}
+ else if(constructionPhase===2){setConstructionStudy(true,3);frameUpperConstruction();}
+ else setConstructionStudy(false);
+};
 
 function setKingStudy(show){kingStudyGroup.visible=!!show;document.getElementById('kingStudy')?.setAttribute('aria-pressed',String(!!show));}
 function buildKingStudy(data){
