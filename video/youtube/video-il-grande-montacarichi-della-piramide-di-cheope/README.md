@@ -95,3 +95,5 @@ La [regia](https://fetonte.it/video/youtube/video-il-grande-montacarichi-della-p
 
 
 **Aggiunta geometrica del discendente:** Maragioglio–Rinaldi IV pp.26–29, tavv.2/4: 105,34 m (Edgar), pendenza 26°18′10″, raccordo teorico con ascendente a 28,21 m dall'ingresso originario, sezione nominale 1,05×1,20 m. Il modello include l'inviluppo del cunicolo discendente. Il copione su ascendente/discendente è approvato. Il 31 dicembre sono state aggiunte la camera sotterranea, i corridoi inferiori e il pozzo antico; vedi il registro dei ragionamenti e la regia per geometria e comandi.
+
+**Stress test pubblico in preparazione:** [FAQ e obiezioni al modello](faq-obiezioni.md), dialogo domanda per domanda con risposte di Diego e verifiche aperte.
