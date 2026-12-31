@@ -91,6 +91,13 @@ function buildConstructionPhase1(data){
  const cy=.70,passHalf=.525;
  wall(x0-t,x0,y0-t,cy-passHalf);wall(x0-t,x0,cy+passHalf,y1+t);wall(x1,x1+t,y0-t,y1+t);wall(x0,x1,y0-t,y0);wall(x0,x1,y1,y1+t);
  buildPortcullisStudy(data,constructionPhase1Group,cy);
+ // Quota di manovra ipotetica sopra l'Anticamera (altezza rilevata nominale 3,79 m).
+ // Impronta esattamente uguale al piano giallo di raccordo sottostante.
+ const work=data.metadata.kingChamberStudy.connectionStudy,level=z+4.00;
+ const workPlane=new THREE.Mesh(new THREE.PlaneGeometry(work.southX-work.northX,work.eastY-work.westY),new THREE.MeshBasicMaterial({color:0x9de5a8,transparent:true,opacity:.22,side:THREE.DoubleSide,depthWrite:false}));
+ workPlane.rotation.x=-Math.PI/2;workPlane.position.set(...fromTermodelPoint([(work.northX+work.southX)/2,(work.westY+work.eastY)/2,level]));workPlane.renderOrder=203;constructionPhase1Group.add(workPlane);
+ const workCorners=[[work.northX,work.westY,level],[work.southX,work.westY,level],[work.southX,work.eastY,level],[work.northX,work.eastY,level],[work.northX,work.westY,level]].map(a=>new THREE.Vector3(...fromTermodelPoint(a)));
+ const workRim=new THREE.Line(new THREE.BufferGeometry().setFromPoints(workCorners),new THREE.LineBasicMaterial({color:0xa8f3a5,depthTest:false,depthWrite:false}));workRim.renderOrder=213;constructionPhase1Group.add(workRim);
  const fluid=new THREE.Mesh(new THREE.BoxGeometry(x1-x0,water,y1-y0),new THREE.MeshBasicMaterial({color:0x26b8ed,transparent:true,opacity:.34,depthWrite:false}));fluid.position.set(...fromTermodelPoint([(x0+x1)/2,(y0+y1)/2,z+water/2]));constructionPhase1Group.add(fluid);
  const surface=new THREE.Mesh(new THREE.PlaneGeometry(x1-x0,y1-y0),new THREE.MeshBasicMaterial({color:0x49c7f5,transparent:true,opacity:.62,side:THREE.DoubleSide,depthWrite:false}));surface.rotation.x=-Math.PI/2;surface.position.set(...fromTermodelPoint([(x0+x1)/2,(y0+y1)/2,z+water]));surface.renderOrder=204;constructionPhase1Group.add(surface);
 }
