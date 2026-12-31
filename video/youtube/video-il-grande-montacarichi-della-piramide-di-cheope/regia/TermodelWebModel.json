@@ -1632,6 +1632,24 @@
           }
         ],
         "note": "Deposito temporaneo ipotetico in superficie, prima della costruzione dello Zed dal basso: 12 travi di granito esemplificative e due elementi rappresentativi delle due falde (la copertura reale è fatta di più travi, non due soli monoliti). Sezioni: granito come modello 62 t già presente; calcare nominale, non rilievo. Il numero e la disposizione sono illustrativi e non dimostrano capacità/portata del piano. In fase successiva calate nel vano; nessuna animazione né nuova regia."
+      },
+      "phase3": {
+        "opening": {
+          "northX": 40.50096679163226,
+          "southX": 48.84796,
+          "westY": -9.23538,
+          "eastY": 1.249740000000001,
+          "lengthNSM": 8.346993208367742,
+          "widthEWM": 10.48512
+        },
+        "closedFootprint": {
+          "northX": 48.84796,
+          "southX": 54.09052,
+          "westY": -9.23538,
+          "eastY": 1.249740000000001,
+          "z": 20.900770000000005
+        },
+        "note": "Fase ipotetica dopo la costruzione/chiusura dello Zed. La porzione sopra Camera del Re è chiusa, il deposito rappresentativo è rimosso; resta libero il solo vano corrispondente al piano di raccordo. Non viene modellata la struttura interna dello Zed."
       }
     }
   },
