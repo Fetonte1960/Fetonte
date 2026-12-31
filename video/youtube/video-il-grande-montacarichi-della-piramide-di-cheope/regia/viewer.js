@@ -23,7 +23,7 @@ scene.add(light);
 const modelGroup=new THREE.Group(),edgeGroup=new THREE.Group();
 scene.add(modelGroup,edgeGroup);
 let floor=null,homeView=null,currentData=null;
-const subterraneanGroup=new THREE.Group();scene.add(subterraneanGroup);subterraneanGroup.visible=false;
+const subterraneanGroup=new THREE.Group();scene.add(subterraneanGroup);subterraneanGroup.visible=true;
 const axisStudyGroup=new THREE.Group();scene.add(axisStudyGroup);axisStudyGroup.visible=false;
 const kingStudyGroup=new THREE.Group();scene.add(kingStudyGroup);kingStudyGroup.visible=false;
 const constructionSectionGroup=new THREE.Group(),constructionPhase3Group=new THREE.Group(),constructionPhase1Group=new THREE.Group();scene.add(constructionSectionGroup,constructionPhase3Group,constructionPhase1Group);constructionSectionGroup.visible=false;constructionPhase3Group.visible=false;constructionPhase1Group.visible=false;
@@ -327,10 +327,9 @@ function buildSubterranean(data){
  const sections=[section(b.startX,bc0,b.widthM,b.roofZ),section(b.startX+bl*.55,bc0,.74,b.roofZ+.025),section(b.startX+bl*.65,b.endCenterY,.72,b.roofZ+.06),section(b.endX,b.endCenterY,.66,b.endRoofZ)];
  for(let i=0;i<sections.length-1;i++)for(let j=0;j<4;j++){const n=(j+1)%4;surface([sections[i][j],sections[i][n],sections[i+1][n],sections[i+1][j]],j===0?stone:j===2?lid:wall);}
  surface(sections.at(-1),stone);
- setSubterranean(false);
+ setSubterranean(true);
 }
 document.getElementById('subterranean').onclick=()=>{
- if(subterraneanGroup.visible){setSubterranean(false);if(floor)floor.visible=true;return;}
  restoreAll();setConstructionStudy(false);setSubterranean(true);if(floor)floor.visible=false;stopOrbit();
  const m=currentData?.metadata?.subterraneanStudy;if(!m)return;
  const c=m.chamber,p=m.northPassage,b=m.blindPassage;
@@ -423,7 +422,7 @@ function updateFloor(box) {
 
   floor = new THREE.Mesh(
     new THREE.PlaneGeometry(floorSize, floorSize),
-    new THREE.MeshStandardMaterial({ color: 0xd3d3d3, roughness: 1 })
+    new THREE.MeshStandardMaterial({ color: 0xd3d3d3, roughness: 1, transparent:true, opacity:.18, depthWrite:false })
   );
   floor.rotation.x = -Math.PI / 2;
   // Coordinate Termodel: Z=quota verticale; Three.js usa Y verticale.
@@ -434,6 +433,7 @@ function updateFloor(box) {
 function fitView() {
   const box = new THREE.Box3();
   for(const obj of modelGroup.children){if((obj.userData.id||obj.userData.filter?.id)!=='REF-PIRAMIDE-FACCIA-NORD')box.union(new THREE.Box3().setFromObject(obj));}
+  if(subterraneanGroup.children.length)box.union(new THREE.Box3().setFromObject(subterraneanGroup));
   if (box.isEmpty()) return;
   updateFloor(box);
   // Il piano terreno resta visibile, ma non partecipa all'inquadratura del modello.
@@ -529,7 +529,7 @@ function setTransferDemo(value){
   else if(value&&(id.startsWith('MECC-AS-CASSONE-')||id==='MECC-GG-FUNE-TRAZIONE'||id==='MECC-AS-FUNE-RECUPERO'))mesh.visible=false;
  }
 }
-function restoreAll(){setSubterranean(false);for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setTransferDemo(false);setEnvelope(false);setLock(lockVisible);setFace(faceVisible);if(floor)floor.visible=true;}
+function restoreAll(){setSubterranean(true);for(const group of [modelGroup,edgeGroup])for(const mesh of group.children)mesh.visible=true;setTransferDemo(false);setEnvelope(false);setLock(lockVisible);setFace(faceVisible);if(floor)floor.visible=true;}
 document.getElementById('envelope').onclick=()=>setEnvelope(!envelopeVisible);
 document.getElementById('portal').onclick=()=>{const p=currentData?.metadata?.northFaceCorridor;if(!p)return;restoreAll();setEnvelope(true);controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');const [x,y,z]=p.portalCenterXYZ;const target=new THREE.Vector3(...fromTermodelPoint([x+3.0,y,z+1.3]));controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-8,7,9)));camera.near=.005;camera.updateProjectionMatrix();controls.update();};
 document.getElementById('junction').onclick=()=>{
@@ -732,7 +732,7 @@ function applyCue(index){
  document.body.dataset.cueName=cue.name;
 }
 function setPresentation(value,startIndex=0){
- chapterStartIndex=null;chapterWaiting=false;setSubterranean(false);setConstructionStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
+ chapterStartIndex=null;chapterWaiting=false;setSubterranean(true);setConstructionStudy(false);cancelCueTransition();presentationMode=value;if(floor){floor.material.transparent=!value;floor.material.opacity=value?1:.18;floor.material.depthWrite=!!value;floor.material.needsUpdate=true;}main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
  else{if(cues[cueIndex]?.transferDemo)restoreAll();setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }
