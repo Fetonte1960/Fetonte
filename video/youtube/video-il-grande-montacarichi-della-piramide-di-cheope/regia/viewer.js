@@ -88,14 +88,90 @@ function buildConstructionPhase1(data){
   const mesh=new THREE.Mesh(geometry,stone);mesh.position.set(...fromTermodelPoint([(xa+xb)/2,(ya+yb)/2,z+h/2]));constructionPhase1Group.add(mesh);
   const edge=new THREE.LineSegments(new THREE.EdgesGeometry(geometry),edgeMat);edge.position.copy(mesh.position);edge.renderOrder=206;constructionPhase1Group.add(edge);
  }
- wall(x0-t,x0,y0-t,y1+t);wall(x1,x1+t,y0-t,y1+t);wall(x0,x1,y0-t,y0);wall(x0,x1,y1,y1+t);
+ const cy=.70,passHalf=.525;
+ wall(x0-t,x0,y0-t,cy-passHalf);wall(x0-t,x0,cy+passHalf,y1+t);wall(x1,x1+t,y0-t,y1+t);wall(x0,x1,y0-t,y0);wall(x0,x1,y1,y1+t);
+ buildPortcullisStudy(data,constructionPhase1Group,cy);
  const fluid=new THREE.Mesh(new THREE.BoxGeometry(x1-x0,water,y1-y0),new THREE.MeshBasicMaterial({color:0x26b8ed,transparent:true,opacity:.34,depthWrite:false}));fluid.position.set(...fromTermodelPoint([(x0+x1)/2,(y0+y1)/2,z+water/2]));constructionPhase1Group.add(fluid);
  const surface=new THREE.Mesh(new THREE.PlaneGeometry(x1-x0,y1-y0),new THREE.MeshBasicMaterial({color:0x49c7f5,transparent:true,opacity:.62,side:THREE.DoubleSide,depthWrite:false}));surface.rotation.x=-Math.PI/2;surface.position.set(...fromTermodelPoint([(x0+x1)/2,(y0+y1)/2,z+water]));surface.renderOrder=204;constructionPhase1Group.add(surface);
+}
+function buildPortcullisStudy(data,group,cy){
+ const k=data.metadata.kingChamberStudy,axis=data.metadata.pyramidAxisStudy.centerXYZ[0],z=k.interiorFloor.z;
+ // Petrie §54: 113.7 e 229.8 pollici a sud dell'asse; M&R IV pp. 45–48.
+ const n=axis+113.7*.0254,s=axis+229.8*.0254,inner=.525,outer=.825,thick=.20,grooveDepth=.08;
+ const granite=new THREE.MeshStandardMaterial({color:0xb36f60,roughness:.88,transparent:true,opacity:.78});
+ const stoneUpper=new THREE.MeshStandardMaterial({color:0xb36f60,roughness:.88,transparent:true,opacity:.25,depthWrite:false});
+ const limestone=new THREE.MeshStandardMaterial({color:0xc9b78e,roughness:.9,transparent:true,opacity:.48});
+ const wood=new THREE.MeshStandardMaterial({color:0x9b683c,roughness:.84});
+ const trim=new THREE.MeshStandardMaterial({color:0x5d3d22,roughness:.9});
+ const dark=new THREE.MeshStandardMaterial({color:0x614d39,roughness:.9});
+ function block(xa,xb,ya,yb,za,zb,mat){
+  if(xb<=xa||yb<=ya||zb<=za)return;
+  const g=new THREE.BoxGeometry(xb-xa,zb-za,yb-ya);
+  const m=new THREE.Mesh(g,mat);m.position.set(...fromTermodelPoint([(xa+xb)/2,(ya+yb)/2,(za+zb)/2]));group.add(m);
+  const edges=new THREE.LineSegments(new THREE.EdgesGeometry(g),new THREE.LineBasicMaterial({color:0x53392d,transparent:true,opacity:.46}));edges.position.copy(m.position);group.add(edges);
+ }
+ const slots=[s-1.95,s-1.25,s-.55].map(x=>({a:x,b:x+.55,from:z}));const leafA=slots[0].a-.08-.43;
+ const guides=[{a:leafA,b:leafA+.43,from:z+1.11},...slots];
+ for(const sign of [-1,1]){
+  const h=sign===1?2.59:2.80;
+  const side=(a,b,inset,bottom,top,mat)=>{
+   const ya=cy+sign*(inner+inset),yb=cy+sign*(outer+thick);
+   block(a,b,Math.min(ya,yb),Math.max(ya,yb),bottom,top,mat);
+  };
+  let start=n;
+  for(const g of guides){
+   side(start,g.a,0,z,z+h,granite);
+   if(g.from>z)side(g.a,g.b,0,z,g.from,granite);
+   side(g.a,g.b,grooveDepth,g.from,z+h,granite);start=g.b;
+  }
+  side(start,s,0,z,z+h,granite);
+  const yOuter1=cy+sign*outer,yOuter2=cy+sign*(outer+thick);
+  block(n,s,Math.min(yOuter1,yOuter2),Math.max(yOuter1,yOuter2),z+h,z+3.79,stoneUpper);
+  // Tratti di accesso; copertura omessa nella vista di studio per rendere leggibile il meccanismo.
+  for(const [a,b] of [[axis+61.7*.0254,n],[s,k.interiorFloor.northX]]){
+   const ya=cy+sign*inner,yb=cy+sign*(inner+thick);
+   block(a,b,Math.min(ya,yb),Math.max(ya,yb),z,z+1.11,limestone);
+  }
+ }
+ // Due lastre superstiti (Granite Leaf), sovrapposte e non rappresentate come mobili.
+ const leafHalf=inner+grooveDepth;
+ block(leafA+.015,leafA+.415,cy-leafHalf,cy+leafHalf,z+1.11,z+1.775,granite);
+ block(leafA+.015,leafA+.415,cy-leafHalf,cy+leafHalf,z+1.775,z+2.44,granite);
+ // Ricostruzione lignea distinta: tre paratoie, una abbassata, due sollevate.
+ for(let i=0;i<slots.length;i++){
+  const g=slots[i],cx=(g.a+g.b)/2,bottom=z+(i===2?0:1.04);
+  block(cx-.10,cx+.10,cy-leafHalf,cy+leafHalf,bottom,bottom+1.14,wood);
+  for(const yy of [cy-.38,cy+.38])block(cx-.15,cx+.15,yy-.045,yy+.045,bottom,bottom+1.14,trim);
+ }
+ // Dispositivo ligneo di deflusso (ipotetico): attraversa la paratoia abbassata e convoglia verso il gradino.
+ const spoutStart=slots[2].a+.275,zPipe=z+.23;
+ function tube(a,b,r,mat){
+  const A=new THREE.Vector3(...fromTermodelPoint(a)),B=new THREE.Vector3(...fromTermodelPoint(b)),delta=B.clone().sub(A);
+  const mesh=new THREE.Mesh(new THREE.CylinderGeometry(r,r,delta.length(),14),mat);mesh.position.copy(A.clone().lerp(B,.5));mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),delta.normalize());group.add(mesh);
+ }
+ const out=[40.15,.79,z+.10];tube([spoutStart+.35,cy,zPipe],[spoutStart-.4,cy,zPipe],.105,trim);
+ tube([spoutStart-.4,cy,zPipe],out,.09,wood);
+ // Rubinetto a maniglia traversa, volutamente stilizzato.
+ tube([spoutStart-.42,cy,zPipe],[spoutStart-.42,cy,zPipe+.38],.055,dark);
+ tube([spoutStart-.42,cy-.21,zPipe+.38],[spoutStart-.42,cy+.21,zPipe+.38],.04,dark);
+ // Secondo cassone sulla slitta in sommità, dopo lo scarico del monolite. 
+ const gg=data.metadata.grandGallery,platform=data.metadata.liftingPlatform,theta=gg.inclinationDeg*Math.PI/180;
+ const L=platform.lengthM,W=1.78,H=.80,wall=.095,endOffset=1.05;
+ const dist=endOffset+L/2, step=gg.stepFloorCenterXYZ;
+ const center=[step[0]-dist*Math.cos(theta)-.52*Math.sin(theta),step[1],step[2]-dist*Math.sin(theta)+.52*Math.cos(theta)];
+ const tank=new THREE.Group();tank.position.set(...fromTermodelPoint(center));tank.rotation.z=theta;group.add(tank);
+ function tankPart(l,h,w,x,y,zz,mat){const mesh=new THREE.Mesh(new THREE.BoxGeometry(l,h,w),mat);mesh.position.set(x,y,zz);tank.add(mesh);const e=new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry),new THREE.LineBasicMaterial({color:0x53392d}));e.position.copy(mesh.position);tank.add(e);}
+ tankPart(L,.40,platform.widthM,0,.20,0,trim);
+ tankPart(L,H,wall,0,.4+H/2,-W/2+wall/2,wood);tankPart(L,H,wall,0,.4+H/2,W/2-wall/2,wood);
+ tankPart(wall,H,W-wall*2,-L/2+wall/2,.4+H/2,0,wood);tankPart(wall,H,W-wall*2,L/2-wall/2,.4+H/2,0,wood);
+ // Breve guida azzurra del percorso (non animazione del flusso).
+ const streamMat=new THREE.MeshBasicMaterial({color:0x39c6f5,transparent:true,opacity:.7});
+ tube(out,[39.32,.79,z-.52],.055,streamMat);
 }
 function frameKingBasin(){
  const p=currentData?.metadata?.kingChamberStudy?.interiorFloor;if(!p)return;
  constructionStartPose={position:camera.position.clone(),target:controls.target.clone()};
- const target=new THREE.Vector3(...fromTermodelPoint([(p.northX+p.southX)/2-2,(p.westY+p.eastY)/2,p.z-1]));
+ const target=new THREE.Vector3(...fromTermodelPoint([(p.northX+p.southX)/2-6,(p.westY+p.eastY)/2,p.z-1]));
  controls.autoRotate=false;document.getElementById('rotate').setAttribute('aria-pressed','false');
  controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-15,13,18)));camera.updateProjectionMatrix();controls.update();
 }
