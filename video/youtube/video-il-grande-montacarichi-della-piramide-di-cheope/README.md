@@ -1,6 +1,8 @@
 # Il grande montacarichi della piramide di Cheope
 
-**Stato (30 dicembre 2026):** modello 3D incrementale e regia interattiva in sviluppo, collaudati visivamente per singoli elementi da Diego. Prima parte del copione approvata (introduzione–Houdin), locandina ancora da realizzare. La verifica geometrica precede i conti esecutivi e il racconto. Tenere separati dati misurati, assunzioni, risultati e interpretazioni.
+**Stato (31 dicembre 2026):** copione e primi 40 cue approvati; registrazione da completare. Modello 3D esteso con cantiere superiore, vasca, saracinesche, piano di manovra e vani sotterranei. Prima dello stress test completare il rilievo geometrico. Distinguere dati misurati, assunzioni, risultati e interpretazioni.
+
+**Documento canonico di supporto:** [Ragionamenti di ingegneria inversa e stress test](ragionamenti-cantiere.md), registro delle decisioni, ipotesi e questioni aperte del 30–31 dicembre; consultarlo prima di riprendere il modello. Il copione approvato resta separato.
 
 ## Continuità del percorso Fetonte
 
@@ -86,10 +88,10 @@ La [regia](https://fetonte.it/video/youtube/video-il-grande-montacarichi-della-p
 8. Chiusura: distinguere compatibilità osservate e proposta meccanica, lasciare il modello esplorabile su Fetonte e ringraziare Termodel per il viewer. Niente slide di solo testo. Diego conduce navigazione e regia OBS, Dot prepara testo completo, viste e animazioni dei cicli dopo le verifiche.
 
 
-## Copione e regia approvati in parte
+## Copione e regia approvati
 
-- [Copione approvato, introduzione fino a Houdin](copione.md), 30 dicembre 2026: non modificare senza accordo.
-- [Regia e cue, separati dal testo recitato](regia-cue.md). Regola editoriale: transizioni 3D fluide, controllo manuale del ritmo, immagini introduttive e poi modello navigabile nella stessa pagina. Vista generale approvata da screenshot, tre viste Houdin e ritorno al complessivo. Prossimi capitoli da scrivere insieme.
+- [Copione approvato, dall'introduzione a Trasmissione della forza](copione.md), 30 dicembre 2026: non modificare senza accordo.
+- [Regia e cue, separati dal testo recitato](regia-cue.md). Regola editoriale: transizioni 3D fluide, controllo manuale del ritmo, immagini introduttive e poi modello navigabile nella stessa pagina. Vista generale approvata da screenshot, tre viste Houdin e ritorno al complessivo. Le nuove ipotesi di cantiere superiore e sotterranei sono raccolte nel registro separato, non nel copione approvato.
 
 
-**Aggiunta geometrica del discendente:** Maragioglio–Rinaldi IV pp.26–29, tavv.2/4: 105,34 m (Edgar), pendenza 26°18′10″, raccordo teorico con ascendente a 28,21 m dall'ingresso originario, sezione nominale 1,05×1,20 m. Il modello ora include l'inviluppo del cunicolo discendente, senza attribuzione meccanica né modellazione della camera sotterranea. Tasto «Cunicoli» e cue dedicato nascondono temporaneamente il terreno per mostrare anche la parte sotterranea. La parte di copione su ascendente/discendente è ancora da approvare.
+**Aggiunta geometrica del discendente:** Maragioglio–Rinaldi IV pp.26–29, tavv.2/4: 105,34 m (Edgar), pendenza 26°18′10″, raccordo teorico con ascendente a 28,21 m dall'ingresso originario, sezione nominale 1,05×1,20 m. Il modello include l'inviluppo del cunicolo discendente. Il copione su ascendente/discendente è approvato. Il 31 dicembre sono state aggiunte la camera sotterranea, i corridoi inferiori e il pozzo antico; vedi il registro dei ragionamenti e la regia per geometria e comandi.
