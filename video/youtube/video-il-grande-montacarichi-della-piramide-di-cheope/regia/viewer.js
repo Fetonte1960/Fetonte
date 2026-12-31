@@ -25,6 +25,21 @@ scene.add(modelGroup,edgeGroup);
 let floor=null,homeView=null,currentData=null;
 const axisStudyGroup=new THREE.Group();scene.add(axisStudyGroup);axisStudyGroup.visible=false;
 const kingStudyGroup=new THREE.Group();scene.add(kingStudyGroup);kingStudyGroup.visible=false;
+const constructionSectionGroup=new THREE.Group();scene.add(constructionSectionGroup);constructionSectionGroup.visible=false;
+function setConstructionStudy(show){setAxisStudy(show);setKingStudy(show);constructionSectionGroup.visible=!!show;document.getElementById('constructionStudy')?.setAttribute('aria-pressed',String(!!show));}
+function buildConstructionSection(data){
+ const m=data.metadata?.provisionalConstructionSection;if(!m)return;
+ const [x,y]=m.centerXY,z=m.localZ,half=m.sideM/2;
+ const g=new THREE.PlaneGeometry(m.sideM,m.sideM);
+ const slab=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:0x82c4d6,transparent:true,opacity:.11,side:THREE.DoubleSide,depthWrite:false}));
+ slab.rotation.x=-Math.PI/2;slab.position.set(...fromTermodelPoint([x,y,z]));constructionSectionGroup.add(slab);
+ const outlinePoints=[[x-half,y-half,z],[x+half,y-half,z],[x+half,y+half,z],[x-half,y+half,z],[x-half,y-half,z]].map(p=>new THREE.Vector3(...fromTermodelPoint(p)));
+ const outline=new THREE.Line(new THREE.BufferGeometry().setFromPoints(outlinePoints),new THREE.LineBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));outline.renderOrder=206;constructionSectionGroup.add(outline);
+ const marker=new THREE.Mesh(new THREE.SphereGeometry(.35,16,10),new THREE.MeshBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));marker.position.set(...fromTermodelPoint([x,y,z]));marker.renderOrder=212;constructionSectionGroup.add(marker);
+ setConstructionStudy(false);
+}
+document.getElementById('constructionStudy').onclick=()=>setConstructionStudy(!constructionSectionGroup.visible);
+
 function setKingStudy(show){kingStudyGroup.visible=!!show;document.getElementById('kingStudy')?.setAttribute('aria-pressed',String(!!show));}
 function buildKingStudy(data){
  const m=data.metadata?.kingChamberStudy;if(!m)return;
@@ -37,7 +52,7 @@ function buildKingStudy(data){
  slab(m.interiorFloor,0xb36f60,.78);slab(m.connectionStudy,0xe5b25e,.45);
  setKingStudy(false);
 }
-document.getElementById('kingStudy').onclick=()=>setKingStudy(!kingStudyGroup.visible);
+
 
 function setAxisStudy(show){axisStudyGroup.visible=!!show;document.getElementById('axisStudy')?.setAttribute('aria-pressed',String(!!show));}
 function buildAxisStudy(data){
@@ -50,7 +65,7 @@ function buildAxisStudy(data){
  for(const p of [projection,landing]){const m=new THREE.Mesh(new THREE.SphereGeometry(.24,12,8),mat);m.position.copy(p);m.renderOrder=211;axisStudyGroup.add(m);}
  setAxisStudy(false);
 }
-document.getElementById('axisStudy').onclick=()=>setAxisStudy(!axisStudyGroup.visible);
+
 
 function primitiveFilterData(primitive){return {id:primitive.id||'',tipo:primitive.tipo||''};}
 function fromTermodelPoint(vertex) {
@@ -202,6 +217,7 @@ function renderModelData(data){
   }
   buildAxisStudy(data);
   buildKingStudy(data);
+  buildConstructionSection(data);
   setTransferDemo(false);
   setEnvelope(false);
   fitView();
@@ -445,7 +461,7 @@ function applyCue(index){
  document.body.dataset.cueName=cue.name;
 }
 function setPresentation(value,startIndex=0){
- chapterStartIndex=null;chapterWaiting=false;setAxisStudy(false);setKingStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
+ chapterStartIndex=null;chapterWaiting=false;setConstructionStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
  else{if(cues[cueIndex]?.transferDemo)restoreAll();setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }

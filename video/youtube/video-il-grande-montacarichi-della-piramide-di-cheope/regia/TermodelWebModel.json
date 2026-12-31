@@ -1424,6 +1424,19 @@
         "note": "Piano provvisorio di cantiere esteso dal grande gradino al perimetro interno della Camera del Re, non corrisponde al corridoio reale attuale; spessori murari non ricostruiti."
       },
       "floorDeltaFromLandingM": 0.06127235239806339
+    },
+    "provisionalConstructionSection": {
+      "source": "M&R IV pp.52–54: travi spioventi Z5 lunghezza visibile ~3.73 m; sezione Polikarpova basata su Dormion e M&R: colmo +64.10 m, span nominale 6.27 m. Stima geometrica dell'imposta: colmo meno sqrt(3.73²−(6.27/2)²). Verificare su tavola quotata.",
+      "heightAboveBaseM": 62.08,
+      "localZ": 39.989999999999995,
+      "centerXY": [
+        40.45072,
+        -6.4998
+      ],
+      "sideM": 132.76930895695477,
+      "baseSideM": 230.3,
+      "originalHeightM": 146.59,
+      "note": "Piano geometrico della sezione ideale originaria, non superficie archeologicamente rilevata né ricostruzione delle murature. Quota provvisoria di studio all'appoggio dei lastroni inclinati."
     }
   },
   "primitives": [
