@@ -623,7 +623,7 @@ const cues=[
  {name:'Vista generale finale',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}}
 ];
 let presentationMode=false,cueIndex=-1,chapterStartIndex=null,chapterWaiting=false;
-let overviewMode=false,overviewSnapshot=null;
+let overviewMode=false,overviewSnapshot=null,overviewHome=null;
 
 // Indicatori temporanei del senso di corsa: non fanno parte del modello archeologico.
 const cycleArrows=new THREE.Group();
@@ -747,7 +747,7 @@ function setOverview(value){
   // La fase 2 mostra deposito/foro ampio; della fase 3 si sovrappongono soltanto i raccordi e il piramidion.
   for(const o of constructionPhase3Group.children)o.visible=!o.userData.skipOverview;
   if(floor)floor.visible=false;
-  main.classList.add('presentation');resize();
+  main.classList.add('presentation','overview');resize();
   const box=new THREE.Box3();
   for(const g of groups.filter(g=>g!==edgeGroup))for(const o of g.children)if(g.visible&&o.visible)box.union(new THREE.Box3().setFromObject(o));
   if(!box.isEmpty()){
@@ -758,15 +758,41 @@ function setOverview(value){
    }
    camera.up.set(0,1,0);controls.target.copy(target);camera.position.copy(target.clone().addScaledVector(D,distance));camera.near=.01;camera.updateProjectionMatrix();controls.update();
   }
+  overviewHome={position:camera.position.clone(),target:controls.target.clone()};
   document.activeElement?.blur();renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});
  }else if(overviewMode){
-  const s=overviewSnapshot;overviewMode=false;overviewSnapshot=null;main.classList.remove('presentation');resize();
+  const s=overviewSnapshot;cancelCueTransition();overviewMode=false;overviewSnapshot=null;overviewHome=null;main.classList.remove('presentation','overview');resize();
   if(s){setConstructionStudy(s.phase!==0,s.phase||2);setLock(s.lock);setFace(s.face);setEnvelope(s.envelope);for(const [o,visible] of s.objects)o.visible=visible;
    if(floor)floor.visible=s.floorVisible;controls.target.copy(s.target);camera.position.copy(s.position);camera.up.copy(s.up);camera.near=s.near;camera.updateProjectionMatrix();controls.autoRotate=s.autoRotate;document.getElementById('rotate')?.setAttribute('aria-pressed',String(s.autoRotate));controls.update();chapterStartIndex=s.chapterStartIndex;chapterWaiting=s.chapterWaiting;}
   document.getElementById('overview')?.focus({preventScroll:true});
  }
 }
 document.getElementById('overview').onclick=()=>setOverview(true);
+function focusOverview(name){
+ if(!overviewMode||!currentData)return;
+ cancelCueTransition();const fromPosition=camera.position.clone(),fromTarget=controls.target.clone();
+ const m=currentData.metadata;
+ const zones={
+  subterranean:[[[m.subterraneanStudy.northPassage.startXYZ[0]-1,m.subterraneanStudy.chamber.westYS-1,m.subterraneanStudy.chamber.eastFloorZ-4],[m.subterraneanStudy.blindPassage.endX+1,m.subterraneanStudy.chamber.eastYN+1,m.subterraneanStudy.chamber.roofZ+1]],[.16,.60,1]],
+  nfc:[[[-56,-2,-5],[-15,4,5]],[-.46,.30,1]],
+  queen:[[[m.queenChamber.northEastXYZ[0]-2,-5.7,-2],[m.queenChamber.northEastXYZ[0]+7,2.4,6.6]],[-.7,.48,1]],
+  king:[[[33,-10.8,16],[55.2,3.8,28]],[-.60,.55,1]],
+  zsite:[[[30,-19,35],[69,13,44]],[.25,.84,1]],
+  junction:[[[-43,-5.5,-25],[29,5.5,12]],[.10,.28,1]]
+ };
+ if(name==='home'&&overviewHome){camera.position.copy(overviewHome.position);controls.target.copy(overviewHome.target);controls.update();}
+ else if(zones[name]){
+  const [corners,dir]=zones[name],bb=new THREE.Box3();
+  for(const p of corners)bb.expandByPoint(new THREE.Vector3(...fromTermodelPoint(p)));
+  const target=bb.getCenter(new THREE.Vector3()),D=new THREE.Vector3(...dir).normalize(),right=new THREE.Vector3(0,1,0).cross(D).normalize(),up=D.clone().cross(right).normalize();
+  const tanV=Math.tan(THREE.MathUtils.degToRad(camera.fov)/2),tanH=tanV*Math.max(camera.aspect,.1);let distance=0;
+  for(const x of [bb.min.x,bb.max.x])for(const y of [bb.min.y,bb.max.y])for(const z of [bb.min.z,bb.max.z]){const v=new THREE.Vector3(x,y,z).sub(target);distance=Math.max(distance,v.dot(D)+1.08*Math.max(Math.abs(v.dot(right))/tanH,Math.abs(v.dot(up))/tanV));}
+  camera.up.set(0,1,0);controls.target.copy(target);camera.position.copy(target.clone().addScaledVector(D,distance));camera.updateProjectionMatrix();controls.update();
+ }
+ startCueTransition(fromPosition,fromTarget,1400);
+ document.activeElement?.blur();renderer.domElement.focus({preventScroll:true});
+}
+for(const button of document.querySelectorAll('#overviewBar button[data-overview]'))button.onclick=()=>focusOverview(button.dataset.overview);
 function setPresentation(value,startIndex=0){
  chapterStartIndex=null;chapterWaiting=false;setSubterranean(true);setConstructionStudy(false);cancelCueTransition();presentationMode=value;if(floor){floor.material.transparent=!value;floor.material.opacity=value?1:.18;floor.material.depthWrite=!!value;floor.material.needsUpdate=true;}main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
