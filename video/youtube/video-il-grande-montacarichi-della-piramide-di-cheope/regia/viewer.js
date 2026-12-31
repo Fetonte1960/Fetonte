@@ -191,6 +191,7 @@ function buildConstructionPhase3(data){
  panel(x-half,o.northX,y-half,y+half);panel(o.southX,x+half,y-half,y+half);panel(o.northX,o.southX,y-half,o.westY);panel(o.northX,o.southX,o.eastY,y+half);
  const closed=p.closedFootprint;
  panel(closed.northX,closed.southX,closed.westY,closed.eastY,new THREE.MeshBasicMaterial({color:0xc2b7a2,transparent:true,opacity:.62,side:THREE.DoubleSide,depthWrite:false}),z+.025);
+ constructionPhase3Group.children.forEach(o=>o.userData.skipOverview=true);
  function connect(a,b,r,color){const from=new THREE.Vector3(...fromTermodelPoint(a)),to=new THREE.Vector3(...fromTermodelPoint(b)),delta=to.clone().sub(from),len=delta.length();const mesh=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,10),new THREE.MeshBasicMaterial({color,depthTest:false,depthWrite:false}));mesh.position.copy(from.clone().lerp(to,.5));mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),delta.normalize());mesh.renderOrder=212;constructionPhase3Group.add(mesh);}
  const corners=[[o.northX,o.westY,z],[o.southX,o.westY,z],[o.southX,o.eastY,z],[o.northX,o.eastY,z]];
  for(let i=0;i<4;i++){connect(corners[i],corners[(i+1)%4],.13,0xffbc40);connect([corners[i][0],corners[i][1],k.connectionStudy.z],corners[i],.065,0xffbc40);}
@@ -213,7 +214,7 @@ function buildConstructionPhase3(data){
   panel(cx-q,cx+q,cy+q,cy+h,material,capZ);
  }
  const outer=[[x-half,y-half,z],[x+half,y-half,z],[x+half,y+half,z],[x-half,y+half,z],[x-half,y-half,z]].map(v=>new THREE.Vector3(...fromTermodelPoint(v)));
- const outline=new THREE.Line(new THREE.BufferGeometry().setFromPoints(outer),new THREE.LineBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));outline.renderOrder=206;constructionPhase3Group.add(outline);
+ const outline=new THREE.Line(new THREE.BufferGeometry().setFromPoints(outer),new THREE.LineBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));outline.renderOrder=206;outline.userData.skipOverview=true;constructionPhase3Group.add(outline);
 }
 function frameUpperConstruction(){
  const m=currentData?.metadata?.provisionalConstructionSection,a=currentData?.metadata?.pyramidAxisStudy?.apexXYZ;if(!m?.phase3||!a)return;
@@ -622,6 +623,7 @@ const cues=[
  {name:'Vista generale finale',view:'fit',face:true,pose:{"position":[57.74694,18.35013,57.86378],"target":[1.55843,5.62305,-17.32522]}}
 ];
 let presentationMode=false,cueIndex=-1,chapterStartIndex=null,chapterWaiting=false;
+let overviewMode=false,overviewSnapshot=null;
 
 // Indicatori temporanei del senso di corsa: non fanno parte del modello archeologico.
 const cycleArrows=new THREE.Group();
@@ -732,6 +734,39 @@ function applyCue(index){
  document.body.dataset.cue=String(index+1);
  document.body.dataset.cueName=cue.name;
 }
+function setOverview(value){
+ if(value){
+  if(!currentData||overviewMode)return;
+  cancelCueTransition();
+  const groups=[modelGroup,edgeGroup,subterraneanGroup,axisStudyGroup,kingStudyGroup,constructionPhase1Group,constructionSectionGroup,constructionPhase3Group];
+  overviewSnapshot={objects:groups.flatMap(g=>[g,...g.children]).map(o=>[o,o.visible]),position:camera.position.clone(),target:controls.target.clone(),up:camera.up.clone(),near:camera.near,autoRotate:controls.autoRotate,floorVisible:floor?.visible,phase:constructionPhase,face:faceVisible,lock:lockVisible,envelope:envelopeVisible,chapterStartIndex,chapterWaiting};
+  overviewMode=true;stopOrbit();setMedia(null);setCycleArrow(null);
+  restoreAll();setLock(true);setFace(true);setEnvelope(true);
+  setAxisStudy(true);setKingStudy(true);
+  constructionPhase1Group.visible=true;constructionSectionGroup.visible=true;constructionPhase3Group.visible=true;
+  // La fase 2 mostra deposito/foro ampio; della fase 3 si sovrappongono soltanto i raccordi e il piramidion.
+  for(const o of constructionPhase3Group.children)o.visible=!o.userData.skipOverview;
+  if(floor)floor.visible=false;
+  main.classList.add('presentation');resize();
+  const box=new THREE.Box3();
+  for(const g of groups.filter(g=>g!==edgeGroup))for(const o of g.children)if(g.visible&&o.visible)box.union(new THREE.Box3().setFromObject(o));
+  if(!box.isEmpty()){
+   const target=box.getCenter(new THREE.Vector3()),D=new THREE.Vector3(1.2,.38,1.25).normalize(),right=new THREE.Vector3(0,1,0).cross(D).normalize(),up=D.clone().cross(right).normalize();
+   const tanV=Math.tan(THREE.MathUtils.degToRad(camera.fov)/2),tanH=tanV*Math.max(camera.aspect,.1);let distance=0;
+   for(const g of groups.filter(g=>g!==edgeGroup))for(const o of g.children){if(!g.visible||!o.visible)continue;const b=new THREE.Box3().setFromObject(o);if(b.isEmpty())continue;
+    for(const x of [b.min.x,b.max.x])for(const y of [b.min.y,b.max.y])for(const z of [b.min.z,b.max.z]){const v=new THREE.Vector3(x,y,z).sub(target);distance=Math.max(distance,v.dot(D)+1.08*Math.max(Math.abs(v.dot(right))/tanH,Math.abs(v.dot(up))/tanV));}
+   }
+   camera.up.set(0,1,0);controls.target.copy(target);camera.position.copy(target.clone().addScaledVector(D,distance));camera.near=.01;camera.updateProjectionMatrix();controls.update();
+  }
+  document.activeElement?.blur();renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});
+ }else if(overviewMode){
+  const s=overviewSnapshot;overviewMode=false;overviewSnapshot=null;main.classList.remove('presentation');resize();
+  if(s){setConstructionStudy(s.phase!==0,s.phase||2);setLock(s.lock);setFace(s.face);setEnvelope(s.envelope);for(const [o,visible] of s.objects)o.visible=visible;
+   if(floor)floor.visible=s.floorVisible;controls.target.copy(s.target);camera.position.copy(s.position);camera.up.copy(s.up);camera.near=s.near;camera.updateProjectionMatrix();controls.autoRotate=s.autoRotate;document.getElementById('rotate')?.setAttribute('aria-pressed',String(s.autoRotate));controls.update();chapterStartIndex=s.chapterStartIndex;chapterWaiting=s.chapterWaiting;}
+  document.getElementById('overview')?.focus({preventScroll:true});
+ }
+}
+document.getElementById('overview').onclick=()=>setOverview(true);
 function setPresentation(value,startIndex=0){
  chapterStartIndex=null;chapterWaiting=false;setSubterranean(true);setConstructionStudy(false);cancelCueTransition();presentationMode=value;if(floor){floor.material.transparent=!value;floor.material.opacity=value?1:.18;floor.material.depthWrite=!!value;floor.material.needsUpdate=true;}main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
@@ -749,6 +784,7 @@ for(const button of document.querySelectorAll('#chapters button[data-chapter]'))
  if(index<0||referenceCueIndex<0)console.error('Capitolo non disponibile:',button.dataset.chapter);
 }
 window.addEventListener('keydown',event=>{
+ if(overviewMode){if(event.key==='Escape'){event.preventDefault();event.stopPropagation();setOverview(false);}return;}
  if(!presentationMode)return;
  if(event.key==='Escape'){event.preventDefault();event.stopPropagation();setPresentation(false);return;}
  if(event.code==='Space'||event.key==='ArrowRight'){
