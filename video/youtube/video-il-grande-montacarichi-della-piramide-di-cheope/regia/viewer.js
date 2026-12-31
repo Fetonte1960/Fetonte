@@ -45,6 +45,15 @@ function buildConstructionSection(data){
   for(let i=0;i<4;i++){const a=corners[i],b=corners[(i+1)%4],dir=b.clone().sub(a);const length=dir.length();
    const edge=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,length,12),rimMat);edge.position.copy(a.clone().lerp(b,.5));edge.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir.normalize());edge.renderOrder=212;constructionSectionGroup.add(edge);
   }
+
+  const k=data.metadata?.kingChamberStudy;
+  if(k){
+   for(const [xx,yy,zz] of [[o.northX,o.westY,k.connectionStudy.z],[o.northX,o.eastY,k.connectionStudy.z],[o.southX,o.westY,k.interiorFloor.z],[o.southX,o.eastY,k.interiorFloor.z]]){
+    const from=new THREE.Vector3(...fromTermodelPoint([xx,yy,zz])),to=new THREE.Vector3(...fromTermodelPoint([xx,yy,z]));
+    const bar=new THREE.Mesh(new THREE.CylinderGeometry(.065,.065,to.distanceTo(from),10),new THREE.MeshBasicMaterial({color:0xffbc40,transparent:true,opacity:.8,depthTest:false,depthWrite:false}));
+    bar.position.copy(from.clone().lerp(to,.5));bar.renderOrder=211;constructionSectionGroup.add(bar);
+   }
+  }
  }else panel(x-half,x+half,y-half,y+half);
  const outlinePoints=[[x-half,y-half,z],[x+half,y-half,z],[x+half,y+half,z],[x-half,y+half,z],[x-half,y-half,z]].map(p=>new THREE.Vector3(...fromTermodelPoint(p)));
  const outline=new THREE.Line(new THREE.BufferGeometry().setFromPoints(outlinePoints),new THREE.LineBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));outline.renderOrder=206;constructionSectionGroup.add(outline);
