@@ -73,3 +73,7 @@ Pulsante «Incavo Regina»: panoramica, un unico zoom ravvicinato sulla Camera d
 Pulsante «Trasmissione forza»: panoramica, vista laterale della continuità del percorso della fune dal cassone fino alla sommità; zoom sul punto zero per vedere il passaggio dall'ascendente al canale centrale della Grande Galleria; dettaglio della carrucola superiore e della sua inversione; zoom sulla slitta e sul monolite con il ritorno della fune; ritorno alla panoramica. Nessun filtro sul contesto. È uno schema cinematico illustrativo del collegamento, non una verifica del rapporto di rinvio o della capacità di sollevamento.
 
 **Collaudo approvato da Diego:** testo, percorso della fune, dettaglio al punto zero, carrucola superiore, slitta e ritorno alla panoramica. Conservare invariati.
+
+## Studio separato: asse reale della piramide
+
+Il pulsante manuale «Asse piramide» mostra una linea gialla verticale dall'originaria base alla sommità; il tratteggio individua lo scarto in pianta dal grande gradino. Asse registrato con Petrie §39, 1626,8 pollici a nord dell'asse e 287 pollici a est per il termine dell'ascendente. Nel modello il gradino risulta circa 0.05 m a sud del piano mediano E-O e 7.29 m a est dell'asse verticale. Non usare l'apice della faccia nord arretrata schematica come riferimento metrico. Overlay escluso dall'inquadratura automatica e disattivato in regia: nessun cambiamento ai cue approvati.

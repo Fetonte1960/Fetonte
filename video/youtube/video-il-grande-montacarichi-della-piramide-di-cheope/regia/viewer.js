@@ -23,6 +23,20 @@ scene.add(light);
 const modelGroup=new THREE.Group(),edgeGroup=new THREE.Group();
 scene.add(modelGroup,edgeGroup);
 let floor=null,homeView=null,currentData=null;
+const axisStudyGroup=new THREE.Group();scene.add(axisStudyGroup);axisStudyGroup.visible=false;
+function setAxisStudy(show){axisStudyGroup.visible=!!show;document.getElementById('axisStudy')?.setAttribute('aria-pressed',String(!!show));}
+function buildAxisStudy(data){
+ const m=data.metadata?.pyramidAxisStudy;if(!m)return;
+ const from=new THREE.Vector3(...fromTermodelPoint(m.centerXYZ)),to=new THREE.Vector3(...fromTermodelPoint(m.apexXYZ)),landing=new THREE.Vector3(...fromTermodelPoint(m.landingXYZ));
+ const height=to.distanceTo(from),mat=new THREE.MeshBasicMaterial({color:0xffdd45,depthTest:false,depthWrite:false});
+ const axis=new THREE.Mesh(new THREE.CylinderGeometry(.15,.15,height,12),mat);axis.position.copy(from.clone().lerp(to,.5));axis.renderOrder=210;axisStudyGroup.add(axis);
+ const projection=new THREE.Vector3(from.x,landing.y,from.z);
+ const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints([projection,landing]),new THREE.LineDashedMaterial({color:0xffdd45,dashSize:.55,gapSize:.3,depthTest:false,depthWrite:false}));line.computeLineDistances();line.renderOrder=210;axisStudyGroup.add(line);
+ for(const p of [projection,landing]){const m=new THREE.Mesh(new THREE.SphereGeometry(.24,12,8),mat);m.position.copy(p);m.renderOrder=211;axisStudyGroup.add(m);}
+ setAxisStudy(false);
+}
+document.getElementById('axisStudy').onclick=()=>setAxisStudy(!axisStudyGroup.visible);
+
 function primitiveFilterData(primitive){return {id:primitive.id||'',tipo:primitive.tipo||''};}
 function fromTermodelPoint(vertex) {
   // Termodel/Helix usa Z-up. Three.js usa Y-up.
@@ -171,6 +185,7 @@ function renderModelData(data){
     if(primitive.kind==='mesh')createMeshPrimitive(primitive);
     else if(primitive.kind==='lineSegments')createLinePrimitive(primitive);
   }
+  buildAxisStudy(data);
   setTransferDemo(false);
   setEnvelope(false);
   fitView();
@@ -414,7 +429,7 @@ function applyCue(index){
  document.body.dataset.cueName=cue.name;
 }
 function setPresentation(value,startIndex=0){
- chapterStartIndex=null;chapterWaiting=false;cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
+ chapterStartIndex=null;chapterWaiting=false;setAxisStudy(false);cancelCueTransition();presentationMode=value;main.classList.toggle('presentation',value);resize();
  if(value){document.activeElement?.blur();applyCue(startIndex);renderer.domElement.tabIndex=0;renderer.domElement.focus({preventScroll:true});}
  else{if(cues[cueIndex]?.transferDemo)restoreAll();setCycleArrow(null);setMedia(null);document.getElementById('presentation')?.focus({preventScroll:true});}
 }

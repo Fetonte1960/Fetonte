@@ -1384,6 +1384,27 @@
         1.1
       ],
       "note": "Due cassoni visualizzati temporaneamente al raccordo: ascendente vuoto, discendente pieno. Nessun dispositivo di travaso, valvola o percorso idraulico rappresentato; la possibilità concreta resta da verificare."
+    },
+    "pyramidAxisStudy": {
+      "source": "Petrie, The Pyramids and Temples of Gizeh, §39: upper end of ascending floor 1626.8 in north of centre; passage centre 287 in east. Model registered at upperFloorCenterXYZ. Height nominal 146.59 m.",
+      "centerXYZ": [
+        40.45072,
+        -6.4998,
+        -22.09
+      ],
+      "apexXYZ": [
+        40.45072,
+        -6.4998,
+        124.5
+      ],
+      "landingXYZ": [
+        40.50096679163226,
+        0.79,
+        20.83949764760194
+      ],
+      "offsetNSM": 0.050246791632261534,
+      "offsetEWM": 7.2898,
+      "note": "Asse ricavato dal rilievo originario, non dall'apice della precedente faccia nord schematica arretrata. Il grande gradino è quasi nel piano mediano E-O della piramide, ma il corridoio è spostato verso est. Visualizzazione di studio separata, non entra nella regia approvata."
     }
   },
   "primitives": [
