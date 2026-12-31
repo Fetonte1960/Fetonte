@@ -2,7 +2,7 @@
   "format": "TermodelWebModel",
   "version": 3,
   "coordinateSystem": "Z-up",
-  "primitiveCount": 643,
+  "primitiveCount": 716,
   "description": "Ascendente, corridoio Regina, Grande Galleria, Camera della Regina",
   "metadata": {
     "units": "m",
@@ -1708,6 +1708,95 @@
         "lowerDepthM": 1.0668,
         "note": "Edgar 1910 p.163: pozzo quadrato ruotato quasi 45°, stadio minore decentrato verso nord; posizione in pianta schematica nel settore orientale, da affinare su tav.4. Non modellato lo scavo moderno di Perring/Vyse."
       }
+    },
+    "wellShaftStudy": {
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "upperMouth": {
+        "xN": -0.31628,
+        "xS": 0.37459999999999993,
+        "y": 0.265,
+        "floorZ": -0.66,
+        "roofZ": 0
+      },
+      "lowerMouth": {
+        "widthM": 0.8,
+        "heightNormalM": 0.8,
+        "centerXYZ": [
+          26.770201081655706,
+          0.265,
+          -48.339465687994156
+        ],
+        "distanceNorthOfDescendingEndM": 7.53
+      },
+      "pathXYZ": [
+        [
+          0.029159999999999964,
+          0.265,
+          -0.33
+        ],
+        [
+          0.029159999999999964,
+          -1.5099999999999998,
+          -0.33
+        ],
+        [
+          0.029159999999999964,
+          -1.5099999999999998,
+          -8.29
+        ],
+        [
+          3.52916,
+          -1.5099999999999998,
+          -15.639999999999997
+        ],
+        [
+          3.52916,
+          -1.5099999999999998,
+          -17.54
+        ],
+        [
+          3.52916,
+          -1.5099999999999998,
+          -20.84
+        ],
+        [
+          12.629159999999999,
+          -1.6899999999999997,
+          -29.94
+        ],
+        [
+          21.92916,
+          -1.5099999999999998,
+          -39.24
+        ],
+        [
+          26.470201081655706,
+          -1.5099999999999998,
+          -48.78946568799416
+        ],
+        [
+          26.770201081655706,
+          0.265,
+          -48.339465687994156
+        ]
+      ],
+      "verticalUpperLengthM": 7.96,
+      "offsetWestOfPassagePlaneM": 2.3,
+      "nominalTotalLengthM": 61.52956140222359,
+      "grotto": {
+        "centerXYZ": [
+          4.37916,
+          -2.6599999999999997,
+          -18.09
+        ],
+        "illustrativeRadiiM": [
+          1.85,
+          1.55,
+          1.38
+        ],
+        "note": "Cavità artificiale scavata nel riempimento naturale di una sacca; posizione nominale presso il secondo tratto verticale. Forma/ingombri illustrativi, da affinare con tav.5 fig.4. Nessun impiego idraulico o meccanico ancora attribuito."
+      },
+      "note": "Raccordato agli imbocchi del modello, due pozzi distinti e raccordi in pendenza, scarto di 3.5 m nord-sud tra i pozzi da Lehner; salti e lunghezze intermedie schematiche compatibili con quote principali. Totale circa 61 m come Edgar; Vyse circa 58.4 m. Inclinazioni e profili da affinare su tavole."
     }
   },
   "primitives": [
@@ -2683,6 +2772,26 @@
           -0.43
         ],
         [
+          -0.31628,
+          0.265,
+          -0.15736922677906756
+        ],
+        [
+          -0.31628,
+          0.265,
+          0.42224077322093245
+        ],
+        [
+          -0.87,
+          0.265,
+          0.14961
+        ],
+        [
+          0.37459999999999993,
+          0.265,
+          0.18279393980851782
+        ],
+        [
           40.50097,
           0.265,
           19.9395
@@ -2693,9 +2802,9 @@
           20.51911
         ],
         [
-          -0.87,
+          0.37459999999999993,
           0.265,
-          0.14961
+          0.762403939808518
         ]
       ],
       "indices": [
@@ -2704,7 +2813,13 @@
         2,
         0,
         2,
-        3
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7
       ]
     },
     {
@@ -15101,6 +15216,26 @@
           0.40767
         ],
         [
+          -0.31628,
+          0.265,
+          0.42224392067538763
+        ],
+        [
+          -0.31628,
+          -0.255,
+          0.42224392067538763
+        ],
+        [
+          -0.34588,
+          -0.255,
+          0.40767
+        ],
+        [
+          0.3746,
+          0.265,
+          0.7624071070338948
+        ],
+        [
           0.6112,
           0.265,
           0.8789
@@ -15111,9 +15246,9 @@
           0.8789
         ],
         [
-          -0.34588,
+          0.3746,
           -0.255,
-          0.40767
+          0.7624071070338948
         ]
       ],
       "indices": [
@@ -15122,7 +15257,13 @@
         2,
         0,
         2,
-        3
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7
       ]
     },
     {
@@ -136902,7 +137043,7 @@
       "numero": 0,
       "id": "DC-OVEST",
       "tipo": "Rilievo",
-      "descrizione": "Parete superstite, inizio nominale a 5 m dall'ingresso originario: più arretrata del pavimento, quota esatta da affinare.",
+      "descrizione": "Parete superstite, inizio nominale a 5 m dall'ingresso originario: più arretrata del pavimento, quota esatta da affinare.; apertura laterale nominale del pozzo di servizio",
       "filterMetadata": false,
       "color": "#bdb29c",
       "opacity": 0.3,
@@ -136911,6 +137052,26 @@
           -56.96655,
           0.265,
           -7.39533
+        ],
+        [
+          26.23436840741479,
+          0.265,
+          -48.52080623380507
+        ],
+        [
+          26.76610840741479,
+          0.265,
+          -47.44504698425354
+        ],
+        [
+          -56.43481,
+          0.265,
+          -6.31958
+        ],
+        [
+          26.951540422563284,
+          0.265,
+          -48.8752980017939
         ],
         [
           32.98475,
@@ -136923,9 +137084,29 @@
           -50.7817
         ],
         [
-          -56.43481,
+          27.483280422563283,
           0.265,
-          -6.31958
+          -47.79953867251346
+        ],
+        [
+          26.588861740748126,
+          0.265,
+          -47.803633400770714
+        ],
+        [
+          27.306033755896618,
+          0.265,
+          -48.158125115606936
+        ],
+        [
+          27.483280422563283,
+          0.265,
+          -47.79953867251346
+        ],
+        [
+          26.76610840741479,
+          0.265,
+          -47.44504698425354
         ]
       ],
       "indices": [
@@ -136934,7 +137115,19 @@
         2,
         0,
         2,
-        3
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        8,
+        10,
+        11
       ]
     },
     {
@@ -138257,6 +138450,2526 @@
         1,
         6,
         5
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-ACCESSO-FONDO",
+      "tipo": "Rilievo",
+      "descrizione": "Inviluppo nominale pozzo di servizio",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.85,
+      "vertices": [
+        [
+          -0.31628,
+          0.265,
+          -0.66
+        ],
+        [
+          0.37459999999999993,
+          0.265,
+          -0.66
+        ],
+        [
+          0.37459999999999993,
+          -1.1549999999999998,
+          -0.66
+        ],
+        [
+          -0.31628,
+          -1.1549999999999998,
+          -0.66
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-ACCESSO-N",
+      "tipo": "Rilievo",
+      "descrizione": "Inviluppo nominale pozzo di servizio",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.46,
+      "vertices": [
+        [
+          -0.31628,
+          0.265,
+          -0.66
+        ],
+        [
+          -0.31628,
+          -1.1549999999999998,
+          -0.66
+        ],
+        [
+          -0.31628,
+          -1.1549999999999998,
+          0
+        ],
+        [
+          -0.31628,
+          0.265,
+          0
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-ACCESSO-S",
+      "tipo": "Rilievo",
+      "descrizione": "Inviluppo nominale pozzo di servizio",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.46,
+      "vertices": [
+        [
+          0.37459999999999993,
+          0.265,
+          -0.66
+        ],
+        [
+          0.37459999999999993,
+          -1.1549999999999998,
+          -0.66
+        ],
+        [
+          0.37459999999999993,
+          -1.1549999999999998,
+          0
+        ],
+        [
+          0.37459999999999993,
+          0.265,
+          0
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-ACCESSO-TETTO",
+      "tipo": "Rilievo",
+      "descrizione": "Inviluppo nominale pozzo di servizio",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.3,
+      "vertices": [
+        [
+          -0.31628,
+          -0.2549999999999999,
+          0
+        ],
+        [
+          0.37459999999999993,
+          -0.2549999999999999,
+          0
+        ],
+        [
+          0.37459999999999993,
+          -1.1549999999999998,
+          0
+        ],
+        [
+          -0.31628,
+          -1.1549999999999998,
+          0
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-0-0",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.72,
+      "vertices": [
+        [
+          -0.32584,
+          -1.8649999999999998,
+          -0.33
+        ],
+        [
+          -0.32584,
+          -1.1549999999999998,
+          -0.33
+        ],
+        [
+          -0.31691196380509085,
+          -1.1549999999999998,
+          -8.369115079903187
+        ],
+        [
+          -0.31691196380509085,
+          -1.8649999999999998,
+          -8.369115079903187
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-0-1",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          -0.32584,
+          -1.1549999999999998,
+          -0.33
+        ],
+        [
+          0.38415999999999995,
+          -1.1549999999999998,
+          -0.33
+        ],
+        [
+          0.3752319638050908,
+          -1.1549999999999998,
+          -8.210884920096811
+        ],
+        [
+          -0.31691196380509085,
+          -1.1549999999999998,
+          -8.369115079903187
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-0-2",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          0.38415999999999995,
+          -1.1549999999999998,
+          -0.33
+        ],
+        [
+          0.38415999999999995,
+          -1.8649999999999998,
+          -0.33
+        ],
+        [
+          0.3752319638050908,
+          -1.8649999999999998,
+          -8.210884920096811
+        ],
+        [
+          0.3752319638050908,
+          -1.1549999999999998,
+          -8.210884920096811
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-0-3",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          0.38415999999999995,
+          -1.8649999999999998,
+          -0.33
+        ],
+        [
+          -0.32584,
+          -1.8649999999999998,
+          -0.33
+        ],
+        [
+          -0.31691196380509085,
+          -1.8649999999999998,
+          -8.369115079903187
+        ],
+        [
+          0.3752319638050908,
+          -1.8649999999999998,
+          -8.210884920096811
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-1-0",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.72,
+      "vertices": [
+        [
+          -0.31691196380509085,
+          -1.8649999999999998,
+          -8.369115079903187
+        ],
+        [
+          -0.31691196380509085,
+          -1.1549999999999998,
+          -8.369115079903187
+        ],
+        [
+          3.192456947315738,
+          -1.15,
+          -15.767401155069718
+        ],
+        [
+          3.192456947315738,
+          -1.8699999999999997,
+          -15.767401155069718
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-1-1",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          -0.31691196380509085,
+          -1.1549999999999998,
+          -8.369115079903187
+        ],
+        [
+          0.3752319638050908,
+          -1.1549999999999998,
+          -8.210884920096811
+        ],
+        [
+          3.8658630526842623,
+          -1.15,
+          -15.512598844930276
+        ],
+        [
+          3.192456947315738,
+          -1.15,
+          -15.767401155069718
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-1-2",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          0.3752319638050908,
+          -1.1549999999999998,
+          -8.210884920096811
+        ],
+        [
+          0.3752319638050908,
+          -1.8649999999999998,
+          -8.210884920096811
+        ],
+        [
+          3.8658630526842623,
+          -1.8699999999999997,
+          -15.512598844930276
+        ],
+        [
+          3.8658630526842623,
+          -1.15,
+          -15.512598844930276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-1-3",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          0.3752319638050908,
+          -1.8649999999999998,
+          -8.210884920096811
+        ],
+        [
+          -0.31691196380509085,
+          -1.8649999999999998,
+          -8.369115079903187
+        ],
+        [
+          3.192456947315738,
+          -1.8699999999999997,
+          -15.767401155069718
+        ],
+        [
+          3.8658630526842623,
+          -1.8699999999999997,
+          -15.512598844930276
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-2-0",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.72,
+      "vertices": [
+        [
+          3.192456947315738,
+          -1.8699999999999997,
+          -15.767401155069718
+        ],
+        [
+          3.192456947315738,
+          -1.15,
+          -15.767401155069718
+        ],
+        [
+          3.17416,
+          -1.1549999999999998,
+          -17.54
+        ],
+        [
+          3.17416,
+          -1.8649999999999998,
+          -17.54
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-2-1",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.192456947315738,
+          -1.15,
+          -15.767401155069718
+        ],
+        [
+          3.8658630526842623,
+          -1.15,
+          -15.512598844930276
+        ],
+        [
+          3.88416,
+          -1.1549999999999998,
+          -17.54
+        ],
+        [
+          3.17416,
+          -1.1549999999999998,
+          -17.54
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-2-2",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.8658630526842623,
+          -1.15,
+          -15.512598844930276
+        ],
+        [
+          3.8658630526842623,
+          -1.8699999999999997,
+          -15.512598844930276
+        ],
+        [
+          3.88416,
+          -1.8649999999999998,
+          -17.54
+        ],
+        [
+          3.88416,
+          -1.1549999999999998,
+          -17.54
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-2-3",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.8658630526842623,
+          -1.8699999999999997,
+          -15.512598844930276
+        ],
+        [
+          3.192456947315738,
+          -1.8699999999999997,
+          -15.767401155069718
+        ],
+        [
+          3.17416,
+          -1.8649999999999998,
+          -17.54
+        ],
+        [
+          3.88416,
+          -1.8649999999999998,
+          -17.54
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-3-0",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.72,
+      "vertices": [
+        [
+          3.17416,
+          -1.8649999999999998,
+          -17.54
+        ],
+        [
+          3.17416,
+          -1.1549999999999998,
+          -17.54
+        ],
+        [
+          3.2550525955543788,
+          -1.1699999999999997,
+          -21.041159466165738
+        ],
+        [
+          3.2550525955543788,
+          -1.8499999999999999,
+          -21.041159466165738
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-3-1",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.17416,
+          -1.1549999999999998,
+          -17.54
+        ],
+        [
+          3.88416,
+          -1.1549999999999998,
+          -17.54
+        ],
+        [
+          3.8032674044456214,
+          -1.1699999999999997,
+          -20.638840533834262
+        ],
+        [
+          3.2550525955543788,
+          -1.1699999999999997,
+          -21.041159466165738
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-3-2",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.88416,
+          -1.1549999999999998,
+          -17.54
+        ],
+        [
+          3.88416,
+          -1.8649999999999998,
+          -17.54
+        ],
+        [
+          3.8032674044456214,
+          -1.8499999999999999,
+          -20.638840533834262
+        ],
+        [
+          3.8032674044456214,
+          -1.1699999999999997,
+          -20.638840533834262
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-3-3",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo rivestito presso la Grotta",
+      "filterMetadata": false,
+      "color": "#d8c6a5",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.88416,
+          -1.8649999999999998,
+          -17.54
+        ],
+        [
+          3.17416,
+          -1.8649999999999998,
+          -17.54
+        ],
+        [
+          3.2550525955543788,
+          -1.8499999999999999,
+          -21.041159466165738
+        ],
+        [
+          3.8032674044456214,
+          -1.8499999999999999,
+          -20.638840533834262
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-4-0",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.72,
+      "vertices": [
+        [
+          3.2550525955543788,
+          -1.8499999999999999,
+          -21.041159466165738
+        ],
+        [
+          3.2550525955543788,
+          -1.1699999999999997,
+          -21.041159466165738
+        ],
+        [
+          12.360459423149111,
+          -1.3899999999999997,
+          -30.20870057685089
+        ],
+        [
+          12.360459423149111,
+          -1.9899999999999998,
+          -30.20870057685089
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-4-1",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.2550525955543788,
+          -1.1699999999999997,
+          -21.041159466165738
+        ],
+        [
+          3.8032674044456214,
+          -1.1699999999999997,
+          -20.638840533834262
+        ],
+        [
+          12.897860576850887,
+          -1.3899999999999997,
+          -29.67129942314911
+        ],
+        [
+          12.360459423149111,
+          -1.3899999999999997,
+          -30.20870057685089
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-4-2",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.8032674044456214,
+          -1.1699999999999997,
+          -20.638840533834262
+        ],
+        [
+          3.8032674044456214,
+          -1.8499999999999999,
+          -20.638840533834262
+        ],
+        [
+          12.897860576850887,
+          -1.9899999999999998,
+          -29.67129942314911
+        ],
+        [
+          12.897860576850887,
+          -1.3899999999999997,
+          -29.67129942314911
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-4-3",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          3.8032674044456214,
+          -1.8499999999999999,
+          -20.638840533834262
+        ],
+        [
+          3.2550525955543788,
+          -1.8499999999999999,
+          -21.041159466165738
+        ],
+        [
+          12.360459423149111,
+          -1.9899999999999998,
+          -30.20870057685089
+        ],
+        [
+          12.897860576850887,
+          -1.9899999999999998,
+          -29.67129942314911
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-5-0",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.72,
+      "vertices": [
+        [
+          12.360459423149111,
+          -1.9899999999999998,
+          -30.20870057685089
+        ],
+        [
+          12.360459423149111,
+          -1.3899999999999997,
+          -30.20870057685089
+        ],
+        [
+          21.622866415218606,
+          -1.2099999999999997,
+          -39.4649094038091
+        ],
+        [
+          21.622866415218606,
+          -1.8099999999999998,
+          -39.4649094038091
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-5-1",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          12.360459423149111,
+          -1.3899999999999997,
+          -30.20870057685089
+        ],
+        [
+          12.897860576850887,
+          -1.3899999999999997,
+          -29.67129942314911
+        ],
+        [
+          22.235453584781393,
+          -1.2099999999999997,
+          -39.0150905961909
+        ],
+        [
+          21.622866415218606,
+          -1.2099999999999997,
+          -39.4649094038091
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-5-2",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          12.897860576850887,
+          -1.3899999999999997,
+          -29.67129942314911
+        ],
+        [
+          12.897860576850887,
+          -1.9899999999999998,
+          -29.67129942314911
+        ],
+        [
+          22.235453584781393,
+          -1.8099999999999998,
+          -39.0150905961909
+        ],
+        [
+          22.235453584781393,
+          -1.2099999999999997,
+          -39.0150905961909
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-5-3",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          12.897860576850887,
+          -1.9899999999999998,
+          -29.67129942314911
+        ],
+        [
+          12.360459423149111,
+          -1.9899999999999998,
+          -30.20870057685089
+        ],
+        [
+          21.622866415218606,
+          -1.8099999999999998,
+          -39.4649094038091
+        ],
+        [
+          22.235453584781393,
+          -1.8099999999999998,
+          -39.0150905961909
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-6-0",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.72,
+      "vertices": [
+        [
+          21.622866415218606,
+          -1.8099999999999998,
+          -39.4649094038091
+        ],
+        [
+          21.622866415218606,
+          -1.2099999999999997,
+          -39.4649094038091
+        ],
+        [
+          26.163149625140317,
+          -1.1849999999999998,
+          -48.93547734181596
+        ],
+        [
+          26.163149625140317,
+          -1.8349999999999997,
+          -48.93547734181596
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-6-1",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          21.622866415218606,
+          -1.2099999999999997,
+          -39.4649094038091
+        ],
+        [
+          22.235453584781393,
+          -1.2099999999999997,
+          -39.0150905961909
+        ],
+        [
+          26.777252538171094,
+          -1.1849999999999998,
+          -48.64345403417236
+        ],
+        [
+          26.163149625140317,
+          -1.1849999999999998,
+          -48.93547734181596
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-6-2",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          22.235453584781393,
+          -1.2099999999999997,
+          -39.0150905961909
+        ],
+        [
+          22.235453584781393,
+          -1.8099999999999998,
+          -39.0150905961909
+        ],
+        [
+          26.777252538171094,
+          -1.8349999999999997,
+          -48.64345403417236
+        ],
+        [
+          26.777252538171094,
+          -1.1849999999999998,
+          -48.64345403417236
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-TRATTO-6-3",
+      "tipo": "Rilievo",
+      "descrizione": "Pozzo di servizio, tratto nominale",
+      "filterMetadata": false,
+      "color": "#c8ad80",
+      "opacity": 0.42,
+      "vertices": [
+        [
+          22.235453584781393,
+          -1.8099999999999998,
+          -39.0150905961909
+        ],
+        [
+          21.622866415218606,
+          -1.8099999999999998,
+          -39.4649094038091
+        ],
+        [
+          26.163149625140317,
+          -1.8349999999999997,
+          -48.93547734181596
+        ],
+        [
+          26.777252538171094,
+          -1.8349999999999997,
+          -48.64345403417236
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-RACCORDO-INFERIORE-0",
+      "tipo": "Rilievo",
+      "descrizione": "Passaggio inferiore privo di chiusura",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.55,
+      "vertices": [
+        [
+          25.93436840741479,
+          -1.5099999999999998,
+          -48.97080623380507
+        ],
+        [
+          26.651540422563283,
+          -1.5099999999999998,
+          -49.325298001793904
+        ],
+        [
+          26.951540422563284,
+          0.265,
+          -48.8752980017939
+        ],
+        [
+          26.23436840741479,
+          0.265,
+          -48.52080623380507
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-RACCORDO-INFERIORE-1",
+      "tipo": "Rilievo",
+      "descrizione": "Passaggio inferiore privo di chiusura",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.55,
+      "vertices": [
+        [
+          26.651540422563283,
+          -1.5099999999999998,
+          -49.325298001793904
+        ],
+        [
+          27.006033755896617,
+          -1.5099999999999998,
+          -48.60812511560694
+        ],
+        [
+          27.306033755896618,
+          0.265,
+          -48.158125115606936
+        ],
+        [
+          26.951540422563284,
+          0.265,
+          -48.8752980017939
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-RACCORDO-INFERIORE-2",
+      "tipo": "Rilievo",
+      "descrizione": "Passaggio inferiore privo di chiusura",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.55,
+      "vertices": [
+        [
+          27.006033755896617,
+          -1.5099999999999998,
+          -48.60812511560694
+        ],
+        [
+          26.288861740748125,
+          -1.5099999999999998,
+          -48.25363340077072
+        ],
+        [
+          26.588861740748126,
+          0.265,
+          -47.803633400770714
+        ],
+        [
+          27.306033755896618,
+          0.265,
+          -48.158125115606936
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-RACCORDO-INFERIORE-3",
+      "tipo": "Rilievo",
+      "descrizione": "Passaggio inferiore privo di chiusura",
+      "filterMetadata": false,
+      "color": "#c9aa75",
+      "opacity": 0.55,
+      "vertices": [
+        [
+          26.288861740748125,
+          -1.5099999999999998,
+          -48.25363340077072
+        ],
+        [
+          25.93436840741479,
+          -1.5099999999999998,
+          -48.97080623380507
+        ],
+        [
+          26.23436840741479,
+          0.265,
+          -48.52080623380507
+        ],
+        [
+          26.588861740748126,
+          0.265,
+          -47.803633400770714
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-0",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.52616,
+          -2.6599999999999997,
+          -19.1526
+        ],
+        [
+          5.458236412403459,
+          -2.1380227899325215,
+          -19.03904398947751
+        ],
+        [
+          5.9879688303462935,
+          -1.8817774986614197,
+          -17.97644398947751
+        ],
+        [
+          6.3848321321894606,
+          -2.6599999999999997,
+          -18.09
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-1",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.458236412403459,
+          -2.1380227899325215,
+          -19.03904398947751
+        ],
+        [
+          4.9026751294520805,
+          -1.900286516621566,
+          -19.226022946913126
+        ],
+        [
+          5.222440444345886,
+          -1.4362502212506394,
+          -18.163422946913126
+        ],
+        [
+          5.9879688303462935,
+          -1.8817774986614197,
+          -17.97644398947751
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-2",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          4.9026751294520805,
+          -1.900286516621566,
+          -19.226022946913126
+        ],
+        [
+          4.37916,
+          -1.6973841841634536,
+          -19.218682265111717
+        ],
+        [
+          4.37916,
+          -0.978182323802572,
+          -18.156082265111717
+        ],
+        [
+          5.222440444345886,
+          -1.4362502212506394,
+          -18.163422946913126
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-3",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          4.37916,
+          -1.6973841841634536,
+          -19.218682265111717
+        ],
+        [
+          3.756648752621137,
+          -1.7566255575394232,
+          -19.03644963935622
+        ],
+        [
+          3.4518682731455645,
+          -1.3143349212201323,
+          -17.97384963935622
+        ],
+        [
+          4.37916,
+          -0.978182323802572,
+          -18.156082265111717
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-4",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          3.756648752621137,
+          -1.7566255575394232,
+          -19.03644963935622
+        ],
+        [
+          3.473211780906274,
+          -2.2217693812666384,
+          -19.161618134455416
+        ],
+        [
+          2.917273310268313,
+          -1.9528475435383532,
+          -18.099018134455417
+        ],
+        [
+          3.4518682731455645,
+          -1.3143349212201323,
+          -17.97384963935622
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-5",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          3.473211780906274,
+          -2.2217693812666384,
+          -19.161618134455416
+        ],
+        [
+          3.228303436483735,
+          -2.6599999999999997,
+          -19.26291942307976
+        ],
+        [
+          2.3702150642515476,
+          -2.6599999999999997,
+          -18.200319423079762
+        ],
+        [
+          2.917273310268313,
+          -1.9528475435383532,
+          -18.099018134455417
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-6",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          3.228303436483735,
+          -2.6599999999999997,
+          -19.26291942307976
+        ],
+        [
+          3.301818195623434,
+          -3.1811381352364174,
+          -19.072251628536407
+        ],
+        [
+          2.7757371838998672,
+          -3.435617146743409,
+          -18.009651628536407
+        ],
+        [
+          2.3702150642515476,
+          -2.6599999999999997,
+          -18.200319423079762
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-7",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          3.301818195623434,
+          -3.1811381352364174,
+          -19.072251628536407
+        ],
+        [
+          3.856561969375899,
+          -3.418382610007235,
+          -19.094232157337544
+        ],
+        [
+          3.534376201602415,
+          -3.8859314126298585,
+          -18.031632157337544
+        ],
+        [
+          2.7757371838998672,
+          -3.435617146743409,
+          -18.009651628536407
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-8",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          3.856561969375899,
+          -3.418382610007235,
+          -19.094232157337544
+        ],
+        [
+          4.37916,
+          -3.6258456202982345,
+          -19.270687800609796
+        ],
+        [
+          4.37916,
+          -4.3444848355994585,
+          -18.208087800609796
+        ],
+        [
+          3.534376201602415,
+          -3.8859314126298585,
+          -18.031632157337544
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-9",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          4.37916,
+          -3.6258456202982345,
+          -19.270687800609796
+        ],
+        [
+          5.000642200870042,
+          -3.561881113110969,
+          -19.134614734840444
+        ],
+        [
+          5.303341253890638,
+          -4.001151229767032,
+          -18.072014734840444
+        ],
+        [
+          4.37916,
+          -4.3444848355994585,
+          -18.208087800609796
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-10",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.000642200870042,
+          -3.561881113110969,
+          -19.134614734840444
+        ],
+        [
+          5.283569389448195,
+          -3.0974862469762643,
+          -19.046141096556916
+        ],
+        [
+          5.84372951244767,
+          -3.3684502072977307,
+          -17.983541096556916
+        ],
+        [
+          5.303341253890638,
+          -4.001151229767032,
+          -18.072014734840444
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-0-11",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.283569389448195,
+          -3.0974862469762643,
+          -19.046141096556916
+        ],
+        [
+          5.52616,
+          -2.6599999999999997,
+          -19.1526
+        ],
+        [
+          6.3848321321894606,
+          -2.6599999999999997,
+          -18.09
+        ],
+        [
+          5.84372951244767,
+          -3.3684502072977307,
+          -17.983541096556916
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-0",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          6.3848321321894606,
+          -2.6599999999999997,
+          -18.09
+        ],
+        [
+          5.9879688303462935,
+          -1.8817774986614197,
+          -17.97644398947751
+        ],
+        [
+          5.261788185228326,
+          -2.233049885664495,
+          -16.91384398947751
+        ],
+        [
+          5.5900920143776505,
+          -2.6599999999999997,
+          -17.0274
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-1",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.9879688303462935,
+          -1.8817774986614197,
+          -17.97644398947751
+        ],
+        [
+          5.222440444345886,
+          -1.4362502212506394,
+          -18.163422946913126
+        ],
+        [
+          4.929548538143629,
+          -1.8612884251076183,
+          -17.100822946913127
+        ],
+        [
+          5.261788185228326,
+          -2.233049885664495,
+          -16.91384398947751
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-2",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.222440444345886,
+          -1.4362502212506394,
+          -18.163422946913126
+        ],
+        [
+          4.37916,
+          -0.978182323802572,
+          -18.156082265111717
+        ],
+        [
+          4.37916,
+          -1.6460980194606645,
+          -17.093482265111717
+        ],
+        [
+          4.929548538143629,
+          -1.8612884251076183,
+          -17.100822946913127
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-3",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          4.37916,
+          -0.978182323802572,
+          -18.156082265111717
+        ],
+        [
+          3.4518682731455645,
+          -1.3143349212201323,
+          -17.97384963935622
+        ],
+        [
+          3.870104369034254,
+          -1.9212698184307333,
+          -16.91124963935622
+        ],
+        [
+          4.37916,
+          -1.6460980194606645,
+          -17.093482265111717
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-4",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          3.4518682731455645,
+          -1.3143349212201323,
+          -17.97384963935622
+        ],
+        [
+          2.917273310268313,
+          -1.9528475435383532,
+          -18.099018134455417
+        ],
+        [
+          3.4242472475198715,
+          -2.1980839682268307,
+          -17.036418134455417
+        ],
+        [
+          3.870104369034254,
+          -1.9212698184307333,
+          -16.91124963935622
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-5",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          2.917273310268313,
+          -1.9528475435383532,
+          -18.099018134455417
+        ],
+        [
+          2.3702150642515476,
+          -2.6599999999999997,
+          -18.200319423079762
+        ],
+        [
+          3.1698381798924036,
+          -2.6599999999999997,
+          -17.137719423079762
+        ],
+        [
+          3.4242472475198715,
+          -2.1980839682268307,
+          -17.036418134455417
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-6",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          2.3702150642515476,
+          -2.6599999999999997,
+          -18.200319423079762
+        ],
+        [
+          2.7757371838998672,
+          -3.435617146743409,
+          -18.009651628536407
+        ],
+        [
+          3.4983452529423884,
+          -3.086072907322081,
+          -16.947051628536407
+        ],
+        [
+          3.1698381798924036,
+          -2.6599999999999997,
+          -17.137719423079762
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-7",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          2.7757371838998672,
+          -3.435617146743409,
+          -18.009651628536407
+        ],
+        [
+          3.534376201602415,
+          -3.8859314126298585,
+          -18.031632157337544
+        ],
+        [
+          3.8269092280687484,
+          -3.46141400704394,
+          -16.969032157337544
+        ],
+        [
+          3.4983452529423884,
+          -3.086072907322081,
+          -16.947051628536407
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-8",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          3.534376201602415,
+          -3.8859314126298585,
+          -18.031632157337544
+        ],
+        [
+          4.37916,
+          -4.3444848355994585,
+          -18.208087800609796
+        ],
+        [
+          4.37916,
+          -3.672505650168388,
+          -17.145487800609796
+        ],
+        [
+          3.8269092280687484,
+          -3.46141400704394,
+          -16.969032157337544
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-9",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          4.37916,
+          -4.3444848355994585,
+          -18.208087800609796
+        ],
+        [
+          5.303341253890638,
+          -4.001151229767032,
+          -18.072014734840444
+        ],
+        [
+          4.887194767568278,
+          -3.3972487273683996,
+          -17.009414734840444
+        ],
+        [
+          4.37916,
+          -3.672505650168388,
+          -17.145487800609796
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-10",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.303341253890638,
+          -4.001151229767032,
+          -18.072014734840444
+        ],
+        [
+          5.84372951244767,
+          -3.3684502072977307,
+          -17.983541096556916
+        ],
+        [
+          5.337301384819289,
+          -3.123477804861116,
+          -16.920941096556916
+        ],
+        [
+          4.887194767568278,
+          -3.3972487273683996,
+          -17.009414734840444
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "mesh",
+      "source": "Maragioglio-Rinaldi IV pp.56–59 tav.5; Petrie §48; Lehner 1985, The Pyramid Tomb of Hetep-heres, pp.59–62; Edgar 1910 pp.282–285",
+      "parte": "Pozzo di servizio",
+      "numero": 0,
+      "id": "WELL-GROTTA-1-11",
+      "tipo": "Rilievo",
+      "descrizione": "Grotta: inviluppo schematico della cavità nel conglomerato",
+      "filterMetadata": false,
+      "color": "#b48a63",
+      "opacity": 0.25,
+      "vertices": [
+        [
+          5.84372951244767,
+          -3.3684502072977307,
+          -17.983541096556916
+        ],
+        [
+          6.3848321321894606,
+          -2.6599999999999997,
+          -18.09
+        ],
+        [
+          5.5900920143776505,
+          -2.6599999999999997,
+          -17.0274
+        ],
+        [
+          5.337301384819289,
+          -3.123477804861116,
+          -16.920941096556916
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
       ]
     }
   ]

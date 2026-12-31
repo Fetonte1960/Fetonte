@@ -329,6 +329,7 @@ function buildSubterranean(data){
  surface(sections.at(-1),stone);
  setSubterranean(true);
 }
+document.getElementById('wellShaft').onclick=()=>{restoreAll();setConstructionStudy(false);if(floor)floor.visible=false;stopOrbit();fitCueObjects([.18,.28,1],'WELL-',[],[],true);};
 document.getElementById('subterranean').onclick=()=>{
  restoreAll();setConstructionStudy(false);setSubterranean(true);if(floor)floor.visible=false;stopOrbit();
  const m=currentData?.metadata?.subterraneanStudy;if(!m)return;
