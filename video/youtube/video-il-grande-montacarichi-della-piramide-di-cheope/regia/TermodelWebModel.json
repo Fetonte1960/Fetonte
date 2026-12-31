@@ -1257,16 +1257,17 @@
       "baseX": -69.65513443905041,
       "baseZ": -22.09,
       "apexXYZ": [
-        45.49487,
-        -6.5,
-        124.502601020318
+        40.45072,
+        -6.4998,
+        124.5
       ],
       "portalIntersectionXYZ": [
         -52.84521,
         0.79,
         -0.69
       ],
-      "note": "Piano schematico parallelo alla faccia ideale, traslato per passare alla quota media del portale. Il vero rivestimento originario sarebbe più a nord, con arretramenti attuali non modellati. Unica faccia contestuale, esclusa da Inquadra per non rimpicciolire il modello della macchina."
+      "note": "Parte inferiore schematica parallela alla faccia ideale, traslata per passare alla quota media del portale. Parte superiore raccordata al vero apice dell'asse di studio per coincidere con il piramidion, senza spostare il portale o la base; pertanto la sagoma non è un unico piano di rilievo. Unica faccia contestuale, esclusa da Inquadra.",
+      "upperAngleDeg": 53.329337699458975
     },
     "upperPulley": {
       "positionSlopeM": 45.6937,
@@ -1404,7 +1405,7 @@
       ],
       "offsetNSM": 0.050246791632261534,
       "offsetEWM": 7.2898,
-      "note": "Asse ricavato dal rilievo originario, non dall'apice della precedente faccia nord schematica arretrata. Il grande gradino è quasi nel piano mediano E-O della piramide, ma il corridoio è spostato verso est. Visualizzazione di studio separata, non entra nella regia approvata."
+      "note": "Asse ricavato dal rilievo originario; la faccia nord contestuale è ora raccordata allo stesso apice. Il grande gradino è quasi nel piano mediano E-O della piramide, ma il corridoio è spostato verso est. Visualizzazione di studio separata, non entra nella regia approvata."
     },
     "kingChamberStudy": {
       "source": "Petrie, The Pyramids and Temples of Gizeh, §55, https://gizapyramids.org/pdf_library/petrie_gizeh.pdf#page=42",
@@ -124210,12 +124211,12 @@
     },
     {
       "kind": "mesh",
-      "source": "Sagoma contestuale della faccia nord, inclinazione nominale originale e piano traslato al portale osservato; geometria semplificata",
+      "source": "Sagoma contestuale della faccia nord: parte inferiore traslata al portale osservato; parte superiore raccordata all'apice originario di Petrie",
       "parte": "Faccia nord della piramide",
       "numero": 0,
       "id": "REF-PIRAMIDE-FACCIA-NORD",
       "tipo": "Riferimento",
-      "descrizione": "Unica faccia semitrasparente a pendenza 51,85°, con apertura indicativa in corrispondenza del portale; non ricostruzione esatta del rivestimento",
+      "descrizione": "Faccia semitrasparente schematica con apertura indicativa in corrispondenza del portale; vertice superiore coincidente con il piramidion, non ricostruzione esatta del rivestimento",
       "filterMetadata": false,
       "color": "#cdb587",
       "opacity": 0.18,
@@ -124291,9 +124292,9 @@
           1.31
         ],
         [
-          45.49487,
-          -6.5,
-          124.5026
+          40.45072,
+          -6.4998,
+          124.5
         ]
       ],
       "indices": [
