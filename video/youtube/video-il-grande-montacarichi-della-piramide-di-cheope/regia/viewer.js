@@ -49,6 +49,14 @@ function buildConstructionSection(data){
  const outlinePoints=[[x-half,y-half,z],[x+half,y-half,z],[x+half,y+half,z],[x-half,y+half,z],[x-half,y-half,z]].map(p=>new THREE.Vector3(...fromTermodelPoint(p)));
  const outline=new THREE.Line(new THREE.BufferGeometry().setFromPoints(outlinePoints),new THREE.LineBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));outline.renderOrder=206;constructionSectionGroup.add(outline);
  const marker=new THREE.Mesh(new THREE.SphereGeometry(.35,16,10),new THREE.MeshBasicMaterial({color:0x71d4ee,depthTest:false,depthWrite:false}));marker.position.set(...fromTermodelPoint([x,y,z]));marker.renderOrder=212;constructionSectionGroup.add(marker);
+
+ for(const item of m.temporaryStock?.elements||[]){
+  const ns=item.orientation==='NS'?item.lengthM:item.widthM,ew=item.orientation==='NS'?item.widthM:item.lengthM;
+  const geometry=new THREE.BoxGeometry(ns,item.heightM,ew);
+  const beam=new THREE.Mesh(geometry,new THREE.MeshStandardMaterial({color:item.color,roughness:.82}));
+  beam.position.set(...fromTermodelPoint([item.centerXY[0],item.centerXY[1],z+item.heightM/2]));constructionSectionGroup.add(beam);
+  const edges=new THREE.LineSegments(new THREE.EdgesGeometry(geometry),new THREE.LineBasicMaterial({color:0x49332b}));edges.position.copy(beam.position);constructionSectionGroup.add(edges);
+ }
  setConstructionStudy(false);
 }
 document.getElementById('constructionStudy').onclick=()=>setConstructionStudy(!constructionSectionGroup.visible);

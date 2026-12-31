@@ -1445,6 +1445,193 @@
         "lengthNSM": 13.58955320836774,
         "widthEWM": 10.48512,
         "note": "Foro ipotetico in proiezione verticale esatta dell'unione dei due pavimenti di studio, per indicazione di Diego; inclusi vano laterale e spazio di raccordo, non una cavità rilevata."
+      },
+      "temporaryStock": {
+        "elements": [
+          {
+            "id": "GRANITO-O-1",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              -11.23538
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-E-1",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              3.249740000000001
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-O-2",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              -13.185379999999999
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-E-2",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              5.199740000000001
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-O-3",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              -15.13538
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-E-3",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              7.149740000000001
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-O-4",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              -17.08538
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-E-4",
+            "type": "trave granito",
+            "centerXY": [
+              47.29574339581613,
+              9.09974
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "NS",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-N-O",
+            "type": "trave granito",
+            "centerXY": [
+              34.50096679163226,
+              -6.692819999999999
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "EW",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-N-E",
+            "type": "trave granito",
+            "centerXY": [
+              34.50096679163226,
+              -1.292819999999999
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "EW",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-S-O",
+            "type": "trave granito",
+            "centerXY": [
+              60.09052,
+              -6.692819999999999
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "EW",
+            "color": "#a95f53"
+          },
+          {
+            "id": "GRANITO-S-E",
+            "type": "trave granito",
+            "centerXY": [
+              60.09052,
+              -1.292819999999999
+            ],
+            "lengthM": 7.33,
+            "widthM": 1.3,
+            "heightM": 2.4098,
+            "orientation": "EW",
+            "color": "#a95f53"
+          },
+          {
+            "id": "COPERTURA-N",
+            "type": "elemento rappresentativo fila copertura calcarea",
+            "centerXY": [
+              64.09052,
+              -6.59282
+            ],
+            "lengthM": 5.5,
+            "widthM": 1.5,
+            "heightM": 1.6,
+            "orientation": "EW",
+            "color": "#d5c5a5"
+          },
+          {
+            "id": "COPERTURA-S",
+            "type": "elemento rappresentativo fila copertura calcarea",
+            "centerXY": [
+              64.09052,
+              -1.392819999999999
+            ],
+            "lengthM": 5.5,
+            "widthM": 1.5,
+            "heightM": 1.6,
+            "orientation": "EW",
+            "color": "#d5c5a5"
+          }
+        ],
+        "note": "Deposito temporaneo ipotetico in superficie, prima della costruzione dello Zed dal basso: 12 travi di granito esemplificative e due elementi rappresentativi delle due falde (la copertura reale è fatta di più travi, non due soli monoliti). Sezioni: granito come modello 62 t già presente; calcare nominale, non rilievo. Il numero e la disposizione sono illustrativi e non dimostrano capacità/portata del piano. In fase successiva calate nel vano; nessuna animazione né nuova regia."
       }
     }
   },
