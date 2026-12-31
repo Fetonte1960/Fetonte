@@ -22,6 +22,18 @@ Fonti: [Maragioglio–Rinaldi IV](https://gizamedia.rc.fas.harvard.edu/images/MF
 
 **Dato:** M&R IV pp.31–34 descrivono i tre blocchi di granito, lunghezza complessiva superstite circa 4,54 m. Il vano dell'ascendente è la sede ipotizzata del cassone; i blocchi non possono occuparne contemporaneamente la zona di corsa.
 
+**Risposta di Diego:** i blocchi di granito rientrerebbero nelle opere finali, realizzate dopo l'esaurimento della funzione di cantiere del montacarichi, per ostruire l'accesso e predisporre la funzionalità finale del monumento. Durante le operazioni di sollevamento il passaggio doveva invece rimanere libero.
+
+**Riscontro da verificare:** modalità di posa tardiva dei tre blocchi, passaggio dalla Grande Galleria verso l'ascendente, posizione degli arresti e successione delle chiusure. Perché granito invece di calcare resta una questione accessoria da approfondire.
+
+**Stato:** funzione finale di chiusura proposta; verifica di sequenza aperta.
+
+## 03. Gradino nel corridoio della Camera della Regina
+
+**Obiezione:** la Camera della Regina è stata interpretata come sede dell'argano per il recupero del contrappeso. Perché il corridoio che conduce alla camera presenta un leggero dislivello e poi un gradino di circa mezzo metro? Quale esigenza concreta del sistema li renderebbe utili?
+
+**Dato:** nel modello la parte principale del corridoio presenta un calo di circa 8 cm su 28,10 m; il salto terminale è dell'ordine di 0,50 m. Il corridoio è interpretato come percorso delle funi di recupero, ma questa sola funzione non spiega ancora il profilo del pavimento.
+
 **Risposta di Diego:** da raccogliere.
 
 **Stato:** aperta.
