@@ -35,6 +35,8 @@ function setScene(i){
  frame.setAttribute('aria-hidden',String(!isModel));
  frame.tabIndex=isModel?0:-1;
  still.classList.toggle('active',!isModel);
+ document.querySelector('main').classList.toggle('stills',!isModel);
+ document.getElementById('bar').hidden=!isModel;
  // Non ricaricare il viewer quando si cambia scena: conserva la vista manuale.
  if(isModel){
   if(ready&&!frame.contentDocument.querySelector('main').classList.contains('overview'))prepareModel();
