@@ -14,19 +14,20 @@ function prepareModel(){
   if(!d.getElementById('erodotoCompact')){const st=d.createElement('style');st.id='erodotoCompact';st.textContent='main.presentation.overview{grid-template-rows:minmax(0,1fr)!important}#overviewBar,main>header,main>footer{display:none!important}';d.head.append(st);}
   if(!main.classList.contains('overview'))overview.click();
   ready=main.classList.contains('overview');
-  if(ready){sub.disabled=false;zero.disabled=false;pano.disabled=false;notice.hidden=true;frame.contentWindow.addEventListener('keydown',handleKey,true);return true;}
+  if(ready){frame.classList.remove('pending');sub.disabled=false;zero.disabled=false;pano.disabled=false;notice.hidden=true;frame.contentWindow.addEventListener('keydown',handleKey,true);return true;}
  }catch(e){notice.textContent='Apri il modello dal sito Fetonte.it; integrazione non disponibile.';console.error(e);}
  return false;
 }
-frame.addEventListener('load',()=>{
- ready=false;sub.disabled=true;zero.disabled=true;pano.disabled=true;
+function awaitModel(){
+ ready=false;frame.classList.add('pending');sub.disabled=true;zero.disabled=true;pano.disabled=true;
  if(interval)clearInterval(interval);
  if(prepareModel())return;
  interval=setInterval(()=>{if(prepareModel()){clearInterval(interval);interval=null;}else{
   const s=frame.contentDocument?.getElementById('status');
   if(s?.textContent?.startsWith('Errore:')){notice.textContent=s.textContent;clearInterval(interval);interval=null;}
  }},150);
-});
+}
+frame.addEventListener('load',awaitModel);
 function setScene(i){
  scene=Math.max(-1,Math.min(i,images.length-1));
  const isModel=scene===-1;
@@ -53,7 +54,8 @@ function handleKey(e){if(e.repeat)return;if(scene<0){if(e.key==='Escape'){e.prev
 }
 pano.onclick=()=>{setScene(-1);if(!ready)return;prepareModel();frame.contentDocument.querySelector('#overviewBar [data-overview="home"]')?.click();};
 sub.onclick=()=>{if(!ready)return;prepareModel();frame.contentDocument.querySelector('#overviewBar [data-overview="subterranean"]')?.click();};
-zero.onclick=()=>{if(!ready)return;prepareModel();frame.contentDocument.getElementById('junction')?.click();frame.contentWindow.erodotoWaterStudy?.(true);frame.contentDocument.querySelector('canvas')?.focus({preventScroll:true});};
+zero.onclick=()=>{if(!ready)return;prepareModel();if(typeof frame.contentWindow.erodotoWaterStudy==='function')frame.contentWindow.erodotoWaterStudy(true);else frame.contentDocument.querySelector('#overviewBar [data-overview="junction"]')?.click();frame.contentDocument.querySelector('canvas')?.focus({preventScroll:true});};
 next.onclick=()=>{if(scene<images.length-1)setScene(scene+1);};back.onclick=()=>setScene(scene-1);modelBtn.onclick=()=>setScene(-1);
 window.addEventListener('keydown',handleKey,true);
 setScene(-1);
+awaitModel();

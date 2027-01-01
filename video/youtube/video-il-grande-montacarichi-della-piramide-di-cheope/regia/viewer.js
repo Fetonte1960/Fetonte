@@ -887,7 +887,7 @@ window.addEventListener('keydown',event=>{
  window.initializeWaterWorkers=function(){buildPeople();people.visible=true;cutFillingOpening();};
  window.erodotoWaterStudy=function(on){
   window.initializeWaterWorkers();
-  if(on){cancelCueTransition();stopOrbit();const target=vec([-.85,-.35,-1.55]);controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-7.3,4.4,8.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();}
+  if(on){cancelCueTransition();const fromPosition=camera.position.clone(),fromTarget=controls.target.clone();stopOrbit();const target=vec([-.85,-.35,-1.55]);controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-7.3,4.4,8.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();startCueTransition(fromPosition,fromTarget,1400);}
  };
 
 }
