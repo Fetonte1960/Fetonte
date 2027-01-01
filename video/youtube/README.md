@@ -4,6 +4,8 @@ Archivio pubblico di lavoro dei video di Fetonte: progetti, schede, descrizioni 
 
 ## Video-progetti
 
+- [Erodoto: il canale di Cheope](video-erodoto-il-canale-di-cheope/README.md): progetto aperto il 1 gennaio 2027; testimonianza di Erodoto, camera sotterranea, cava, Wadi centrale e confronto altimetrico.
+
 - [Il grande montacarichi della piramide di Cheope](video-il-grande-montacarichi-della-piramide-di-cheope/README.md): progetto aperto il 29 dicembre 2026; contrappesi ad acqua, argano di recupero, incavi di arresto, rinvii e verifiche geometriche/meccaniche preliminari per il modello 3D.
 
 - [Fetonte e il diluvio che distrusse Ninive](video-progetto-fetonte-e-il-diluvio-che-distrusse-ninive/README.md): progetto aperto il 28 dicembre 2026; Naum, tradizione di Diodoro, archeologia del 612 a.C. e anomalie naturali contemporanee.
