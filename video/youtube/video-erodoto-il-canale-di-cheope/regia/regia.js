@@ -51,8 +51,8 @@ function handleKey(e){if(e.repeat)return;if(scene<0){if(e.key==='Escape'){e.prev
  else if(e.key==='ArrowLeft'||e.key==='Backspace'){e.preventDefault();e.stopImmediatePropagation();setScene(scene-1);}
  else if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();setScene(-1);}
 }
-sub.onclick=()=>{if(!ready)return;prepareModel();frame.contentDocument.querySelector('#overviewBar [data-overview="subterranean"]')?.click();};
-zero.onclick=()=>{if(!ready)return;prepareModel();frame.contentDocument.getElementById('junction')?.click();frame.contentDocument.querySelector('canvas')?.focus({preventScroll:true});};
+sub.onclick=()=>{if(!ready)return;prepareModel();frame.contentWindow.erodotoWaterStudy?.(false);frame.contentDocument.querySelector('#overviewBar [data-overview="subterranean"]')?.click();};
+zero.onclick=()=>{if(!ready)return;prepareModel();frame.contentDocument.getElementById('junction')?.click();frame.contentWindow.erodotoWaterStudy?.(true);frame.contentDocument.querySelector('canvas')?.focus({preventScroll:true});};
 next.onclick=()=>{if(scene<images.length-1)setScene(scene+1);};back.onclick=()=>setScene(scene-1);modelBtn.onclick=()=>setScene(-1);
 window.addEventListener('keydown',handleKey,true);
 setScene(-1);

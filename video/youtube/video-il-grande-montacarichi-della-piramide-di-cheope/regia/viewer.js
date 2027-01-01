@@ -821,6 +821,66 @@ window.addEventListener('keydown',event=>{
  }
 },true);
 
+// Studio statico Erodoto: soltanto nella regia incorporata, non modifica la geometria rilevata.
+if(new URLSearchParams(location.search).get('studio')==='erodoto'){
+ const people=new THREE.Group();people.name='Erodoto - ipotesi passaggio acqua';people.visible=false;scene.add(people);
+ const skin=new THREE.MeshStandardMaterial({color:0xb97946,roughness:.88}),cloth=new THREE.MeshStandardMaterial({color:0xe9dbc0,roughness:1}),hair=new THREE.MeshStandardMaterial({color:0x49332b}),wood=new THREE.MeshStandardMaterial({color:0x80502b,roughness:.85}),water=new THREE.MeshStandardMaterial({color:0x32bde9,roughness:.25,transparent:true,opacity:.85});
+ const vec=p=>new THREE.Vector3(...fromTermodelPoint(p));
+ function ball(p,r,mat,s=[1,1,1]){
+  const m=new THREE.Mesh(new THREE.SphereGeometry(r,12,8),mat);m.position.copy(vec(p));m.scale.set(s[0],s[2],s[1]);people.add(m);return m;
+ }
+ function limb(a,b,r,mat){
+  const A=vec(a),B=vec(b),d=B.clone().sub(A),n=d.length();if(n<.001)return;
+  const m=new THREE.Mesh(new THREE.CylinderGeometry(r*.88,r,n,9),mat);m.position.copy(A.clone().add(B).multiplyScalar(.5));m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());people.add(m);
+ }
+ function bucket(p,tilt=0,axis='x'){
+  const group=new THREE.Group();group.position.copy(vec(p));group.rotation[axis]=tilt;
+  const b=new THREE.Mesh(new THREE.CylinderGeometry(.13,.095,.23,12,1,true),wood);group.add(b);
+  const base=new THREE.Mesh(new THREE.CircleGeometry(.098,12),wood);base.rotation.x=-Math.PI/2;base.position.y=-.114;group.add(base);
+  const surface=new THREE.Mesh(new THREE.CircleGeometry(.122,12),water);surface.rotation.x=-Math.PI/2;surface.position.y=.075;group.add(surface);
+  const h=new THREE.Mesh(new THREE.TorusGeometry(.117,.012,5,12,Math.PI),wood);h.position.y=.105;group.add(h);
+  people.add(group);
+ }
+ // h è l'altezza della posa (accosciata nei passaggi bassi), non la statura anagrafica.
+ function figure(x,y,z,h,hand1,hand2,stance='shaft'){
+  const P=(u,v,w)=>[x+u,y+v,z+w*h];
+  const hip=P(0,0,.53),shoulder=P(0,0,.77),head=P(0,0,.92);
+  limb(hip,shoulder,.14,skin);ball(head,.105,skin,[1,1,1]);ball(P(0,0,.965),.109,hair,[1,1,.65]);
+  const skirt=new THREE.Mesh(new THREE.CylinderGeometry(.135,.19,.28*h,12),cloth);skirt.position.copy(vec(P(0,0,.46)));people.add(skirt);
+  for(const sign of [-1,1]){
+   const hipSide=P(sign*.08,0,.43),knee=stance==='shaft'?P(sign*.22,0,.22):P(sign*.11,.15,.23),foot=stance==='shaft'?P(sign*.28,0,.06):P(sign*.11,-.03,.04);
+   limb(hipSide,knee,.057,skin);limb(knee,foot,.048,skin);ball(foot,.055,skin,[1,1.3,.55]);
+  }
+  for(const [sign,hand] of [[-1,hand1],[1,hand2]]){
+   const sh=P(sign*.135,0,.76),el=[(sh[0]+hand[0])/2,(sh[1]+hand[1])/2,(sh[2]+hand[2])/2-.06];
+   limb(sh,el,.044,skin);limb(el,hand,.038,skin);ball(hand,.047,skin);
+  }
+ }
+ function buildPeople(){
+  if(people.children.length)return;
+  // Catena all'imbocco del pozzo verticale: sezione 0,71 m, figure aderenti e recipienti piccoli.
+  for(const z of [-5.95,-4.18,-2.41]){
+   figure(.029,-1.51,z,1.55,[-.10,-1.51,z+1.62],[.16,-1.51,z+.27]);bucket([-.10,-1.49,z+1.70]);
+  }
+  // Operatore accovacciato nel raccordo basso del pozzo, altri sulla banchina e presso l'ascendente.
+  figure(.029,-.82,-.66,.57,[-.10,-1.19,-.20],[.14,-.43,-.23],'crouch');bucket([.02,-.40,-.22]);
+  figure(.75,.00,.72,1.22,[.44,.05,.80],[.04,.10,.46],'crouch');bucket([.10,.10,.54]);
+  figure(-.72,.79,-.43,1.06,[-.36,.40,.25],[-1.28,.77,.24],'crouch');bucket([-1.22,.78,.28]);
+  figure(-1.78,.79,-.87,.88,[-1.98,.59,-.11],[-2.40,.79,.07],'crouch');bucket([-2.43,.79,.14],-.85,'z');
+  // Filo d'acqua schematico verso la testata a monte del cassone, scoperto solo in questa vista.
+  limb([-2.51,.79,.09],[-2.76,.79,-.19],.027,water);
+ }
+ let savedCover=[];
+ window.erodotoWaterStudy=function(on){
+  if(on){buildPeople();people.visible=true;
+   // Apertura illustrativa: il coperchio del cassone esistente viene nascosto temporaneamente.
+   if(!savedCover.length){for(const g of [modelGroup,edgeGroup])for(const o of g.children){if((o.userData.id||o.userData.filter?.id)==='MECC-AS-CASSONE-COPERCHIO'){savedCover.push([o,o.visible]);o.visible=false;}}}
+   else for(const [o] of savedCover)o.visible=false;
+   cancelCueTransition();stopOrbit();const target=vec([-.85,-.35,-1.55]);controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-7.3,4.4,8.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();
+  }else{people.visible=false;for(const [o,v] of savedCover)o.visible=v;savedCover=[];}
+ };
+}
+
 controls.autoRotateSpeed=1.6;
 renderer.setAnimationLoop(()=>{updateCueTransition();controls.update();renderer.render(scene,camera);});
 try {
