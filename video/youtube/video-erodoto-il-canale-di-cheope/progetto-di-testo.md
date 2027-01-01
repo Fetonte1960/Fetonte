@@ -22,3 +22,11 @@ Il cantiere, nel quadro ipotizzato della tettonica trasglaciale, incontra diffic
 ## Nota per l'AI
 
 Seguire la [regola editoriale](../REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md) e sviluppare il parlato sotto la guida di Diego. Leggere il dossier §12 per i vincoli. Distinguere i dati testuali, le misure e le due ipotesi; non attribuire parole o osservazioni non dichiarate a Erodoto.
+
+## Formulazione finale dell'ipotesi di Diego (1 gennaio 2027)
+
+Di fronte al progressivo sollevamento della piana di Giza e alla conseguente carenza d'acqua, indispensabile, nella nostra ricostruzione, al funzionamento dei montacarichi, Cheope avrebbe avviato un'opera per condurre le acque del Nilo il più vicino possibile alla Grande Piramide. Il progetto avrebbe sfruttato depressioni naturali già esistenti, come il Wadi centrale, raccordandole al bacino creato dall'estrazione delle pietre nella grande cava a sud della piramide. Restava da superare il tratto finale fra la cava e il monumento: a questo scopo sarebbe stata iniziata, dalla camera sotterranea, una galleria diretta verso sud. Il cunicolo cieco e il tratto mancante rappresenterebbero quindi le tracce di quel progetto rimasto incompiuto.
+
+La quasi coincidenza delle quote attuali (cava circa 31 m slm, camera circa 30 m slm) e la direzione del cunicolo sono il punto centrale della verifica topografica, non una dimostrazione dell'afflusso antico.
+
+La prima bozza di sezione tecnica composita è stata consegnata a Diego; non è ancora una tavola definitiva approvata. Il disegno distingue la quota di confronto dal livello dell'acqua antico e il tratto rilevato dalla proiezione ipotetica.
