@@ -821,8 +821,8 @@ window.addEventListener('keydown',event=>{
  }
 },true);
 
-// Studio statico Erodoto: soltanto nella regia incorporata, non modifica la geometria rilevata.
-if(new URLSearchParams(location.search).get('studio')==='erodoto'){
+// Modello funzionale: catena ipotetica permanente al Punto zero, distinta dal rilievo.
+{
  const people=new THREE.Group();people.name='Erodoto - ipotesi passaggio acqua';people.visible=false;scene.add(people);
  const skin=new THREE.MeshStandardMaterial({color:0xb97946,roughness:.88}),cloth=new THREE.MeshStandardMaterial({color:0xe9dbc0,roughness:1}),hair=new THREE.MeshStandardMaterial({color:0x49332b}),wood=new THREE.MeshStandardMaterial({color:0x80502b,roughness:.85}),water=new THREE.MeshStandardMaterial({color:0x32bde9,roughness:.25,transparent:true,opacity:.85});
  const vec=p=>new THREE.Vector3(...fromTermodelPoint(p));
@@ -870,15 +870,26 @@ if(new URLSearchParams(location.search).get('studio')==='erodoto'){
   // Filo d'acqua schematico verso la testata a monte del cassone, scoperto solo in questa vista.
   limb([-2.51,.79,.09],[-2.76,.79,-.19],.027,water);
  }
- let savedCover=[];
+ // Ricava una piccola apertura di riempimento alla testata alta: la copertura resta presente sul resto del cassone.
+ function cutFillingOpening(){
+  const id='MECC-AS-CASSONE-COPERCHIO',mesh=modelGroup.children.find(o=>(o.userData.id||o.userData.filter?.id)===id);
+  if(!mesh||mesh.userData.fillingOpening)return;
+  const g=mesh.geometry,attr=g.getAttribute('position'),angle=THREE.MathUtils.degToRad(currentData.metadata.inclinationDeg||26.05),axis=new THREE.Vector3(Math.cos(angle),Math.sin(angle),0),q=new THREE.Vector3();
+  let lo=Infinity,hi=-Infinity;
+  for(let i=0;i<attr.count;i++){q.fromBufferAttribute(attr,i);const t=q.dot(axis);lo=Math.min(lo,t);hi=Math.max(hi,t);}
+  if(hi-lo<.65)return;
+  const opening=.60,scale=(hi-lo-opening)/(hi-lo);
+  for(let i=0;i<attr.count;i++){q.fromBufferAttribute(attr,i);const t=q.dot(axis);q.addScaledVector(axis,(t-lo)*(scale-1));attr.setXYZ(i,q.x,q.y,q.z);}
+  attr.needsUpdate=true;g.computeVertexNormals();g.computeBoundingBox();g.computeBoundingSphere();mesh.userData.fillingOpening=true;
+  const edge=edgeGroup.children.find(o=>(o.userData.id||o.userData.filter?.id)===id);
+  if(edge){edge.geometry.dispose();edge.geometry=new THREE.EdgesGeometry(g,20);}
+ }
+ window.initializeWaterWorkers=function(){buildPeople();people.visible=true;cutFillingOpening();};
  window.erodotoWaterStudy=function(on){
-  if(on){buildPeople();people.visible=true;
-   // Apertura illustrativa: il coperchio del cassone esistente viene nascosto temporaneamente.
-   if(!savedCover.length){for(const g of [modelGroup,edgeGroup])for(const o of g.children){if((o.userData.id||o.userData.filter?.id)==='MECC-AS-CASSONE-COPERCHIO'){savedCover.push([o,o.visible]);o.visible=false;}}}
-   else for(const [o] of savedCover)o.visible=false;
-   cancelCueTransition();stopOrbit();const target=vec([-.85,-.35,-1.55]);controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-7.3,4.4,8.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();
-  }else{people.visible=false;for(const [o,v] of savedCover)o.visible=v;savedCover=[];}
+  window.initializeWaterWorkers();
+  if(on){cancelCueTransition();stopOrbit();const target=vec([-.85,-.35,-1.55]);controls.target.copy(target);camera.up.set(0,1,0);camera.position.copy(target.clone().add(new THREE.Vector3(-7.3,4.4,8.5)));camera.near=.005;camera.updateProjectionMatrix();controls.update();}
  };
+
 }
 
 controls.autoRotateSpeed=1.6;
@@ -887,4 +898,5 @@ try {
   const response=await fetch('./TermodelWebModel.json',{cache:'no-store'});
   if(!response.ok)throw new Error('HTTP '+response.status);
   renderModelData(await response.json());
+  window.initializeWaterWorkers?.();
 } catch(error){status.textContent='Errore: '+error.message;console.error(error);}
