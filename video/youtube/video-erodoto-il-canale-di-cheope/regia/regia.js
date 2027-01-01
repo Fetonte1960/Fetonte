@@ -2,7 +2,7 @@
 const frame=document.getElementById('model'),still=document.getElementById('still'),notice=document.getElementById('notice'),status=document.getElementById('status'),next=document.getElementById('next'),back=document.getElementById('back'),modelBtn=document.getElementById('modelBtn'),sub=document.getElementById('sub'),zero=document.getElementById('zero');
 // La regia mantiene una sola istanza del viewer originale nello stesso dominio.
 // La modalità 3D è manuale: barra spaziatrice e zoom non cambiano la scena.
-const images=[{src:'sezione-erodoto-nilo.svg',alt:'Sezione tecnica: cava, wadi, quota ipotetica del Nilo, camera sotterranea e tratto mancante',title:'Il canale di Cheope · sezione di studio'}];
+const images=[{src:'erodoto-124.svg',alt:'Erodoto, Storie II 124,4: vani sotterranei e canale dal Nilo',title:'Erodoto · il canale dal Nilo'},{src:'sezione-erodoto-nilo.svg',alt:'Sezione tecnica: cava, wadi, quota ipotetica del Nilo, camera sotterranea e tratto mancante',title:'Il canale di Cheope · sezione di studio'}];
 let scene=-1,ready=false,interval=null;sub.disabled=true;zero.disabled=true;
 function prepareModel(){
  try {
