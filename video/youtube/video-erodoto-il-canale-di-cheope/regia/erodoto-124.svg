@@ -1,10 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<rect width="1600" height="900" fill="#faf8f3"/><rect x="76" y="106" width="9" height="695" fill="#b77916"/>
-<g font-family="DejaVu Sans" fill="#162d3e"><text x="127" y="170" font-size="54" font-weight="bold">Erodoto</text><text x="129" y="218" font-size="30" fill="#88713c">Storie · Libro II, 124, 4</text>
-<text x="128" y="316" font-family="DejaVu Serif" font-size="48">«… i vani sotterranei sulla collina</text>
-<text x="128" y="390" font-family="DejaVu Serif" font-size="48">dove sorgono le piramidi; il re li destinava</text>
-<text x="128" y="464" font-family="DejaVu Serif" font-size="48">alla propria sepoltura e li circondò d’acqua,</text>
-<rect x="117" y="496" width="1333" height="80" rx="8" fill="#e1f3fc"/>
-<text x="128" y="551" font-family="DejaVu Serif" font-size="48" font-weight="bold" fill="#185983">conducendovi un canale dal Nilo.»</text>
-<text x="129" y="707" font-size="22" fill="#52636f">Traduzione italiana di servizio dalla versione di A. D. Godley.</text>
-<text x="129" y="741" font-size="20" fill="#52636f">Erodoto riferisce la tradizione raccolta in Egitto.</text></g></svg>
+<rect width="1600" height="900" fill="#faf8f3"/>
+<rect x="64" y="75" width="9" height="742" fill="#b77916"/>
+<g font-family="DejaVu Serif" font-size="63" fill="#162d3e">
+<text x="116" y="156">«… i vani sotterranei sulla collina</text>
+<text x="116" y="255">dove sorgono le piramidi;</text>
+<text x="116" y="354">il re li destinava alla propria sepoltura</text>
+<text x="116" y="453">e li circondò d’acqua,</text>
+<rect x="100" y="485" width="1425" height="110" rx="8" fill="#e1f3fc"/>
+<text x="116" y="559" font-weight="bold" fill="#185983">conducendovi un canale dal Nilo.»</text>
+</g><path d="M116 701H1500" stroke="#c6bdab" stroke-width="1.5"/>
+<g font-family="DejaVu Sans" fill="#52636f"><text x="116" y="751" font-size="34" font-weight="bold">Erodoto, Storie · II, 124, 4</text>
+<text x="116" y="793" font-size="23">Traduzione italiana di servizio dalla versione di A. D. Godley.</text>
+<text x="116" y="828" font-size="21">Erodoto riferisce la tradizione raccolta in Egitto.</text></g></svg>
