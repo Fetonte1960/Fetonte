@@ -8,7 +8,7 @@ Mettere alla prova due ipotesi distinte: il canale descritto da Erodoto sarebbe 
 
 - [Dossier canonico di ingegneria inversa, §12 e precisazioni](../video-il-grande-montacarichi-della-piramide-di-cheope/ragionamenti-cantiere.md#12-il-canale-di-erodoto-la-cava-e-il-wadi-centrale-1-gennaio-2027)
 - [Modello tridimensionale](https://fetonte.it/video/youtube/video-il-grande-montacarichi-della-piramide-di-cheope/regia/)
-- [Scaletta e immagine centrale in preparazione](progetto-di-testo.md)
+- [Scaletta e immagine centrale in preparazione](progetto-di-testo.md) · [Regia mista](regia/) (3D libero con barra delle viste, pulsante Sequenza immagini)
 - [Fonti](fonti.md)
 - [Regola editoriale](../REGOLA-ARCHIVIAZIONE-E-RIFERIMENTI.md)
 

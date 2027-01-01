@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <pattern id="rock" width="35" height="19" patternUnits="userSpaceOnUse"><path d="M0 16L35 16M5 0L12 16M25 16L30 19" fill="none" stroke="#a9a08c" stroke-opacity=".22" stroke-width="1"/></pattern>
+ <pattern id="masonry" width="44" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H44M0 20H44M22 0V20" stroke="#a59a80" stroke-opacity=".6" fill="none" stroke-width="1"/></pattern>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6Z" fill="#26465d"/></marker>
+ <marker id="goldArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6Z" fill="#b77916"/></marker>
+ <clipPath id="topclip"><rect x="95" y="185" width="1425" height="580"/></clipPath>
+</defs>
+<rect width="1600" height="900" fill="#faf8f3"/>
+<text x="75" y="76" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#162d3e">Erodoto: il canale di Cheope</text>
+<text x="77" y="119" font-family="DejaVu Sans" font-size="24" fill="#52636f">Confronto altimetrico • sezione di studio schematica</text>
+<g font-family="DejaVu Sans" font-size="17" fill="#667a83">
+<path d="M90 432H1525 M90 577H1525 M90 622H1525 M90 647H1525" stroke="#c3cdd0" stroke-width="1.5" stroke-dasharray="5 7"/>
+<text x="80" y="410" text-anchor="end" font-weight="bold">60 m</text>
+<text x="80" y="570" text-anchor="end">31 m</text>
+<text x="80" y="627" text-anchor="end">21 m</text>
+<text x="80" y="665" text-anchor="end">16 m</text>
+<text x="79" y="205" font-size="15" text-anchor="end">m slm</text>
+</g>
+<!-- Ground section, Wadi to quarry then rising plateau -->
+<path d="M90 647L155 647Q197 646 224 622Q256 618 284 622L325 626Q359 611 387 598Q420 578 455 577 L600 577Q635 563 663 542L714 523 780 532 837 502 900 486 946 465 1007 446 1075 432H1518V763H90Z" fill="#ded3bb"/>
+<path d="M90 647L155 647Q197 646 224 622Q256 618 284 622L325 626Q359 611 387 598Q420 578 455 577 L600 577Q635 563 663 542L714 523 780 532 837 502 900 486 946 465 1007 446 1075 432H1518V763H90Z" fill="url(#rock)"/>
+<path d="M90 647L155 647Q197 646 224 622Q256 618 284 622L325 626Q359 611 387 598Q420 578 455 577 L600 577Q635 563 663 542L714 523 780 532 837 502 900 486 946 465 1007 446 1075 432H1518" fill="none" stroke="#625c4f" stroke-width="3.5"/>
+<!-- Hypothetical ancient water level referenced to present section -->
+<path d="M90 574.5H606L600 577H455Q420 578 387 598Q359 611 325 626L284 622Q256 618 224 622Q197 646 155 647H90Z" fill="#60bce3" fill-opacity="0.72" stroke="none"/>
+<path d="M90 574.5H610" stroke="#167eb5" stroke-width="2.7"/>
+<rect x="96" y="338" width="510" height="77" rx="8" fill="#e1f3fc" stroke="#67aecd" stroke-width="1.5"/>
+<text x="114" y="365" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#185983">Livello ipotetico del Nilo</text>
+<text x="114" y="391" font-family="DejaVu Sans" font-size="18" fill="#185983">al tempo di Cheope ≈31 m (riferimento attuale)</text>
+<path d="M99 415V565" stroke="#167eb5" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+
+<!-- pyramid cross-section upper part cropped -->
+<g clip-path="url(#topclip)">
+<path d="M1075 432L1297 -300L1518 432Z" fill="#e8ddc0" stroke="#665f50" stroke-width="3.5"/>
+<path d="M1075 432L1297 -300L1518 432Z" fill="url(#masonry)"/>
+</g>
+<path d="M1150 185H1443" stroke="#8a806c" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="1297" y="166" fill="#52636f" font-family="DejaVu Sans" font-size="17" text-anchor="middle">Sommità non rappresentata</text>
+<text x="1297" y="278" text-anchor="middle" fill="#162d3e" font-family="DejaVu Sans" font-size="33" font-weight="bold">CHEOPE</text>
+<text x="1300" y="412" text-anchor="middle" fill="#162d3e" font-family="DejaVu Sans" font-size="20" font-weight="bold">Base ≈ 60 m</text>
+<!-- 30m reference underneath; only datum no actual water depiction -->
+<path d="M378 582H1500" stroke="#4689b4" stroke-width="2.5" stroke-dasharray="4 8"/>
+<text x="390" y="665" fill="#185983" font-family="DejaVu Sans" font-size="19" font-weight="bold">Quota del cunicolo ≈ 30 m slm</text>
+<path d="M505 649L505 595" stroke="#4689b4" stroke-width="1.5"/>
+<!-- known tunnels in pure section: north right, south left -->
+<path d="M1470 375L1410 451L1330 570L1304 570" stroke="#304958" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M1470 375L1410 451L1330 570L1304 570" stroke="#f8f6f0" stroke-width="3" stroke-linecap="round" fill="none"/>
+<rect x="1284" y="562" width="24" height="20" rx="0.5" fill="#fdfcf8" stroke="#304958" stroke-width="2.7"/>
+<path d="M1284 579H1256" stroke="#295b66" stroke-width="7" stroke-linecap="butt"/><path d="M1284 579H1256" stroke="#fdfcf8" stroke-width="3" />
+<path d="M1300 582V594H1295V582" fill="#fdfcf8" stroke="#304958" stroke-width="1.7"/>
+<!-- projected, unbuilt -->
+<path d="M1256 579L610 579" stroke="#b77916" stroke-width="3.5" stroke-dasharray="12 10" fill="none" marker-end="url(#goldArrow)"/>
+<path d="M1256 596V616M610 596V616M610 607H1256" stroke="#8d681d" stroke-width="1.2" fill="none"/>
+<rect x="763" y="587" width="335" height="46" rx="5" fill="#faf8f3" fill-opacity=".92"/>
+<text x="930" y="605" font-family="DejaVu Sans" font-size="18" font-weight="bold" text-anchor="middle" fill="#8d681d">TRATTO MANCANTE</text>
+<text x="930" y="625" font-family="DejaVu Sans" font-size="15.5" text-anchor="middle" fill="#8d681d">≈390 m dalla cava (stima cartografica)</text>
+<!-- labels -->
+<g font-family="DejaVu Sans" fill="#162d3e">
+<text x="217" y="500" font-size="26" text-anchor="middle" font-weight="bold">Wadi centrale</text>
+<text x="217" y="528" font-size="18" text-anchor="middle">≈21 m presso il cimitero</text>
+<path d="M217 543L250 615" stroke="#26465d" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="525" y="465" font-size="28" font-weight="bold" text-anchor="middle">Cava di Cheope</text>
+<text x="525" y="497" font-size="24" font-weight="bold" fill="#185983" text-anchor="middle">≈31 m slm</text>
+<text x="525" y="521" font-size="17" text-anchor="middle">Superficie attuale</text>
+<path d="M525 530V569" stroke="#26465d" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="1297" y="687" font-size="23" text-anchor="middle" font-weight="bold">Camera sotterranea</text>
+<text x="1297" y="714" font-size="23" text-anchor="middle" font-weight="bold" fill="#185983">≈30 m slm</text>
+<path d="M1297 660V590" stroke="#26465d" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1092" y="510" font-size="19" font-weight="bold" text-anchor="middle">Cunicolo cieco</text>
+<text x="1092" y="533" font-size="17" text-anchor="middle">16,4 m rilevati</text>
+<path d="M1160 532L1266 572" stroke="#26465d" stroke-width="1.7" marker-end="url(#arrow)" fill="none"/>
+<text x="94" y="696" font-size="18" font-weight="bold">Pianura</text>
+<text x="94" y="721" font-size="18">≈16 m slm</text>
+</g>
+<!-- footer -->
+<rect x="0" y="781" width="1600" height="119" fill="#edf0ef"/>
+<g font-family="DejaVu Sans" font-size="16" fill="#374b55">
+<path d="M76 807H130" stroke="#295b66" stroke-width="5"/><text x="139" y="813">Cunicolo rilevato</text>
+<path d="M389 807H443" stroke="#b77916" stroke-width="3" stroke-dasharray="11 8"/><text x="452" y="813">Collegamento ipotetico, non rilevato</text>
+<path d="M914 807H968" stroke="#4689b4" stroke-width="2.5" stroke-dasharray="4 8"/><text x="977" y="813">Quota di riferimento della camera</text>
+<text x="76" y="850" font-size="15">Sezione composita da Wadi a cava e Cheope, non in scala planimetrica. Quote moderne indicative; livello idrico azzurro ipotetico.</text>
+<text x="76" y="874" font-size="14">Fonti: Google Earth (01/01/2027); Maragioglio–Rinaldi, Parte IV; Mark Lehner, Lake Khufu (2020), fig. 11.4; AERA.</text>
+</g>
+</svg>
