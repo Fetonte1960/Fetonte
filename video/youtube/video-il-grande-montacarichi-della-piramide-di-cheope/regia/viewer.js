@@ -778,7 +778,8 @@ function focusOverview(name){
   queen:[[[m.queenChamber.northEastXYZ[0]-2,-5.7,-2],[m.queenChamber.northEastXYZ[0]+7,2.4,6.6]],[-.7,.48,1]],
   king:[[[33,-10.8,16],[55.2,3.8,28]],[-.60,.55,1]],
   zsite:[[[30,-19,35],[69,13,44]],[.25,.84,1]],
-  junction:[[[-43,-5.5,-25],[29,5.5,12]],[.10,.28,1]]
+  junction:[[[-43,-5.5,-25],[29,5.5,12]],[.10,.28,1]],
+  zero:[[[-3.4,-2.0,-6.1],[1.0,1.8,2.1]],[-.73,.44,1]]
  };
  if(name==='home'&&overviewHome){camera.position.copy(overviewHome.position);controls.target.copy(overviewHome.target);controls.update();}
  else if(zones[name]){
