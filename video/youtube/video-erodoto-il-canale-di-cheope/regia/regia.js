@@ -1,9 +1,9 @@
 'use strict';
-const frame=document.getElementById('model'),still=document.getElementById('still'),notice=document.getElementById('notice'),status=document.getElementById('status'),next=document.getElementById('next'),back=document.getElementById('back'),modelBtn=document.getElementById('modelBtn'),sub=document.getElementById('sub');
+const frame=document.getElementById('model'),still=document.getElementById('still'),notice=document.getElementById('notice'),status=document.getElementById('status'),next=document.getElementById('next'),back=document.getElementById('back'),modelBtn=document.getElementById('modelBtn'),sub=document.getElementById('sub'),zero=document.getElementById('zero');
 // La regia mantiene una sola istanza del viewer originale nello stesso dominio.
 // La modalità 3D è manuale: barra spaziatrice e zoom non cambiano la scena.
 const images=[{src:'sezione-erodoto-nilo.svg',alt:'Sezione tecnica: cava, wadi, quota ipotetica del Nilo, camera sotterranea e tratto mancante',title:'Il canale di Cheope · sezione di studio'}];
-let scene=-1,ready=false,interval=null;sub.disabled=true;
+let scene=-1,ready=false,interval=null;sub.disabled=true;zero.disabled=true;
 function prepareModel(){
  try {
   const d=frame.contentDocument,s=d?.getElementById('status');
@@ -14,12 +14,12 @@ function prepareModel(){
   if(!d.getElementById('erodotoCompact')){const st=d.createElement('style');st.id='erodotoCompact';st.textContent='main.presentation.overview{grid-template-rows:minmax(0,1fr)!important}#overviewBar,main>header,main>footer{display:none!important}';d.head.append(st);}
   if(!main.classList.contains('overview'))overview.click();
   ready=main.classList.contains('overview');
-  if(ready){sub.disabled=false;notice.hidden=true;frame.contentWindow.addEventListener('keydown',handleKey,true);return true;}
+  if(ready){sub.disabled=false;zero.disabled=false;notice.hidden=true;frame.contentWindow.addEventListener('keydown',handleKey,true);return true;}
  }catch(e){notice.textContent='Apri il modello dal sito Fetonte.it; integrazione non disponibile.';console.error(e);}
  return false;
 }
 frame.addEventListener('load',()=>{
- ready=false;sub.disabled=true;
+ ready=false;sub.disabled=true;zero.disabled=true;
  if(interval)clearInterval(interval);
  if(prepareModel())return;
  interval=setInterval(()=>{if(prepareModel()){clearInterval(interval);interval=null;}else{
@@ -37,9 +37,9 @@ function setScene(i){
  // Non ricaricare il viewer quando si cambia scena: conserva la vista manuale.
  if(isModel){
   if(ready&&!frame.contentDocument.querySelector('main').classList.contains('overview'))prepareModel();
-  notice.hidden=ready;next.textContent='Proseguimento ›';status.textContent='Vista 3D libera';status.hidden=true;sub.hidden=false;back.hidden=true;modelBtn.hidden=true;
+  notice.hidden=ready;next.textContent='Proseguimento ›';status.textContent='Vista 3D libera';status.hidden=true;sub.hidden=false;zero.hidden=false;back.hidden=true;modelBtn.hidden=true;
  }else{
-  notice.hidden=true;sub.hidden=true;status.hidden=false;still.src=images[scene].src;still.alt=images[scene].alt;
+  notice.hidden=true;sub.hidden=true;zero.hidden=true;status.hidden=false;still.src=images[scene].src;still.alt=images[scene].alt;
   next.textContent=scene===images.length-1?'Fine sequenza ›':'Immagine successiva ›';
   next.disabled=scene===images.length-1;status.textContent=(scene+1)+' / '+images.length+' · '+images[scene].title;
   back.hidden=false;modelBtn.hidden=false;still.tabIndex=0;still.focus({preventScroll:true});
@@ -52,6 +52,7 @@ function handleKey(e){if(e.repeat)return;if(scene<0){if(e.key==='Escape'){e.prev
  else if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();setScene(-1);}
 }
 sub.onclick=()=>{if(!ready)return;prepareModel();frame.contentDocument.querySelector('#overviewBar [data-overview="subterranean"]')?.click();};
+zero.onclick=()=>{if(!ready)return;prepareModel();frame.contentDocument.getElementById('junction')?.click();frame.contentDocument.querySelector('canvas')?.focus({preventScroll:true});};
 next.onclick=()=>{if(scene<images.length-1)setScene(scene+1);};back.onclick=()=>setScene(scene-1);modelBtn.onclick=()=>setScene(-1);
 window.addEventListener('keydown',handleKey,true);
 setScene(-1);
